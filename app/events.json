@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:43+02:00",
+ "generated": "2026-11-29T14:58+02:00",
  "categories": [
   {
    "key": "film",
@@ -48,19 +48,19 @@
    "name": "saare.events",
    "url": "https://www.saare.events/",
    "ok": true,
-   "count": 309
+   "count": 284
   },
   {
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "name": "saaremaaspordikool.ee",
    "url": "https://saaremaaspordikool.ee/kalender/",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "name": "kultuurivara.ee",
@@ -210,29 +210,6 @@
    "kuressaare": true
   },
   {
-   "title": "Liiklusnädal raamatukogus",
-   "start": "2026-11-02",
-   "url": "https://www.saare.events/node/1668770",
-   "end": "2026-11-28",
-   "all_day": true,
-   "location": "Saare Maakonna Keskraamatukogu kojulaenutusosakond",
-   "price": "Tasuta",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Plakat%20liiklus.jpg?itok=RV-LTcly",
-   "description": "",
-   "categories": [
-    "koolitus"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1668770"
-    }
-   ],
-   "id": "88f4210d6f82",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Karin Kalmani ja Kairi Kalmanni ühisnäitus „Kahe kõne“",
    "start": "2026-11-13",
    "url": "https://www.saare.events/node/1788828",
@@ -347,628 +324,6 @@
    "id": "bd543927e542",
    "theatre": false,
    "kuressaare": false
-  },
-  {
-   "title": "Koolinoorte U14-U20 kergejõustikuvõistlused",
-   "start": "2026-11-28T10:00",
-   "url": "https://www.saaresport.ee/event/koolinoorte-u14-u20-kergejoustikuvoistlused/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/koolinoorte-u14-u20-kergejoustikuvoistlused/"
-    }
-   ],
-   "id": "9fde899ffba0",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa sisekergejõustiku MV U14-U20",
-   "start": "2026-11-28T10:00",
-   "url": "https://saaremaaspordikool.ee/event/saaremaa-sisekergejoustiku-mv-u14-u20/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Spordikeskus, kergejõustikuhall",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaremaaspordikool.ee",
-     "url": "https://saaremaaspordikool.ee/event/saaremaa-sisekergejoustiku-mv-u14-u20/"
-    }
-   ],
-   "id": "7bf72ea971ac",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Vello Liivi seenefotograafia näitus",
-   "start": "2026-11-28T10:00",
-   "url": "https://www.saare.events/node/1726894",
-   "end": null,
-   "all_day": false,
-   "location": "Viidumäe Looduskeskus",
-   "price": "3.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Kollakaspruun%20ka%CC%88rbseseen.%20Amanita%20fulva.jpg?itok=iYLyUWFE",
-   "description": "",
-   "categories": [
-    "naitus"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1726894"
-    }
-   ],
-   "id": "bac7ade194a5",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Kaabuga kass",
-   "start": "2026-11-28T11:45",
-   "url": "https://www.saare.events/node/1789941",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/CITH_EE_Apollo_EPstr_2592x3840.jpg?itok=C6NlGDRm",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789941"
-    }
-   ],
-   "id": "7786028931ec",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Kolenunnu",
-   "start": "2026-11-28T11:45",
-   "url": "https://www.saare.events/node/1789841",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/l0vKKwc8Ri1WqFbXBBdNRBckl6RVW5-metaa29sZW51bm51LXBvc3Rlci5qcGc%3D-.jpg?itok=Mpzbl4J7",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789841"
-    }
-   ],
-   "id": "e439d141be49",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Billie ja võlumaailm",
-   "start": "2026-11-28T12:00",
-   "url": "https://www.saare.events/node/1789842",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/KhMQ2dufdB2M7bAXU2KiKEudbrP2fJ-metaYmlsbGllLWphLXZvbHVtYWFpbG0tcG9zdGVyLmpwZw%3D%3D-.jpg?itok=lRt_WY59",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789842"
-    }
-   ],
-   "id": "c451db7d8c3d",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Billie ja võlumaailm",
-   "start": "2026-11-28T12:00",
-   "url": "https://www.saare.events/node/1789942",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Hexed_2592x3840fixed.jpg?itok=2oj1LR2X",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789942"
-    }
-   ],
-   "id": "fd612422b78b",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jalgpall PL üleminekumäng FC Kuressaare – JK Viimsi",
-   "start": "2026-11-28T12:30",
-   "url": "https://saaremaaspordikool.ee/event/fc-kuressaare-uleminekumang-jk-viimsi/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Jalgpallistaadion",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaremaaspordikool.ee",
-     "url": "https://saaremaaspordikool.ee/event/fc-kuressaare-uleminekumang-jk-viimsi/"
-    }
-   ],
-   "id": "38ede34bfb5d",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Üleminekumäng! FC Kuressaare vs Viimsi JK",
-   "start": "2026-11-28T12:30",
-   "url": "https://www.saaresport.ee/event/uleminekumang-fc-kuressaare-vs-viimsi-jk/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare kunstmuruväljak @ Vuti 1",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/uleminekumang-fc-kuressaare-vs-viimsi-jk/"
-    }
-   ],
-   "id": "1a65bb221a7a",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Kaabuga kass",
-   "start": "2026-11-28T13:40",
-   "url": "https://www.saare.events/node/1789843",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/3zH8kKF11VVLPpPheEshxTYDxnAtF2-metaRUVfQ0FUSEFUX1ZFUlRfTUFJTl8yNzY0eDQwOTZfSU5UTC5qcGc%3D-.jpg?itok=SS_b8w6W",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789843"
-    }
-   ],
-   "id": "4c8333890dd5",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Kolenunnu",
-   "start": "2026-11-28T14:15",
-   "url": "https://www.saare.events/node/1789943",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/2595_3840%281%29.jpg?itok=OUbshX6U",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789943"
-    }
-   ],
-   "id": "abaeb5a12903",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Scrooge'i jõulud",
-   "start": "2026-11-28T14:15",
-   "url": "https://www.saare.events/node/1789844",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/bC5t0Yase8U6sOTt43iO5S8zbU087W-metaRWJlbmV6ZXJfMjU5MngzODQwLmpwZw%3D%3D-.jpg?itok=HdaSHn92",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789844"
-    }
-   ],
-   "id": "0287aface7ee",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Billie ja võlumaailm",
-   "start": "2026-11-28T14:30",
-   "url": "https://www.saare.events/node/1789944",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Hexed_2592x3840fixed.jpg?itok=2oj1LR2X",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789944"
-    }
-   ],
-   "id": "f443668ea8f0",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Ulja",
-   "start": "2026-11-28T15:50",
-   "url": "https://www.saare.events/node/1789845",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/FTvlHuld60pGITCqBEYi1i76PbXIq3-metadWxqYS1wb3N0ZXIuanBn-.jpg?itok=opXkU2Ls",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789845"
-    }
-   ],
-   "id": "c4dbdcc2576a",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Charlie ja Harper",
-   "start": "2026-11-28T16:20",
-   "url": "https://www.saare.events/node/1789945",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/CharlieHarper_EE_Apollo_EPstr_2592x3840.jpg?itok=YUMmAvdY",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789945"
-    }
-   ],
-   "id": "2dafd0ec8709",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Metsik hobu üheksa",
-   "start": "2026-11-28T16:45",
-   "url": "https://www.saare.events/node/1789846",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/DZN9bdp4UL0iln70fc6A1VTBXyW9zc-metabWV0c2lrLWhvYnUtdWhla3NhLXBvc3Rlci5qcGc%3D-.jpg?itok=PUx-PJO6",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789846"
-    }
-   ],
-   "id": "4e7b7732d365",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Näljamängud. Lõikuspäeva päikesetõus",
-   "start": "2026-11-28T17:00",
-   "url": "https://www.saare.events/node/1789946",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/HungerGamesSOTR_B1Capitol_EE_Preview.jpg?itok=gDplnhfK",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789946"
-    }
-   ],
-   "id": "2bace57a2cac",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Klaveriõnnetus",
-   "start": "2026-11-28T18:00",
-   "url": "https://www.saare.events/node/1789847",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/fghnOLJlcSg2d4Y8mQdZj088yySt42-metabGFjY2lkZW50LWRlLXBpYW5vLXBvc3Rlci5qcGc%3D-.jpg?itok=PpMOEM2v",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789847"
-    }
-   ],
-   "id": "75e76cd008fc",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Mängud",
-   "start": "2026-11-28T18:00",
-   "url": "https://www.saare.events/node/1780178",
-   "end": null,
-   "all_day": false,
-   "location": "Eikla Rahvamaja",
-   "price": "Tasuta",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/e1f6bc448e57f16453e484b43448b804c4c0d2.jpg?itok=D85AQNYk",
-   "description": "",
-   "categories": [
-    "muu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1780178"
-    }
-   ],
-   "id": "a1bcf6f27c3b",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Mind ei ole sinuta",
-   "start": "2026-11-28T18:45",
-   "url": "https://www.saare.events/node/1789947",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/MindEiOleSinuta_EE_Apollo_EPstr_2592x3840POFF.jpg?itok=F37EokQz",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789947"
-    }
-   ],
-   "id": "193602b96630",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Charlie ja Harper",
-   "start": "2026-11-28T19:20",
-   "url": "https://www.saare.events/node/1789848",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/PkAZPvh7cTaEeYAeEbs6o0EyN6ttlh-metaY2hhcmxpZS1qYS1oYXJwZXItcG9zdGVyLmpwZw%3D%3D-.jpg?itok=Fmj5md11",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789848"
-    }
-   ],
-   "id": "f220a1e125d4",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Punased jõulud",
-   "start": "2026-11-28T19:50",
-   "url": "https://www.saare.events/node/1789849",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/gsP1wt4E38fF4X6KrfIQpQtEh7Ybcz-metacHVuYXNlZC1qb3VsdWQtcG9zdGVyLmpwZw%3D%3D-.jpg?itok=ufjLG1wo",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789849"
-    }
-   ],
-   "id": "f57d47c732a4",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Agaaviöhtu iPizzas: Tekiila vs Mezcal",
-   "start": "2026-11-28T20:00",
-   "url": "https://www.saare.events/node/1789611",
-   "end": null,
-   "all_day": false,
-   "location": "iPizza, illiku laid, Orissaare",
-   "price": "10.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/PV_281126_IPIZZA_TEKIILAvsMEZCAL_EVENT.jpg?itok=CHUebv-S",
-   "description": "",
-   "categories": [
-    "pidu",
-    "koolitus"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789611"
-    }
-   ],
-   "id": "4884e8f3a433",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Näljamängud. Lõikuspäeva päikesetõus",
-   "start": "2026-11-28T20:15",
-   "url": "https://www.saare.events/node/1789948",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/HungerGamesSOTR_B1Capitol_EE_Preview.jpg?itok=gDplnhfK",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789948"
-    }
-   ],
-   "id": "135ca1a2479f",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Punased jõulud",
-   "start": "2026-11-28T21:00",
-   "url": "https://www.saare.events/node/1789949",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Punasedjoulud_2000x3000.jpg?itok=nHkv-vDp",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789949"
-    }
-   ],
-   "id": "3bdb874cd41d",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Kohtumine miniaga",
-   "start": "2026-11-28T21:30",
-   "url": "https://www.saare.events/node/1789850",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/WhcbcwBF9f6GuOOqce65UMxQvmjWAt-metaa29odHVtaW5lLW1pbmlhZ2FfcG9zdGVyX2V0XzEzNTB4MjAwMC5qcGc%3D-.jpg?itok=TbNQHKXq",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789850"
-    }
-   ],
-   "id": "1a9f099c2076",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Mind ei ole sinuta",
-   "start": "2026-11-28T21:45",
-   "url": "https://www.saare.events/node/1789851",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/pyNoVhlqdsWtBWeMIa4Dr0NROsqeMK-metabWluZC1laS1vbGUtc2ludXRhLXBvc3Rlci5qcGc%3D-.jpg?itok=P6tx-_U2",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1789851"
-    }
-   ],
-   "id": "4c0e6ff104a4",
-   "theatre": false,
-   "kuressaare": true
   },
   {
    "title": "Taritu rahvamaja hoovil on I advendiga avatud jõuluvana postkast",
@@ -1326,14 +681,14 @@
    "kuressaare": true
   },
   {
-   "title": "Advendtuli kodusadamas",
+   "title": "Advendituli kodusadamas",
    "start": "2026-11-29T15:00",
-   "url": "https://www.saare.events/node/1771228",
+   "url": "https://www.saare.events/node/1770640",
    "end": null,
    "all_day": false,
    "location": "Nasva Rahvamaja",
    "price": "Tasuta",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/1914f2903c46cd2b1c0ce1f7b10c2c70b7d36f.png?itok=C4tw4NLN",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Nimetu%20%28800%20x%20500%20px%29%20%286%29.png?itok=ZSv4w1yL",
    "description": "",
    "categories": [
     "pidu"
@@ -1341,10 +696,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1771228"
+     "url": "https://www.saare.events/node/1770640"
     }
    ],
-   "id": "53860278c8e6",
+   "id": "24a6a3f25370",
    "theatre": false,
    "kuressaare": false
   },
@@ -4907,29 +4262,6 @@
    "kuressaare": false
   },
   {
-   "title": "Asva viikingite jöulumaa Laimjala tallis",
-   "start": "2026-12-14",
-   "url": "https://www.saare.events/node/1734157",
-   "end": "2026-12-23",
-   "all_day": true,
-   "location": "Laimjala tall",
-   "price": "10.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/j%C3%B6ulud%20tallis%20fb%20header%20kitsam.jpg?h=c05dab22&itok=FlOjPCgL",
-   "description": "",
-   "categories": [
-    "muu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1734157"
-    }
-   ],
-   "id": "07882d76bbb2",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
    "title": "Leisi piirkonna koduste laste jõulupidu",
    "start": "2026-12-14T11:00",
    "url": "https://www.saare.events/node/1760499",
@@ -5325,6 +4657,29 @@
     }
    ],
    "id": "467bcc0c7c28",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Kino",
+   "start": "2026-12-18T17:00",
+   "url": "https://www.saare.events/node/1793524",
+   "end": null,
+   "all_day": false,
+   "location": "Eikla Rahvamaja",
+   "price": "6.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/0677f351a9145f25f14140746b4703d095e271.jpg?itok=IPS0QCMh",
+   "description": "",
+   "categories": [
+    "film"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1793524"
+    }
+   ],
+   "id": "b70af7350969",
    "theatre": false,
    "kuressaare": false
   },
@@ -6266,29 +5621,6 @@
    "kuressaare": false
   },
   {
-   "title": "Asva viikingite jöulumaa Laimjala tallis",
-   "start": "2026-12-27",
-   "url": "https://www.saare.events/node/1734159",
-   "end": "2026-12-30",
-   "all_day": true,
-   "location": "Laimjala tall",
-   "price": "10.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/j%C3%B6ulud%20tallis%20fb%20header%20kitsam.jpg?h=c05dab22&itok=FlOjPCgL",
-   "description": "",
-   "categories": [
-    "muu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1734159"
-    }
-   ],
-   "id": "422c60a6ccfb",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
    "title": "Aarne Mägi \"Abruka sõda\"",
    "start": "2026-12-27T19:00",
    "url": "https://www.saare.events/node/1534921",
@@ -6889,7 +6221,7 @@
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
    "price": "25 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Ma%CC%88gi_Piletilevi.png?itok=meOQtM69",
+   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
    "description": "Kesk kaunist ja säravat talve, 15. jaanuaril, ootame teid kõiki südamlikule kontserdile. Eesti muusika legend Tõnis Mägi koos kaasa Kärt Jonasoniga astuvad üle pikkade aastate taas Kuressaare kultuurikeskuse lavale. Oma lood ja laulud räägitakse- lauldakse nii koos kui ka eraldi. Juurde Ain Agani kitarride helimaastik.\nTuleb unustamatu õhtu heas muusikalises seltskonnas!\nHinnainfo\nSoodushind kuni…",
    "categories": [
     "lava"
@@ -6901,7 +6233,7 @@
     },
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1779097"
+     "url": "https://www.saare.events/node/1775905"
     },
     {
      "name": "kultuurivara.ee",
@@ -7028,9 +6360,9 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1791641",
+   "url": "https://www.saare.events/node/1790542",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -7043,7 +6375,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1791641"
+     "url": "https://www.saare.events/node/1790542"
     }
    ],
    "id": "330d9bc3dd45",
@@ -7326,11 +6658,11 @@
   {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus ''Meie, Inimesed''",
    "start": "2027-02-06T19:00",
-   "url": "https://www.saare.events/node/1790726",
+   "url": "https://www.saare.events/node/1790616",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
-   "price": "17.00 -  €",
+   "price": "-  €",
    "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
    "description": "",
    "categories": [
@@ -7339,7 +6671,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790726"
+     "url": "https://www.saare.events/node/1790616"
     }
    ],
    "id": "7da2efcd0ba6",
@@ -8019,6 +7351,29 @@
    "kuressaare": true
   },
   {
+   "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
+   "start": "2027-03-31T19:00",
+   "url": "https://www.saare.events/node/1525252",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Kultuurimaja, Saaremaa",
+   "price": "28.00 - 30.00 €",
+   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1525252"
+    }
+   ],
+   "id": "9c63fc279068",
+   "theatre": true,
+   "kuressaare": false
+  },
+  {
    "title": "Kukerpillide tänutuur",
    "start": "2027-03-31T19:00",
    "url": "https://www.piletilevi.ee/piletid/F64EEZGHQW/kukerpillide-tanutuur-veel-viimne-kord",
@@ -8044,29 +7399,6 @@
    "id": "047998254e9c",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Teatriõhtu Valede võrgus",
-   "start": "2027-03-31T19:00",
-   "url": "https://www.saare.events/node/1766156",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare kultuurimaja",
-   "price": "28.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/38c2b5896554155240c73ede3a648138bb6ae3.jpg?itok=nnQA7-fg",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1766156"
-    }
-   ],
-   "id": "8fb79be25a95",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Tõde",
@@ -8800,26 +8132,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1539964",
+   "url": "https://www.saare.events/node/1536450",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "90.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
+   "price": "92.00 - 152.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505799.jpg?itok=1BlkS5kb",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539964"
+     "url": "https://www.saare.events/node/1536450"
     }
    ],
-   "id": "a677be26a0f5",
+   "id": "5b32a3378c80",
    "theatre": true,
    "kuressaare": true
   },
@@ -8848,26 +8180,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Fado-muusika õhtu. Lissaboni Öö",
+   "title": "Saaremaa ooperipäevad. Fado-muusika õhtu. Lissaboni Öö",
    "start": "2027-07-22T20:00",
-   "url": "https://www.saare.events/node/1536454",
+   "url": "https://www.saare.events/node/1540000",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "82.00 - 152.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505801.jpg?itok=zutrTQE3",
+   "price": "80.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fado_1500x785px.jpg?itok=mCmewrOX",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536454"
+     "url": "https://www.saare.events/node/1540000"
     }
    ],
-   "id": "d544df43d27d",
+   "id": "935458b2db9b",
    "theatre": true,
    "kuressaare": true
   },
@@ -8920,26 +8252,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027.Bizet. Carmen",
+   "title": "Saaremaa ooperipäevad. Bizet. Carmen",
    "start": "2027-07-23T20:00",
-   "url": "https://www.saare.events/node/1536449",
+   "url": "https://www.saare.events/node/1540002",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "-  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505802.jpg?itok=mijKbJsD",
+   "price": "95.00 - 250.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Carmen_1500x785px.jpg?itok=WG2l6x5x",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536449"
+     "url": "https://www.saare.events/node/1540002"
     }
    ],
-   "id": "89bf18188f31",
+   "id": "a492632e3486",
    "theatre": true,
    "kuressaare": true
   },
@@ -8992,14 +8324,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
+   "title": "Saaremaa ooperipäevad 2027. ooperigala",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1540006",
+   "url": "https://www.saare.events/node/1536448",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 275.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
+   "price": "102.00 - 277.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505803.jpg?itok=h4szIboa",
    "description": "",
    "categories": [
     "lava",
@@ -9008,10 +8340,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540006"
+     "url": "https://www.saare.events/node/1536448"
     }
    ],
-   "id": "cb2b670b93b2",
+   "id": "9700ca38831e",
    "theatre": true,
    "kuressaare": true
   },
