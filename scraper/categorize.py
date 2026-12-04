@@ -69,7 +69,7 @@ def is_theatre(title: str, raw_categories: list[str], source: str = "") -> bool:
 _KURESSAARE = re.compile(
     r"kuressaare|apollo kino|thule kino|thule koda|raegalerii|saare kek|ringtee|"
     r"saare maakonna keskraamatukogu|saaremaa kunstistuudio|arensburg|meri spa|john bull|"
-    r"loode tammik|vallimaa|vanalinna kool|lossipark|raekoda|raekoja|omnom|sadama ait",
+    r"loode tammik|vallimaa|vanalinna kool|lossipark|raekoda|raekoja|omnom|sadama ait|laurentiuse kirik|muusikakool",
     re.I,
 )
 
