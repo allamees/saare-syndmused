@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:50+02:00",
+ "generated": "2026-12-04T09:22+02:00",
  "categories": [
   {
    "key": "film",
@@ -60,7 +60,7 @@
    "name": "saaremaaspordikool.ee",
    "url": "https://saaremaaspordikool.ee/kalender/",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "name": "kultuurivara.ee",
@@ -93,9 +93,90 @@
    "url": "https://kmk.edu.ee/kalender/",
    "ok": true,
    "count": 497
+  },
+  {
+   "name": "Saaremaa Muuseum",
+   "url": "https://saaremaamuuseum.ee/sundmused/",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "ticketer.ee",
+   "url": "https://www.ticketer.ee/",
+   "ok": true,
+   "count": 4
   }
  ],
  "events": [
+  {
+   "title": "Näitus “Kui mehed olid rauast”",
+   "start": "2026-01-21",
+   "url": "https://linnus.samu.ee/mis-toimub/naitus-kui-mehed-olid-rauast/",
+   "end": "2027-03-31",
+   "all_day": true,
+   "location": "Kuressaare linnus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "naitus"
+   ],
+   "sources": [
+    {
+     "name": "Saaremaa Muuseum",
+     "url": "https://linnus.samu.ee/mis-toimub/naitus-kui-mehed-olid-rauast/"
+    }
+   ],
+   "id": "1256a777f2a2",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Giidituur linnuses",
+   "start": "2026-09-13",
+   "url": "https://saaremaamuuseum.ee/sundmused/",
+   "end": "2027-05-09",
+   "all_day": true,
+   "location": "Kuressaare linnus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "naitus"
+   ],
+   "sources": [
+    {
+     "name": "Saaremaa Muuseum",
+     "url": "https://saaremaamuuseum.ee/sundmused/"
+    }
+   ],
+   "id": "5ef5b666d8d0",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Näitus „Käega katsutav kliima. Mis meist saab?“",
+   "start": "2026-09-15",
+   "url": "https://linnus.samu.ee/mis-toimub/naitus-kaega-katsutav-kliima-mis-meist-saab/",
+   "end": "2027-03-31",
+   "all_day": true,
+   "location": "Kuressaare linnus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "naitus"
+   ],
+   "sources": [
+    {
+     "name": "Saaremaa Muuseum",
+     "url": "https://linnus.samu.ee/mis-toimub/naitus-kaega-katsutav-kliima-mis-meist-saab/"
+    }
+   ],
+   "id": "8f64ae52917e",
+   "theatre": false,
+   "kuressaare": true
+  },
   {
    "title": "Näitus „Käega katsutav kliima. Mis meist saab?“",
    "start": "2026-09-17",
@@ -3922,37 +4003,6 @@
    "kuressaare": true
   },
   {
-   "title": "Kodumängijad",
-   "start": "2026-12-10T19:00",
-   "url": "https://www.saare.events/node/1795986",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Teater",
-   "price": "-  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/508023.jpg?itok=7zAmDtk9",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1795986"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
-    }
-   ],
-   "id": "f77a7dbf11d7",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
    "title": "Kontsert \"Jõuluvõluaeg\"",
    "start": "2026-12-10T19:00",
    "url": "https://www.saare.events/node/1606012",
@@ -3978,6 +4028,37 @@
    "id": "2f307d6e5be2",
    "theatre": false,
    "kuressaare": false
+  },
+  {
+   "title": "Nuutrum esitab: \"Kodumängijad\"",
+   "start": "2026-12-10T19:00",
+   "url": "https://www.saare.events/node/1590778",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Teater",
+   "price": "26.00 - 28.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kodum%C3%A4ngijad_Kuressaares.jpg?h=c9c3843d&itok=sdTERNkj",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1590778"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
+    },
+    {
+     "name": "Saaremaa Teataja",
+     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
+    }
+   ],
+   "id": "0ad9b0ef6ba2",
+   "theatre": true,
+   "kuressaare": true
   },
   {
    "title": "Mind ei ole sinuta",
@@ -4099,30 +4180,26 @@
    "kuressaare": false
   },
   {
-   "title": "Kodumängijad",
-   "start": "2026-12-11T19:00",
-   "url": "https://www.saare.events/node/1795985",
+   "title": "Teisipäevaklubi Marika Mägiga",
+   "start": "2026-12-11T18:30",
+   "url": "https://linnus.samu.ee/mis-toimub/teisipaevaklubi-marika-magiga/",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Teater",
-   "price": "28.00 - 30.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/508024.jpg?itok=EF6Zklu_",
+   "location": "Kuressaare linnus",
+   "price": "",
+   "image": "",
    "description": "",
    "categories": [
-    "lava"
+    "koolitus"
    ],
    "sources": [
     {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1795985"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
+     "name": "Saaremaa Muuseum",
+     "url": "https://linnus.samu.ee/mis-toimub/teisipaevaklubi-marika-magiga/"
     }
    ],
-   "id": "e21ec8653515",
-   "theatre": true,
+   "id": "3a5e2c1052e5",
+   "theatre": false,
    "kuressaare": true
   },
   {
@@ -4196,6 +4273,33 @@
    ],
    "id": "9f5282120d1f",
    "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Nuutrum esitab: \"Kodumängijad\"",
+   "start": "2026-12-11T19:00",
+   "url": "https://www.saare.events/node/1590779",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Teater",
+   "price": "26.00 - 28.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kodum%C3%A4ngijad_Kuressaares.jpg?h=c9c3843d&itok=sdTERNkj",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1590779"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
+    }
+   ],
+   "id": "fbd7671866e5",
+   "theatre": true,
    "kuressaare": true
   },
   {
@@ -5420,12 +5524,12 @@
   {
    "title": "Mälumängunguõhtu Jaan Allikuga#64",
    "start": "2026-12-20T17:00",
-   "url": "https://www.saare.events/node/1765065",
+   "url": "https://www.saare.events/node/1765285",
    "end": null,
    "all_day": false,
    "location": "Nasva Rahvamaja",
    "price": "6.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/846738232_2655783371540217_1016152577019069768_n.png?itok=m3sr__PS",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/90ee5e520e46095bddda76f8488eb269a11625.png?itok=owDuBzI_",
    "description": "",
    "categories": [
     "pidu"
@@ -5433,7 +5537,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1765065"
+     "url": "https://www.saare.events/node/1765285"
     }
    ],
    "id": "18b83f39a22e",
@@ -5847,7 +5951,7 @@
    "title": "Talvine Lossipäev Kuressaare linnuses",
    "start": "2026-12-26T12:00",
    "url": "https://www.saare.events/node/1747407",
-   "end": null,
+   "end": "2026-12-26T16:00",
    "all_day": false,
    "location": "Kuressaare linnus",
    "price": "9.00 - 12.00 €",
@@ -5861,6 +5965,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1747407"
+    },
+    {
+     "name": "Saaremaa Muuseum",
+     "url": "https://linnus.samu.ee/mis-toimub/talvine-lossipaev-2026/"
     }
    ],
    "id": "4cae6cd77744",
@@ -5917,6 +6025,29 @@
    "id": "4a057065d9fd",
    "theatre": false,
    "kuressaare": false
+  },
+  {
+   "title": "Saare KEK live- Siiri Sisask",
+   "start": "2026-12-26T19:00",
+   "url": "https://www.ticketer.ee/saare-kek-live-siiri-sisask/",
+   "end": "2026-12-26T22:00",
+   "all_day": false,
+   "location": "Saare KEK, Kuressaare",
+   "price": "",
+   "image": "https://cdn-supporting-service.ticketer.eu/api/file/resize/s_1920x1080,fit_cover,f_webp,q_95/2026-05-19/keksiiri-sisasksotsmeedia1920x1080ticketer-1-GaOQ6qjUs5.jpg",
+   "description": "SAARE KEK LIVE programmi raames toimub kohtumine Eesti armastatud laulja ja näitleja Siiri Sisaskiga, kelle loomingulised väljendusvahendid on aja jooksul ulatunud oma mitmekesisuses-\nlaulmise, filminäitlemise, varietee-kabaree, 12 erineva mängufilmi, sügavalt isikliku muusikalise omaloomingu, ning raamatute kirjutamiseni.",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "ticketer.ee",
+     "url": "https://www.ticketer.ee/saare-kek-live-siiri-sisask/"
+    }
+   ],
+   "id": "bcc671d887f5",
+   "theatre": false,
+   "kuressaare": true
   },
   {
    "title": "Särav aastalõpu Lümanda rahvamajas//Madis Arro & Reminders",
@@ -6075,6 +6206,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jazzliit ja Saare KEK live: Sofia Rubina „Soul for My People“",
+   "start": "2026-12-28T19:00",
+   "url": "https://www.ticketer.ee/jazzliit-ja-saare-kek-live-sofia-rubina-soul-for-my-people/",
+   "end": "2026-12-28T22:00",
+   "all_day": false,
+   "location": "Saare KEK, Kuressaare",
+   "price": "",
+   "image": "https://cdn-supporting-service.ticketer.eu/api/file/resize/s_1920x1080,fit_cover,f_webp,q_95/2026-10-14/sofiarubina28dec1920x1080-lcyKg4KMbH.jpg",
+   "description": "Jazzliit ja Saare KEK live: Sofia Rubina „Soul for My People“ – souli, jazzi ja värske loomingu õhtu. Kontsert kell 19. Piletid alates 15 €.",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "ticketer.ee",
+     "url": "https://www.ticketer.ee/jazzliit-ja-saare-kek-live-sofia-rubina-soul-for-my-people/"
+    }
+   ],
+   "id": "a4ca026fbbe7",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
    "title": "Mari Kujanpää \"Koleda tüdruku päevaraamat\"",
    "start": "2026-12-28T19:00",
    "url": "https://www.saare.events/node/1575118",
@@ -6180,6 +6334,29 @@
    ],
    "id": "d4659b72d330",
    "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saare KEK live - Eesti aasta muusik 2024 - Vaiko Eplik",
+   "start": "2026-12-30T19:00",
+   "url": "https://www.ticketer.ee/saare-kek-vaiko-eplik/",
+   "end": "2026-12-30T22:00",
+   "all_day": false,
+   "location": "Saare KEK, Kuressaare",
+   "price": "",
+   "image": "https://cdn-supporting-service.ticketer.eu/api/file/resize/s_1920x1080,fit_cover,f_webp,q_95/2026-05-19/kekvaikoepliksotsmeedia1220261920x1080ticketer-OGOx8TqaU3.jpg",
+   "description": "Kõrge riikliku tunnustuse pälvinud Vaiko Epliku aus ja vahetu lavaline kohalolek on midagi enamat kui lihtsalt kontsert – meid ootab ees ehe, sügav, teravmeelne, ja nutika sõnakasutusega muusikaline rännak.",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "ticketer.ee",
+     "url": "https://www.ticketer.ee/saare-kek-vaiko-eplik/"
+    }
+   ],
+   "id": "4b5a14ae033a",
+   "theatre": false,
    "kuressaare": true
   },
   {
@@ -6550,7 +6727,7 @@
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
    "price": "25 €",
-   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Ma%CC%88gi_Piletilevi.png?itok=meOQtM69",
    "description": "",
    "categories": [
     "lava"
@@ -6562,10 +6739,56 @@
     },
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1775905"
+     "url": "https://www.saare.events/node/1779097"
     }
    ],
    "id": "83bdba6d8fe9",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Pühapäev spordiga 19H. III etapp",
+   "start": "2027-01-17T11:00",
+   "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "saaremaaspordikool.ee",
+     "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/"
+    }
+   ],
+   "id": "fe2592b3fe41",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Korvpall PMini-klassi EMV",
+   "start": "2027-01-17T11:15",
+   "url": "https://saaremaaspordikool.ee/event/korvpall-pmini-klassi-emv-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Spordikeskus- väike saal",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "saaremaaspordikool.ee",
+     "url": "https://saaremaaspordikool.ee/event/korvpall-pmini-klassi-emv-2/"
+    }
+   ],
+   "id": "f32754d3adeb",
    "theatre": false,
    "kuressaare": true
   },
@@ -6983,11 +7206,11 @@
   {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus ''Meie, Inimesed''",
    "start": "2027-02-06T19:00",
-   "url": "https://www.saare.events/node/1790726",
+   "url": "https://www.saare.events/node/1790616",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
-   "price": "17.00 -  €",
+   "price": "-  €",
    "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
    "description": "",
    "categories": [
@@ -6996,7 +7219,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790726"
+     "url": "https://www.saare.events/node/1790616"
     }
    ],
    "id": "7da2efcd0ba6",
@@ -8410,10 +8633,10 @@
   },
   {
    "title": "I Land Sound 2027",
-   "start": "2027-07-15",
+   "start": "2027-07-15T18:00",
    "url": "https://www.saare.events/node/1540004",
    "end": "2027-07-18",
-   "all_day": true,
+   "all_day": false,
    "location": "illiku laid, Orissaare, Saaremaa",
    "price": "120.00 - 160.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/WEB_cover_3840x2160.png?itok=9OixrCKC",
@@ -8426,6 +8649,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1540004"
+    },
+    {
+     "name": "ticketer.ee",
+     "url": "https://www.ticketer.ee/i-land-sound-2027/"
     }
    ],
    "id": "b6352dda21c9",
@@ -8457,38 +8684,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1539964",
+   "url": "https://www.saare.events/node/1536450",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "90.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
-   "description": "",
-   "categories": [
-    "pidu",
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1539964"
-    }
-   ],
-   "id": "a677be26a0f5",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa ooperipäevad 2027.Verdi. Maskiball",
-   "start": "2027-07-21T20:00",
-   "url": "https://www.saare.events/node/1536452",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare lossi ooperimaja",
-   "price": "252.00 -  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-10/505800.jpg?itok=NnIhbVvb",
+   "price": "92.00 - 152.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505799.jpg?itok=1BlkS5kb",
    "description": "",
    "categories": [
     "lava",
@@ -8497,10 +8700,34 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536452"
+     "url": "https://www.saare.events/node/1536450"
     }
    ],
-   "id": "0104e5eff099",
+   "id": "5b32a3378c80",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saaremaa ooperipäevad.Verdi. Maskiball",
+   "start": "2027-07-21T20:00",
+   "url": "https://www.saare.events/node/1539998",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare lossi ooperimaja",
+   "price": "100.00 - 250.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Maskiball_1500x785px.jpg?itok=qK33tx1q",
+   "description": "",
+   "categories": [
+    "pidu",
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1539998"
+    }
+   ],
+   "id": "751309124296",
    "theatre": true,
    "kuressaare": true
   },
@@ -8649,14 +8876,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
+   "title": "Saaremaa ooperipäevad 2027. ooperigala",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1540006",
+   "url": "https://www.saare.events/node/1536448",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 275.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
+   "price": "102.00 - 277.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505803.jpg?itok=h4szIboa",
    "description": "",
    "categories": [
     "lava",
@@ -8665,10 +8892,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540006"
+     "url": "https://www.saare.events/node/1536448"
     }
    ],
-   "id": "cb2b670b93b2",
+   "id": "9700ca38831e",
    "theatre": true,
    "kuressaare": true
   },
@@ -8697,14 +8924,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1536451",
+   "url": "https://www.saare.events/node/1540008",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "12.00 - 87.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
+   "price": "25.00 - 85.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
    "description": "",
    "categories": [
     "lava",
@@ -8713,10 +8940,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536451"
+     "url": "https://www.saare.events/node/1540008"
     }
    ],
-   "id": "c07efea3cab2",
+   "id": "5a1b65c7db0a",
    "theatre": true,
    "kuressaare": true
   }
