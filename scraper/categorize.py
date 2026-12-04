@@ -42,7 +42,7 @@ _TITLE_MAP = [
      r"jõuluvana|jõulumaa|jõulud\b|advendi|kuusetuled|vastlap|mälumäng", "pidu"),
     (r"\blaat|laada|turg\b|jõuluturg|mess\b|degusteeri|toidu|kohvik|lõuna\b", "pidu"),
     (r"koolitus|loeng|seminar|konverents|töötuba|õpituba|meisterda|kursus|infopäev|kohtumine|arutelu|ettekanne|vestlusring|"
-     r"raamatu|esitlus|raamatuklubi", "koolitus"),
+     r"raamatu|esitlus|raamatuklubi|loodusõhtu", "koolitus"),
     (r"\blastele|lasteetendus|lastelavastus|laste(pidu|päev|hommik|kontsert|teater|jõulu)|"
      r"\bpere(päev|pidu|le)?\b|nukuteater|nukuetendus|muinasjutt|noorte|kooliõpila", "lapsed"),
 ]
