@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:26+02:00",
+ "generated": "2026-12-04T13:03+02:00",
  "categories": [
   {
    "key": "film",
@@ -42,13 +42,13 @@
    "name": "Lisatud käsitsi",
    "url": "",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "saare.events",
    "url": "https://www.saare.events/",
    "ok": true,
-   "count": 306
+   "count": 310
   },
   {
    "name": "saaresport.ee",
@@ -80,7 +80,7 @@
    "name": "piletimaailm.com",
    "url": "https://www.piletimaailm.com/performances/search?venue%5Bname%5D=Kuressaare&commit=Otsi",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "name": "Saaremaa Teataja",
@@ -452,10 +452,6 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1543344"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
     },
     {
      "name": "Saaremaa Teataja",
@@ -3976,6 +3972,37 @@
    "kuressaare": true
   },
   {
+   "title": "Kodumängijad",
+   "start": "2026-12-10T19:00",
+   "url": "https://www.saare.events/node/1795986",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Teater",
+   "price": "-  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/508023.jpg?itok=7zAmDtk9",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1795986"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
+    },
+    {
+     "name": "Saaremaa Teataja",
+     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
+    }
+   ],
+   "id": "f77a7dbf11d7",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
    "title": "Kontsert \"Jõuluvõluaeg\"",
    "start": "2026-12-10T19:00",
    "url": "https://www.saare.events/node/1606012",
@@ -4001,37 +4028,6 @@
    "id": "2f307d6e5be2",
    "theatre": false,
    "kuressaare": false
-  },
-  {
-   "title": "Nuutrum esitab: \"Kodumängijad\"",
-   "start": "2026-12-10T19:00",
-   "url": "https://www.saare.events/node/1590778",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Teater",
-   "price": "26.00 - 28.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kodum%C3%A4ngijad_Kuressaares.jpg?h=c9c3843d&itok=sdTERNkj",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1590778"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
-    }
-   ],
-   "id": "0ad9b0ef6ba2",
-   "theatre": true,
-   "kuressaare": true
   },
   {
    "title": "Mind ei ole sinuta",
@@ -4717,6 +4713,29 @@
    "kuressaare": false
   },
   {
+   "title": "Kosmos tuleb Saaremaale! Tasuta praktilised töötoad õpetajatele ja ringijuhendajatele",
+   "start": "2026-12-14T14:30",
+   "url": "https://www.saare.events/node/1796332",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Gümnaasium",
+   "price": "Tasuta",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/%C3%95petajakoolitus%20Saaremaa.png?itok=ncTXusAa",
+   "description": "",
+   "categories": [
+    "koolitus"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1796332"
+    }
+   ],
+   "id": "3f567afbe6e5",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Kärla muusikakooli jõulukontsert",
    "start": "2026-12-14T18:00",
    "url": "https://www.saare.events/node/1775555",
@@ -4759,6 +4778,29 @@
     }
    ],
    "id": "43634e5a8361",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Kosmos tuleb Saaremaale! Tasuta praktilised töötoad õpetajatele ja ringijuhendajatele",
+   "start": "2026-12-15T14:30",
+   "url": "https://www.saare.events/node/1796336",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Vanalinna Kool",
+   "price": "Tasuta",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/%C3%95petajakoolitus%20Saaremaa.png?itok=ncTXusAa",
+   "description": "",
+   "categories": [
+    "koolitus"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1796336"
+    }
+   ],
+   "id": "a5aab561762c",
    "theatre": false,
    "kuressaare": true
   },
@@ -4851,6 +4893,29 @@
     }
    ],
    "id": "4128f20a3a08",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Kosmos tuleb Saaremaale! Tasuta praktilised töötoad õpetajatele ja ringijuhendajatele",
+   "start": "2026-12-16T14:30",
+   "url": "https://www.saare.events/node/1796338",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Nooruse Kool",
+   "price": "Tasuta",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/%C3%95petajakoolitus%20Saaremaa.png?itok=ncTXusAa",
+   "description": "",
+   "categories": [
+    "koolitus"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1796338"
+    }
+   ],
+   "id": "f23d7dbac19a",
    "theatre": false,
    "kuressaare": true
   },
@@ -5280,14 +5345,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa löötsade jõulusimman 2026",
+   "title": "Saaremaa löötsade Jõulusimman 2026",
    "start": "2026-12-19T19:00",
-   "url": "https://www.saare.events/node/1764843",
+   "url": "https://www.saare.events/node/1771430",
    "end": null,
    "all_day": false,
    "location": "Nasva Rahvamaja",
-   "price": "15.00 - 35.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/899986674_122104509129540516_3800681498589244749_n.jpg?h=53d0714d&itok=B3duNqko",
+   "price": "Tasuta",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/2b1a5641363809fe9d9f0ca1ea40c6a0db4572.jpg?itok=dYo28cI2",
    "description": "",
    "categories": [
     "lava",
@@ -5296,7 +5361,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1764843"
+     "url": "https://www.saare.events/node/1771430"
     }
    ],
    "id": "c861086e90a9",
@@ -6599,12 +6664,12 @@
   {
    "title": "Talvekontsert Mägi-Johanson-Agan",
    "start": "2027-01-15T18:00",
-   "url": "https://www.saare.events/node/1779097",
+   "url": "https://www.saare.events/node/1775905",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare kultuurikeskus",
-   "price": "17.00 - 25.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Ma%CC%88gi_Piletilevi.png?itok=meOQtM69",
+   "location": "Kuressaare Kultuurikeskus",
+   "price": "19.00 - 22.00 €",
+   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
    "description": "",
    "categories": [
     "lava"
@@ -6612,10 +6677,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1779097"
+     "url": "https://www.saare.events/node/1775905"
     }
    ],
-   "id": "0404f08876c9",
+   "id": "83bdba6d8fe9",
    "theatre": false,
    "kuressaare": true
   },
@@ -7028,6 +7093,29 @@
    ],
    "id": "7da2efcd0ba6",
    "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Klassikakontsert Triinu Piirsalu ja Benjamin Arnika Skydsgaard",
+   "start": "2027-02-08T18:00",
+   "url": "https://www.saare.events/node/1796341",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare kultuurikeskus",
+   "price": "12.00 - 17.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Piirsalu_Piletilevi.png?itok=s7cFGXFj",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1796341"
+    }
+   ],
+   "id": "464073ceac8a",
+   "theatre": false,
    "kuressaare": true
   },
   {
@@ -7735,29 +7823,6 @@
    "kuressaare": true
   },
   {
-   "title": "Plaatinajuubel",
-   "start": "2027-04-24T19:00",
-   "url": "",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare loss kapiitlisaal",
-   "price": "0 €",
-   "image": "",
-   "description": "",
-   "categories": [
-    "muu"
-   ],
-   "sources": [
-    {
-     "name": "Lisatud käsitsi",
-     "url": ""
-    }
-   ],
-   "id": "392fa0e6c168",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Kriminaalkomöödia ''Stockmann Yard - Kaubamaja kurikaelad'' / Vana Baskini Teater",
    "start": "2027-05-04T19:00",
    "url": "https://www.saare.events/node/1783364",
@@ -8063,38 +8128,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1536450",
+   "url": "https://www.saare.events/node/1539964",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "92.00 - 152.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505799.jpg?itok=1BlkS5kb",
-   "description": "",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1536450"
-    }
-   ],
-   "id": "5b32a3378c80",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa ooperipäevad.Verdi. Maskiball",
-   "start": "2027-07-21T20:00",
-   "url": "https://www.saare.events/node/1539998",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 250.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Maskiball_1500x785px.jpg?itok=qK33tx1q",
+   "price": "90.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
    "description": "",
    "categories": [
     "pidu",
@@ -8103,10 +8144,34 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539998"
+     "url": "https://www.saare.events/node/1539964"
     }
    ],
-   "id": "751309124296",
+   "id": "a677be26a0f5",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saaremaa ooperipäevad 2027.Verdi. Maskiball",
+   "start": "2027-07-21T20:00",
+   "url": "https://www.saare.events/node/1536452",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare lossi ooperimaja",
+   "price": "252.00 -  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-10/505800.jpg?itok=NnIhbVvb",
+   "description": "",
+   "categories": [
+    "lava",
+    "pidu"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1536452"
+    }
+   ],
+   "id": "0104e5eff099",
    "theatre": true,
    "kuressaare": true
   },
@@ -8303,14 +8368,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1540008",
+   "url": "https://www.saare.events/node/1536451",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "25.00 - 85.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
+   "price": "12.00 - 87.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
    "description": "",
    "categories": [
     "lava",
@@ -8319,10 +8384,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540008"
+     "url": "https://www.saare.events/node/1536451"
     }
    ],
-   "id": "5a1b65c7db0a",
+   "id": "c07efea3cab2",
    "theatre": true,
    "kuressaare": true
   }
