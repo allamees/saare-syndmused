@@ -58,8 +58,8 @@ _THEATRE_TITLE = re.compile(r"teater|etendus|lavastus|ballett|stand-?up|komööd
 
 def is_theatre(title: str, raw_categories: list[str], source: str = "") -> bool:
     """Kas tegu on teatrietendusega (rakendus näitab nende juures 🎭 ikooni)."""
-    if source == "piletimaailm.com":
-        return True
+    if source == "piletimaailm.com":     # Piletimaailm: kõik peale kontsertide on etendused
+        return "Teater" in raw_categories
     if _NOT_THEATRE.search(title):
         return False
     return any(_THEATRE_SRC.search(r) for r in raw_categories) or bool(_THEATRE_TITLE.search(title))

@@ -24,7 +24,7 @@ allikad (veebilehed, iCal, API-d)
 | saaremaaspordikool.ee | iCal-voog | „SULETUD“ jms kirjed jäetakse välja |
 | kultuurivara.ee | REST API | |
 | piletilevi.ee | otsingu-API | Ainult Saare maakonna toimumiskohad. Piirab päringute sagedust (vt allpool). |
-| piletimaailm.com | HTML | Kuressaare Teatri etendused, ainult Saaremaal toimuvad |
+| piletimaailm.com | HTML | Etendused ja kontserdid, mille toimumiskoht on Saare maakonnas (otsing koha järgi: Kuressaare, Saare, Orissaare, Muhu). Koht võetakse iga etenduse realt. |
 | Saaremaa Teataja | PDF | Valla kuine infoleht. Viimane number leitakse lehelt saaremaavald.ee/vallaleht ja sündmused loetakse rubriigist „Kultuuri- ja spordisündmused“. Sealt tuleb palju külade rahvamajade sündmusi. Kui lehe küljendus muutub, võib lugemine ebaõnnestuda ja siis tuleb parserit (`scraper/sources/teataja.py`) kohandada. |
 | Kuressaare Muusikakool | HTML | Kooli kalender kmk.edu.ee/kalender: õpilaskontserdid jm. Eksamid ja arvestused jäetakse välja. |
 | Saaremaa Muuseum | HTML | saaremaamuuseum.ee/sundmused: linnuse giidituurid, näitused, Teisipäevaklubi jm. |
