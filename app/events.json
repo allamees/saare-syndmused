@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:13+02:00",
+ "generated": "2026-12-04T17:38+02:00",
  "categories": [
   {
    "key": "film",
@@ -42,7 +42,7 @@
    "name": "Lisatud käsitsi",
    "url": "",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "saare.events",
@@ -3972,6 +3972,37 @@
    "kuressaare": true
   },
   {
+   "title": "Kodumängijad",
+   "start": "2026-12-10T19:00",
+   "url": "https://www.saare.events/node/1795986",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Teater",
+   "price": "-  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/508023.jpg?itok=7zAmDtk9",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1795986"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
+    },
+    {
+     "name": "Saaremaa Teataja",
+     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
+    }
+   ],
+   "id": "f77a7dbf11d7",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
    "title": "Kontsert \"Jõuluvõluaeg\"",
    "start": "2026-12-10T19:00",
    "url": "https://www.saare.events/node/1606012",
@@ -3997,37 +4028,6 @@
    "id": "2f307d6e5be2",
    "theatre": false,
    "kuressaare": false
-  },
-  {
-   "title": "Nuutrum esitab: \"Kodumängijad\"",
-   "start": "2026-12-10T19:00",
-   "url": "https://www.saare.events/node/1590778",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Teater",
-   "price": "26.00 - 28.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kodum%C3%A4ngijad_Kuressaares.jpg?h=c9c3843d&itok=sdTERNkj",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1590778"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153524-kodumangijad?lang=et_EE"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-11/Saaremaa%20Teataja%202026_11.pdf"
-    }
-   ],
-   "id": "0ad9b0ef6ba2",
-   "theatre": true,
-   "kuressaare": true
   },
   {
    "title": "Mind ei ole sinuta",
@@ -5133,6 +5133,29 @@
    "id": "467bcc0c7c28",
    "theatre": false,
    "kuressaare": false
+  },
+  {
+   "title": "Näituse avamine „Pikad pildid, peened niidid. Peened pildid, pikad niidid“",
+   "start": "2026-12-18T16:00",
+   "url": "https://www.facebook.com/events/1147050908217133/",
+   "end": "2026-12-18T18:00",
+   "all_day": false,
+   "location": "Kuressaare linnus, Loodetiiva näituste saal",
+   "price": "Tasuta",
+   "image": "",
+   "description": "",
+   "categories": [
+    "naitus"
+   ],
+   "sources": [
+    {
+     "name": "Lisatud käsitsi",
+     "url": "https://www.facebook.com/events/1147050908217133/"
+    }
+   ],
+   "id": "148e2190f367",
+   "theatre": false,
+   "kuressaare": true
   },
   {
    "title": "Kino",
@@ -6800,9 +6823,9 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1791641",
+   "url": "https://www.saare.events/node/1790542",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -6815,7 +6838,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1791641"
+     "url": "https://www.saare.events/node/1790542"
     }
    ],
    "id": "330d9bc3dd45",
@@ -8151,38 +8174,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1536450",
+   "url": "https://www.saare.events/node/1539964",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "92.00 - 152.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505799.jpg?itok=1BlkS5kb",
-   "description": "",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1536450"
-    }
-   ],
-   "id": "5b32a3378c80",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa ooperipäevad.Verdi. Maskiball",
-   "start": "2027-07-21T20:00",
-   "url": "https://www.saare.events/node/1539998",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 250.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Maskiball_1500x785px.jpg?itok=qK33tx1q",
+   "price": "90.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
    "description": "",
    "categories": [
     "pidu",
@@ -8191,10 +8190,34 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539998"
+     "url": "https://www.saare.events/node/1539964"
     }
    ],
-   "id": "751309124296",
+   "id": "a677be26a0f5",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saaremaa ooperipäevad 2027.Verdi. Maskiball",
+   "start": "2027-07-21T20:00",
+   "url": "https://www.saare.events/node/1536452",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare lossi ooperimaja",
+   "price": "252.00 -  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-10/505800.jpg?itok=NnIhbVvb",
+   "description": "",
+   "categories": [
+    "lava",
+    "pidu"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1536452"
+    }
+   ],
+   "id": "0104e5eff099",
    "theatre": true,
    "kuressaare": true
   },
