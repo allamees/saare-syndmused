@@ -27,6 +27,8 @@ allikad (veebilehed, iCal, API-d)
 | piletimaailm.com | HTML | Kuressaare Teatri etendused, ainult Saaremaal toimuvad |
 | Saaremaa Teataja | PDF | Valla kuine infoleht. Viimane number leitakse lehelt saaremaavald.ee/vallaleht ja sündmused loetakse rubriigist „Kultuuri- ja spordisündmused“. Sealt tuleb palju külade rahvamajade sündmusi. Kui lehe küljendus muutub, võib lugemine ebaõnnestuda ja siis tuleb parserit (`scraper/sources/teataja.py`) kohandada. |
 | Kuressaare Muusikakool | HTML | Kooli kalender kmk.edu.ee/kalender: õpilaskontserdid jm. Eksamid ja arvestused jäetakse välja. |
+| Saaremaa Muuseum | HTML | saaremaamuuseum.ee/sundmused: linnuse giidituurid, näitused, Teisipäevaklubi jm. |
+| ticketer.ee | HTML + JSON-LD | Piletimüük: Saare KEK LIVE kontserdid, I Land Sound jm. Ainult Saare maakonnas toimuvad. |
 | **lisasundmused.txt** | käsitsi | Sinu enda lisatud üritused (nt Facebookist nähtud). Vt allpool. |
 | saaremaavald.ee/sundmused | — | **Pole veel lisatud**: valla liides lubab päringuid ainult valla enda lehelt. |
 | Facebooki sündmused | — | **Ei ole võimalik**: Facebook nõuab sisselogimist ja keelab automaatse kogumise. |
