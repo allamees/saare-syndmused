@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:45+02:00",
+ "generated": "2026-12-04T09:51+02:00",
  "categories": [
   {
    "key": "film",
@@ -5028,7 +5028,7 @@
    "kuressaare": true
   },
   {
-   "title": "Koit Toome ja Karl-Erik Taukar",
+   "title": "Jõulukontsert: Koit Toome ja Karl-Erik Taukar",
    "start": "2026-12-17T19:00",
    "url": "https://www.piletilevi.ee/piletid/FQ5PLGXPZU/koit-toome-ja-karl-erik-taukar-joulukontserdid",
    "end": null,
@@ -5038,7 +5038,7 @@
    "image": "",
    "description": "",
    "categories": [
-    "muu"
+    "lava"
    ],
    "sources": [
     {
@@ -5046,7 +5046,7 @@
      "url": "https://www.piletilevi.ee/piletid/FQ5PLGXPZU/koit-toome-ja-karl-erik-taukar-joulukontserdid"
     }
    ],
-   "id": "312b9fad51d3",
+   "id": "ee692a3a90b9",
    "theatre": false,
    "kuressaare": true
   },
