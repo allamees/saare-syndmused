@@ -14,7 +14,7 @@ from ..common import Event, clean_text, get
 from .teataja import INESSIVE, PLACE_IN_TEXT
 
 NAME = "Kuressaare Muusikakool"
-LIST_URL = "https://kmk.edu.ee/kalender/"
+LIST_URL = "https://kuressaaremuusikakool.ee/kalender/"
 DEFAULT_PLACE = "Kuressaare Muusikakool"
 
 # Kooli sisemised kirjed, mis pole publikule mõeldud
