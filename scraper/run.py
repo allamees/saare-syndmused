@@ -16,7 +16,7 @@ from pathlib import Path
 
 from .categorize import CATEGORIES, categorize, is_kuressaare, is_theatre
 from .common import Event, fix_caps, now, strip_emoji, today
-from .sources import ical_sources, kultuurivara, lisasundmused, muusikakool, piletilevi, piletimaailm, saare_events, saaremaamuuseum, teataja, ticketer
+from .sources import ical_sources, lisasundmused, muusikakool, piletilevi, piletimaailm, saare_events, saaremaamuuseum, saaremang, teataja, ticketer
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "events.json"
@@ -28,13 +28,13 @@ SOURCES = [
     ("saare.events","https://www.saare.events/", saare_events.fetch),
     ("saaresport.ee", "https://www.saaresport.ee/voistlused/kalender/", ical_sources.fetch_saaresport),
     ("saaremaaspordikool.ee", "https://saaremaaspordikool.ee/kalender/", ical_sources.fetch_spordikool),
-    ("kultuurivara.ee", "https://www.kultuurivara.ee/", kultuurivara.fetch),
     ("piletilevi.ee", "https://www.piletilevi.ee/search?query=Kuressaare", piletilevi.fetch),
     ("piletimaailm.com", piletimaailm.SEARCH, piletimaailm.fetch),
     ("Saaremaa Teataja", teataja.LIST_URL, teataja.fetch),
     ("Kuressaare Muusikakool", muusikakool.LIST_URL, muusikakool.fetch),
     ("Saaremaa Muuseum", saaremaamuuseum.LIST_URL, saaremaamuuseum.fetch),
     ("ticketer.ee", ticketer.LIST_URL, ticketer.fetch),
+    ("Saare Mäng", saaremang.LIST_URL, saaremang.fetch),
 ]
 
 # Allikate eelistus ühendamisel (väiksem = eelistatum põhiandmete jaoks)

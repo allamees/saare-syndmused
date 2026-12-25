@@ -22,7 +22,7 @@ allikad (veebilehed, iCal, API-d)
 | saare.events | HTML | Peamine allikas. Samu andmeid näitavad ka **kadi.ee**, **minusaaremaa.ee** ja **visitsaaremaa.ee**, seega on need sellega kaetud. Sisaldab ka kinokava. |
 | saaresport.ee | iCal-voog | Spordivõistlused |
 | saaremaaspordikool.ee | iCal-voog | „SULETUD“ jms kirjed jäetakse välja |
-| kultuurivara.ee | REST API | |
+| Saare Mäng | HTML | saaremang.ee võistluskalender: sasku ja koroona. Ainult Saare maakonnas toimuvad; kindla kuupäevata read jäetakse vahele. |
 | piletilevi.ee | otsingu-API | Ainult Saare maakonna toimumiskohad. Piirab päringute sagedust (vt allpool). |
 | piletimaailm.com | HTML | Etendused ja kontserdid, mille toimumiskoht on Saare maakonnas (otsing koha järgi: Kuressaare, Saare, Orissaare, Muhu). Koht võetakse iga etenduse realt. |
 | Saaremaa Teataja | PDF | Valla kuine infoleht. Viimane number leitakse lehelt saaremaavald.ee/vallaleht ja sündmused loetakse rubriigist „Kultuuri- ja spordisündmused“. Sealt tuleb palju külade rahvamajade sündmusi. Kui lehe küljendus muutub, võib lugemine ebaõnnestuda ja siis tuleb parserit (`scraper/sources/teataja.py`) kohandada. |
