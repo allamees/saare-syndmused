@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:21+02:00",
+ "generated": "2026-12-25T23:20+02:00",
  "categories": [
   {
    "key": "film",
@@ -63,13 +63,6 @@
    "count": 14
   },
   {
-   "name": "kultuurivara.ee",
-   "url": "https://www.kultuurivara.ee/",
-   "ok": false,
-   "count": 0,
-   "error": "403 Client Error: Forbidden for url: https://www.kultuurivara.ee/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-25"
-  },
-  {
    "name": "piletilevi.ee",
    "url": "https://www.piletilevi.ee/search?query=Kuressaare",
    "ok": false,
@@ -105,6 +98,12 @@
    "url": "https://www.ticketer.ee/",
    "ok": true,
    "count": 5
+  },
+  {
+   "name": "Saare Mäng",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "ok": true,
+   "count": 12
   }
  ],
  "events": [
@@ -536,7 +535,7 @@
    "all_day": false,
    "location": "Thule Kino",
    "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/jumanji-open-world_poster.jpg?itok=8LufFubY",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/QYBqdNIbTiNqnRhPYoAaHqZfEgXVT4-metaanVtYW5qaS1hdmF0dWQtbWFhaWxtLXBvc3Rlci5qcGc%3D-.jpg?itok=2DLwFROx",
    "description": "",
    "categories": [
     "film"
@@ -1311,7 +1310,7 @@
    "all_day": false,
    "location": "Thule Kino",
    "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/jumanji-open-world_poster.jpg?itok=8LufFubY",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/QYBqdNIbTiNqnRhPYoAaHqZfEgXVT4-metaanVtYW5qaS1hdmF0dWQtbWFhaWxtLXBvc3Rlci5qcGc%3D-.jpg?itok=2DLwFROx",
    "description": "",
    "categories": [
     "film"
@@ -1859,6 +1858,29 @@
    "kuressaare": true
   },
   {
+   "title": "Saare Maakonna kv sasku üksikmäng 6. etapp",
+   "start": "2026-12-27T13:00",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Valjala Rahvamaja",
+   "price": "7 € / 5 €",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "bfa8042a6622",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Jumanji. Avatud maailm",
    "start": "2026-12-27T14:10",
    "url": "https://www.saare.events/node/1808959",
@@ -2334,7 +2356,7 @@
    "all_day": false,
    "location": "Thule Kino",
    "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/jumanji-open-world_poster.jpg?itok=8LufFubY",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/QYBqdNIbTiNqnRhPYoAaHqZfEgXVT4-metaanVtYW5qaS1hdmF0dWQtbWFhaWxtLXBvc3Rlci5qcGc%3D-.jpg?itok=2DLwFROx",
    "description": "",
    "categories": [
     "film"
@@ -3249,7 +3271,7 @@
    "all_day": false,
    "location": "Thule Kino",
    "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/jumanji-open-world_poster.jpg?itok=8LufFubY",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/QYBqdNIbTiNqnRhPYoAaHqZfEgXVT4-metaanVtYW5qaS1hdmF0dWQtbWFhaWxtLXBvc3Rlci5qcGc%3D-.jpg?itok=2DLwFROx",
    "description": "",
    "categories": [
     "film"
@@ -4345,12 +4367,12 @@
   {
    "title": "Talvekontsert Mägi-Johanson-Agan",
    "start": "2027-01-15T18:00",
-   "url": "https://www.saare.events/node/1775905",
+   "url": "https://www.saare.events/node/1779097",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Kultuurikeskus",
-   "price": "19.00 - 22.00 €",
-   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "location": "Kuressaare kultuurikeskus",
+   "price": "17.00 - 25.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Ma%CC%88gi_Piletilevi.png?itok=meOQtM69",
    "description": "",
    "categories": [
     "lava"
@@ -4358,16 +4380,39 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1775905"
+     "url": "https://www.saare.events/node/1779097"
     },
     {
      "name": "Saaremaa Teataja",
      "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
     }
    ],
-   "id": "83bdba6d8fe9",
+   "id": "0404f08876c9",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Saare Maakonna kv sasku üksikmäng mastikaotusega 1. etapp",
+   "start": "2027-01-15T18:45",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Rahvamaja",
+   "price": "7 € / 5 €",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "070f4f0571e2",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Saare maakonna kv koroona üksikmäng 1. etapp",
@@ -4386,6 +4431,10 @@
     {
      "name": "saaresport.ee",
      "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/"
+    },
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
    "id": "ed5201f5774b",
@@ -4409,6 +4458,10 @@
     {
      "name": "saaresport.ee",
      "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/"
+    },
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
    "id": "32b452ea9c4b",
@@ -4732,6 +4785,29 @@
    "kuressaare": true
   },
   {
+   "title": "Sasku paarismängu turniir Saarte cup 4. etapp",
+   "start": "2027-01-29T18:45",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Päevakeskus",
+   "price": "7 € / 5 €",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "d1cb5b525423",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
    "title": "Tantsufestival-võistlus tantsulaine",
    "start": "2027-01-30T12:00",
    "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/",
@@ -4806,6 +4882,29 @@
    "kuressaare": true
   },
   {
+   "title": "Saare Maakonna kv sasku üksikmäng 1. etapp",
+   "start": "2027-02-05T18:45",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Pärsama Rahvamaja",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "bb8aa98a0341",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus '' Meie, Inimesed''",
    "start": "2027-02-05T19:00",
    "url": "https://www.saare.events/node/1790809",
@@ -4845,6 +4944,10 @@
     {
      "name": "saaresport.ee",
      "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/"
+    },
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
    "id": "7a5d12188fb4",
@@ -4881,7 +4984,7 @@
   {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus ''Meie, Inimesed''",
    "start": "2027-02-06T19:00",
-   "url": "https://www.saare.events/node/1790616",
+   "url": "https://www.saare.events/node/1790726",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4894,7 +4997,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790616"
+     "url": "https://www.saare.events/node/1790726"
     }
    ],
    "id": "7da2efcd0ba6",
@@ -4918,6 +5021,10 @@
     {
      "name": "saaresport.ee",
      "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/"
+    },
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
    "id": "96efe7e19d98",
@@ -4968,6 +5075,29 @@
    ],
    "id": "d422f486dceb",
    "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Sasku paarismängu turniir Saarte cup 5. etapp",
+   "start": "2027-02-12T18:45",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Päevakeskus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "e4251fe67af7",
+   "theatre": false,
    "kuressaare": true
   },
   {
@@ -5068,6 +5198,29 @@
    ],
    "id": "b5af1623040e",
    "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Sasku paarismängu turniir Saarte cup 6. etapp",
+   "start": "2027-03-05",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": true,
+   "location": "Kuressaare Päevakeskus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "2ccb2df0b31b",
+   "theatre": false,
    "kuressaare": true
   },
   {
@@ -5346,6 +5499,29 @@
    "id": "81698cc47d53",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Saare Maakonna kv sasku üksikmäng mastikaotusega 2. etapp",
+   "start": "2027-03-25",
+   "url": "https://saaremang.ee/blog/76-2/",
+   "end": null,
+   "all_day": true,
+   "location": "Eikla Rahvamaja",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "ebebfc114c8f",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
@@ -6242,14 +6418,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
+   "title": "Saaremaa ooperipäevad 2027. ooperigala",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1540006",
+   "url": "https://www.saare.events/node/1536448",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 275.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
+   "price": "102.00 - 277.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505803.jpg?itok=h4szIboa",
    "description": "",
    "categories": [
     "lava",
@@ -6258,10 +6434,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540006"
+     "url": "https://www.saare.events/node/1536448"
     }
    ],
-   "id": "cb2b670b93b2",
+   "id": "9700ca38831e",
    "theatre": true,
    "kuressaare": true
   },
@@ -6290,14 +6466,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1536451",
+   "url": "https://www.saare.events/node/1540008",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "12.00 - 87.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
+   "price": "25.00 - 85.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
    "description": "",
    "categories": [
     "lava",
@@ -6306,10 +6482,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536451"
+     "url": "https://www.saare.events/node/1540008"
     }
    ],
-   "id": "c07efea3cab2",
+   "id": "5a1b65c7db0a",
    "theatre": true,
    "kuressaare": true
   }
