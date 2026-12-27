@@ -30,6 +30,7 @@ allikad (veebilehed, iCal, API-d)
 | Valjala, Muhu, Kaarma kogudus | Google Docs | Koguduse teenistuste kava; link võetakse koguduse veebilehelt. |
 | **teenistused.txt** | käsitsi | Korduvad teenistused (nt iga pühapäev 11:00), 60 päeva ette. |
 | piletilevi.ee | otsingu-API | Ainult Saare maakonna toimumiskohad. Piirab päringute sagedust (vt allpool). |
+| Kuressaare Teater | HTML + AJAX | kuressaareteater.ee/mangukava: oma ja külalisetendused; järgmised kuud küsitakse samamoodi nagu leht ise. |
 | piletimaailm.com | HTML | Etendused ja kontserdid, mille toimumiskoht on Saare maakonnas (otsing koha järgi: Kuressaare, Saare, Orissaare, Muhu). Koht võetakse iga etenduse realt. |
 | Saaremaa Teataja | PDF | Valla kuine infoleht. Viimane number leitakse lehelt saaremaavald.ee/vallaleht ja sündmused loetakse rubriigist „Kultuuri- ja spordisündmused“. Sealt tuleb palju külade rahvamajade sündmusi. Kui lehe küljendus muutub, võib lugemine ebaõnnestuda ja siis tuleb parserit (`scraper/sources/teataja.py`) kohandada. |
 | Kuressaare Muusikakool | HTML | Kooli kalender kmk.edu.ee/kalender: õpilaskontserdid jm. Eksamid ja arvestused jäetakse välja. |
