@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:41+02:00",
+ "generated": "2026-12-27T13:01+02:00",
  "categories": [
   {
    "key": "film",
@@ -58,8 +58,9 @@
   {
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "count": 0,
+   "error": "HTTPSConnectionPool(host='www.saaresport.ee', port=443): Max retries exceeded with url: /?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true (Cause"
   },
   {
    "name": "saaremaaspordikool.ee",
@@ -1779,27 +1780,23 @@
   {
    "title": "Kabemeistrivõistlused 2026",
    "start": "2026-12-29T12:00",
-   "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/",
-   "end": "2026-12-29T16:00",
+   "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/",
+   "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "Kohapeal registreerimine.",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/"
     }
    ],
-   "id": "585e621b59ce",
+   "id": "726e39a295b1",
    "theatre": false,
    "kuressaare": true
   },
@@ -2268,29 +2265,6 @@
    "kuressaare": true
   },
   {
-   "title": "Vana-aasta matk Allikaniidi allikatele ja Hiiemäele",
-   "start": "2026-12-30T12:00",
-   "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/",
-   "end": null,
-   "all_day": false,
-   "location": "Algus Laimjala mõisa parklast",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/"
-    }
-   ],
-   "id": "1686db1df152",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
    "title": "Jumanji. Avatud maailm",
    "start": "2026-12-30T12:30",
    "url": "https://www.saare.events/node/1810205",
@@ -2521,13 +2495,13 @@
    "kuressaare": true
   },
   {
-   "title": "Liikudes Tervemaks – Aastaloos",
+   "title": "LT 2026 Aastaloos",
    "start": "2026-12-30T18:00",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/",
+   "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "price": "",
    "image": "",
    "description": "",
    "categories": [
@@ -2535,15 +2509,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/"
     }
    ],
-   "id": "eb4535d7dad8",
+   "id": "ddfefa15bde9",
    "theatre": false,
    "kuressaare": true
   },
@@ -3363,39 +3333,12 @@
   },
   {
    "title": "Taliharja Vanakuri – talvine ultravõistlus",
-   "start": "2027-01-09T11:00",
+   "start": "2027-01-09",
    "url": "https://taliharjavanakuri.ee/",
    "end": "2027-01-10",
-   "all_day": false,
+   "all_day": true,
    "location": "Saaremaa",
    "price": "0 €",
-   "image": "",
-   "description": "Laupäev 9. jaanuar 2027\n8.00 avatakse mandaat, võistlusmaterjalide kättesaamine võistluskeskuses Saaremaa Rannahotellis Mändjalas\n9.40 bussid väljuvad 101 km starti\n11.00 Start 101 km\n11.30 stardibussid väljuvad Pehmo starti\n~12.20 Start Pehmo\n21.00 Kesklaager pakitakse kokku\n3.00. Tugipunkt pakitakse kokku (75 km (pehmo 30 km))\nPühapäev 10. jaanuar 2027\n11.00 Finiši teenused suletakse\nVõistluste…",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "Lisatud käsitsi",
-     "url": "https://taliharjavanakuri.ee/"
-    },
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/10-taliharja-vanakuri/"
-    }
-   ],
-   "id": "3fd7fd145ee1",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Voldemar Väli mälestusvõistlused maadluses",
-   "start": "2027-01-09T11:30",
-   "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare Spordihoone",
-   "price": "Tasuta",
    "image": "",
    "description": "",
    "categories": [
@@ -3403,11 +3346,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/"
+     "name": "Lisatud käsitsi",
+     "url": "https://taliharjavanakuri.ee/"
     }
    ],
-   "id": "24f994c34636",
+   "id": "3fd7fd145ee1",
    "theatre": false,
    "kuressaare": false
   },
@@ -3699,23 +3642,19 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 1. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 1. etapp",
    "start": "2027-01-16T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
    "location": "Muhu Spordihoone",
-   "price": "Tasuta",
+   "price": "7 € / 5 €",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/"
-    },
     {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
@@ -3726,29 +3665,25 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 2. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 2. etapp",
    "start": "2027-01-17T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "7 € / 5 €",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "32b452ea9c4b",
+   "id": "0d8fd725a3b8",
    "theatre": false,
    "kuressaare": false
   },
@@ -3799,13 +3734,13 @@
    "kuressaare": true
   },
   {
-   "title": "Pühapäev Spordiga 18.hooaeg II etapp",
+   "title": "Pühapäev spordiga 19H. III etapp",
    "start": "2027-01-17T11:00",
-   "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/",
+   "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "price": "",
    "image": "",
    "description": "",
    "categories": [
@@ -3813,15 +3748,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/"
     }
    ],
-   "id": "6bc6fe231125",
+   "id": "fe2592b3fe41",
    "theatre": false,
    "kuressaare": true
   },
@@ -3987,29 +3918,6 @@
    "kuressaare": true
   },
   {
-   "title": "Liikudes Tervemaks – Rahvusvaheline lumepäev",
-   "start": "2027-01-22",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare",
-   "price": "Tasuta",
-   "image": "",
-   "description": "www.saaremaaspordikool.ee",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/"
-    }
-   ],
-   "id": "a6b445b72756",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
    "url": "https://www.saare.events/node/1790542",
@@ -4031,29 +3939,6 @@
    "id": "330d9bc3dd45",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Muhu male- ja kabeturniir",
-   "start": "2027-01-23T12:00",
-   "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/",
-   "end": "2027-01-23T17:00",
-   "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/"
-    }
-   ],
-   "id": "43ed4db3da90",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Neil Simon \"Paljajalu pargis\"",
@@ -4345,30 +4230,26 @@
    "kuressaare": true
   },
   {
-   "title": "Tantsufestival-võistlus tantsulaine",
+   "title": "Maakondlik tantsu- ja liikumisfestival tantsulaine 2027",
    "start": "2027-01-30T12:00",
-   "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/",
+   "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a Kuressaare",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "JUHENDAJAD: Kavade registreerimine on avatud kuni 10.01.2027: https://www.saarecheer.eu/tantsulaine/registreerumine\nPublikupilet 10€, 9-aastased ja nooremad tasuta. Piletid müügil Fientas ja kohapeal.\nÜritust korraldab MTÜ Saaremaa Tantsutüdrukud\nLisainfo: https://www.saarecheer.eu/tantsulaine\nFB info SIIT",
+   "description": "Tickets: https://fienta.com/et/tantsufestival-voistlus-tantsulaine-2027.",
    "categories": [
     "sport",
     "pidu"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/"
     }
    ],
-   "id": "9aa76a7b0cb1",
+   "id": "257ec1ee5079",
    "theatre": false,
    "kuressaare": true
   },
@@ -4557,29 +4438,25 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 3. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 3. etapp",
    "start": "2027-02-06T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "7a5d12188fb4",
+   "id": "cc6fea89bf87",
    "theatre": false,
    "kuressaare": false
   },
@@ -4634,29 +4511,25 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 4. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 4. etapp",
    "start": "2027-02-07T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "96efe7e19d98",
+   "id": "84067d8c53b9",
    "theatre": false,
    "kuressaare": false
   },
