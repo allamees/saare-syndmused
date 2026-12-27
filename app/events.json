@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:33+02:00",
+ "generated": "2026-12-27T22:43+02:00",
  "categories": [
   {
    "key": "film",
@@ -80,7 +80,7 @@
    "url": "https://kuressaareteater.ee/mangukava/",
    "ok": false,
    "count": 5,
-   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7fc7f6d",
+   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7fd6c2f",
    "since": "2026-12-27T17:08+02:00"
   },
   {
@@ -1200,12 +1200,12 @@
      "url": "https://www.saare.events/node/1590724"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater",
      "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
     }
    ],
    "id": "4e467f1fcc6e",
@@ -1582,12 +1582,12 @@
      "url": "https://www.saare.events/node/1575118"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater",
      "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
     }
    ],
    "id": "bdeebd2430c6",
@@ -2119,12 +2119,12 @@
      "url": "https://www.saare.events/node/1575044"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater",
      "url": "https://www.piletimaailm.com/performances/153093"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "a5bd338a1776",
@@ -2633,12 +2633,12 @@
      "url": "https://www.saare.events/node/1575045"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater",
      "url": "https://www.piletimaailm.com/performances/153093"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "d4659b72d330",
@@ -3810,12 +3810,12 @@
   {
    "title": "Talvekontsert Mägi-Johanson-Agan",
    "start": "2027-01-15T18:00",
-   "url": "https://www.saare.events/node/1775905",
+   "url": "https://www.saare.events/node/1779097",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Kultuurikeskus",
-   "price": "19.00 - 22.00 €",
-   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "location": "Kuressaare kultuurikeskus",
+   "price": "17.00 - 25.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Ma%CC%88gi_Piletilevi.png?itok=meOQtM69",
    "description": "",
    "categories": [
     "lava"
@@ -3823,14 +3823,14 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1775905"
+     "url": "https://www.saare.events/node/1779097"
     },
     {
      "name": "Saaremaa Teataja",
      "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
     }
    ],
-   "id": "83bdba6d8fe9",
+   "id": "0404f08876c9",
    "theatre": false,
    "kuressaare": true
   },
@@ -4090,7 +4090,7 @@
   {
    "title": "Hymn",
    "start": "2027-01-20T19:00",
-   "url": "https://www.piletimaailm.com/performances/155169-hymn?lang=et_EE",
+   "url": "https://uusteater.ee/lavastused/hymn",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
@@ -4102,12 +4102,12 @@
    ],
    "sources": [
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155169-hymn?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://uusteater.ee/lavastused/hymn"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155169-hymn?lang=et_EE"
     }
    ],
    "id": "0c510d103c55",
@@ -4138,9 +4138,9 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1791641",
+   "url": "https://www.saare.events/node/1790542",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4153,7 +4153,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1791641"
+     "url": "https://www.saare.events/node/1790542"
     }
    ],
    "id": "330d9bc3dd45",
@@ -4179,12 +4179,12 @@
      "url": "https://www.saare.events/node/1678009"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "a4ac773d4b95",
@@ -4375,12 +4375,12 @@
      "url": "https://www.saare.events/node/1678010"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "007d050c9f45",
@@ -4711,12 +4711,12 @@
      "url": "https://www.saare.events/node/1788832"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
     }
    ],
    "id": "cea682569955",
@@ -4726,7 +4726,7 @@
   {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus ''Meie, Inimesed''",
    "start": "2027-02-06T19:00",
-   "url": "https://www.saare.events/node/1790616",
+   "url": "https://www.saare.events/node/1790726",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4739,7 +4739,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790616"
+     "url": "https://www.saare.events/node/1790726"
     }
    ],
    "id": "7da2efcd0ba6",
@@ -4933,7 +4933,7 @@
   {
    "title": "Tõll",
    "start": "2027-02-11T13:15",
-   "url": "https://www.piletimaailm.com/performances/124316-toll?lang=et_EE",
+   "url": "https://kuressaareteater.ee/repertuaar/toll/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
@@ -4945,12 +4945,12 @@
    ],
    "sources": [
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/124316-toll?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/toll/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/124316-toll?lang=et_EE"
     }
    ],
    "id": "d422f486dceb",
@@ -5160,12 +5160,12 @@
      "url": "https://www.saare.events/node/1678012"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "fc82c279a0ca",
@@ -5191,12 +5191,12 @@
      "url": "https://www.saare.events/node/1678014"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "b5af1623040e",
@@ -5498,12 +5498,12 @@
      "url": "https://www.saare.events/node/1788839"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
     }
    ],
    "id": "fad48d2957d4",
@@ -5529,12 +5529,12 @@
      "url": "https://www.saare.events/node/1788873"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
     }
    ],
    "id": "59091b8ec44e",
@@ -5583,12 +5583,12 @@
      "url": "https://www.saare.events/node/1805740"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/156043-vaike-tudruk-kes-armastas-liialt-tuletikke?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kellerteater.ee/lavastused/vaike-tydruk"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/156043-vaike-tudruk-kes-armastas-liialt-tuletikke?lang=et_EE"
     }
    ],
    "id": "1ee1c9bf0dfc",
@@ -5637,12 +5637,12 @@
      "url": "https://www.saare.events/node/1788874"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
     }
    ],
    "id": "791a4d3ecba4",
@@ -5698,7 +5698,7 @@
   {
    "title": "Koleda tüdruku päevaraamat",
    "start": "2027-03-17T13:00",
-   "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE",
+   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
@@ -5710,12 +5710,12 @@
    ],
    "sources": [
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
     }
    ],
    "id": "3d08aa14d387",
@@ -5741,12 +5741,12 @@
      "url": "https://www.saare.events/node/1788883"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
     }
    ],
    "id": "c1d99e62750a",
@@ -5795,12 +5795,12 @@
      "url": "https://www.saare.events/node/1788878"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "bee89c9ad3a8",
@@ -6072,12 +6072,12 @@
      "url": "https://www.saare.events/node/1788834"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
     }
    ],
    "id": "fd6c136f61cb",
@@ -6264,12 +6264,12 @@
      "url": "https://www.saare.events/node/1789068"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
     }
    ],
    "id": "5df96ed0f5a4",
@@ -6318,12 +6318,12 @@
      "url": "https://www.saare.events/node/1788885"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
     }
    ],
    "id": "f9c6f22d13cd",
@@ -6349,12 +6349,12 @@
      "url": "https://www.saare.events/node/1788875"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
     }
    ],
    "id": "156264ae68ca",
@@ -6476,12 +6476,12 @@
      "url": "https://www.saare.events/node/1783364"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/149265-stockmann-yard-kaubamaja-kurikaelad?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://www.piletimaailm.com/performances/149265"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/149265-stockmann-yard-kaubamaja-kurikaelad?lang=et_EE"
     }
    ],
    "id": "1a184c66a418",
@@ -6507,12 +6507,12 @@
      "url": "https://www.saare.events/node/1805777"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
     }
    ],
    "id": "1d7c46d49d5b",
@@ -6538,12 +6538,12 @@
      "url": "https://www.saare.events/node/1805706"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
     }
    ],
    "id": "7496b6d474f4",
@@ -6592,12 +6592,12 @@
      "url": "https://www.saare.events/node/1727796"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://www.rakvereteater.ee/lasteaed-0"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
     }
    ],
    "id": "a5402d7058be",
@@ -6623,12 +6623,12 @@
      "url": "https://www.saare.events/node/1727795"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://www.rakvereteater.ee/lasteaed-0"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
     }
    ],
    "id": "2bb1387f6c57",
@@ -6769,12 +6769,12 @@
      "url": "https://www.saare.events/node/1678017"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
     }
    ],
    "id": "6d812eb4478f",
@@ -6823,12 +6823,12 @@
      "url": "https://www.saare.events/node/1678018"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
     }
    ],
    "id": "d3ec91e4637c",
@@ -6947,12 +6947,12 @@
      "url": "https://www.saare.events/node/1805774"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
     }
    ],
    "id": "164c13dbd526",
@@ -6979,12 +6979,12 @@
      "url": "https://www.saare.events/node/1805775"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
     }
    ],
    "id": "ca7a45cd5a59",
@@ -7011,12 +7011,12 @@
      "url": "https://www.saare.events/node/1805776"
     },
     {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
-    },
-    {
      "name": "Kuressaare Teater (järgmised kuud)",
      "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
     }
    ],
    "id": "2222744b955c",
@@ -7191,26 +7191,26 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1536450",
+   "url": "https://www.saare.events/node/1539964",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "92.00 - 117.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
+   "price": "90.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536450"
+     "url": "https://www.saare.events/node/1539964"
     }
    ],
-   "id": "5b32a3378c80",
+   "id": "a677be26a0f5",
    "theatre": true,
    "kuressaare": true
   },
@@ -7311,26 +7311,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Bizet. Carmen",
+   "title": "Saaremaa ooperipäevad 2027.Bizet. Carmen",
    "start": "2027-07-23T20:00",
-   "url": "https://www.saare.events/node/1540002",
+   "url": "https://www.saare.events/node/1536449",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "95.00 - 250.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Carmen_1500x785px.jpg?itok=WG2l6x5x",
+   "price": "-  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505802.jpg?itok=mijKbJsD",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540002"
+     "url": "https://www.saare.events/node/1536449"
     }
    ],
-   "id": "a492632e3486",
+   "id": "89bf18188f31",
    "theatre": true,
    "kuressaare": true
   },
@@ -7383,14 +7383,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. ooperigala",
+   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1536448",
+   "url": "https://www.saare.events/node/1540006",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "277.00 -  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505803.jpg?itok=a6rZBWQR",
+   "price": "100.00 - 275.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
    "description": "",
    "categories": [
     "lava",
@@ -7399,10 +7399,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536448"
+     "url": "https://www.saare.events/node/1540006"
     }
    ],
-   "id": "9700ca38831e",
+   "id": "cb2b670b93b2",
    "theatre": true,
    "kuressaare": true
   },
@@ -7454,14 +7454,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1540008",
+   "url": "https://www.saare.events/node/1536451",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "25.00 - 85.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
+   "price": "12.00 - 87.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
    "description": "",
    "categories": [
     "lava",
@@ -7470,10 +7470,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540008"
+     "url": "https://www.saare.events/node/1536451"
     }
    ],
-   "id": "5a1b65c7db0a",
+   "id": "c07efea3cab2",
    "theatre": true,
    "kuressaare": true
   },
