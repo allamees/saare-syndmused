@@ -12,6 +12,7 @@ CATEGORIES = [
     ("sport", "Sport ja liikumine", ""),
     ("pidu", "Pidu ja festival", ""),
     ("koolitus", "Koolitus ja loeng", ""),
+    ("kirik", "Kirik", ""),
     ("muu", "Muu", ""),
 ]
 
@@ -31,6 +32,7 @@ _SOURCE_MAP = [
 
 # Märksõnad pealkirjas
 _TITLE_MAP = [
+    (r"jumalateenistus|\bmissa\b|liturgia", "kirik"),
     (r"kontsert|ansambel|orkest|\bkoor|muusika|\bdj\b|ooper|jazz|bänd|laulu?(õhtu|tund|ring)|plaadiesitlus|orel", "lava"),
     (r"teater|etendus|lavastus|tantsu?(etendus|lavastus)|ballett|stand-?up|komöödia|näitemäng|tsirkus", "lava"),
     (r"\bfilm|kino(õhtu|seanss)?\b", "film"),
@@ -82,6 +84,9 @@ _SPORT_PLACE = re.compile(r"spordikeskus|spordihoone|spordihall|staadion|võimla
 
 
 def categorize(title: str, raw_categories: list[str], description: str = "", location: str = "") -> list[str]:
+    # Teenistuste allikad: ainult "Kirik"
+    if "Kirik" in raw_categories:
+        return ["kirik"]
     found: list[str] = []
 
     def add(k):

@@ -1,0 +1,14 @@
+# Korduvad teenistused. Rea kuju:  Päev | Kell | Nimi | Koht | Link
+# Päev: P (iga pühapäev), L (laupäev), "P 1,3" (kuu 1. ja 3.), "P 2,v" (2. ja viimane)
+# Rida, mis algab märgiga #, ei lähe lehele. Kihelkonna loetakse koguduse kalendrist.
+P | 11:00 | Jumalateenistus | Kuressaare Laurentiuse kirik | https://kuressaare.eelk.ee/
+# Püha loetakse koguduse teadetest (puha.eelk.ee)
+P | 13:00 | Jumalateenistus | Kärla Maarja-Magdaleena kirik | https://eelk.ee/inc.kogudused_jt.php
+P | 15:00 | Jumalateenistus | Mustjala kirik | https://eelk.ee/inc.kogudused_jt.php
+P 1,3 | 15:00 | Jumalateenistus | Orissaare Püha Vaimu kirik | https://eelk.ee/inc.kogudused_jt.php
+
+# Kontrolli kogudusest ja eemalda rea algusest # :
+# Karja: talvel pastoraadis ja harvem kui igal nädalal
+# P | 11:00 | Jumalateenistus | Karja kirik | https://karja.eelk.ee/
+# Pöide: veebileht on rivist väljas
+# P 1,3 | 13:30 | Jumalateenistus | Pöide Maarja kirik | https://poidekirik.ee/

@@ -23,6 +23,11 @@ allikad (veebilehed, iCal, API-d)
 | saaresport.ee | iCal-voog | Spordivõistlused |
 | saaremaaspordikool.ee | iCal-voog | „SULETUD“ jms kirjed jäetakse välja |
 | Saare Mäng | HTML | saaremang.ee võistluskalender: sasku ja koroona. Ainult Saare maakonnas toimuvad; kindla kuupäevata read jäetakse vahele. |
+| Kihelkonna kogudus | HTML | kihelkonnakogudus.ee kirikukalender. |
+| Püha Jakobi kogudus | HTML | puha.eelk.ee kuuteated (teenistused ja sündmused). |
+| Õigeusu kirik (EAÕK) | HTML | eoc.ee Pärnu ja Saare piiskopkonna kuukava; ainult Saaremaa ja Muhu kirikud. |
+| Valjala, Muhu, Kaarma kogudus | Google Docs | Koguduse teenistuste kava; link võetakse koguduse veebilehelt. |
+| **teenistused.txt** | käsitsi | Korduvad teenistused (nt iga pühapäev 11:00), 60 päeva ette. |
 | piletilevi.ee | otsingu-API | Ainult Saare maakonna toimumiskohad. Piirab päringute sagedust (vt allpool). |
 | piletimaailm.com | HTML | Etendused ja kontserdid, mille toimumiskoht on Saare maakonnas (otsing koha järgi: Kuressaare, Saare, Orissaare, Muhu). Koht võetakse iga etenduse realt. |
 | Saaremaa Teataja | PDF | Valla kuine infoleht. Viimane number leitakse lehelt saaremaavald.ee/vallaleht ja sündmused loetakse rubriigist „Kultuuri- ja spordisündmused“. Sealt tuleb palju külade rahvamajade sündmusi. Kui lehe küljendus muutub, võib lugemine ebaõnnestuda ja siis tuleb parserit (`scraper/sources/teataja.py`) kohandada. |
