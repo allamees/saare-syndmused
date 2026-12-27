@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:32+02:00",
+ "generated": "2026-12-27T22:33+02:00",
  "categories": [
   {
    "key": "film",
@@ -80,7 +80,7 @@
    "url": "https://kuressaareteater.ee/mangukava/",
    "ok": false,
    "count": 0,
-   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7fa791f"
+   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7fc7f6d"
   },
   {
    "name": "Kuressaare Teater (järgmised kuud)",
@@ -93,7 +93,7 @@
    "name": "piletimaailm.com",
    "url": "https://www.piletimaailm.com/performances/search?venue%5Bname%5D=Kuressaare&commit=Otsi",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "name": "Saaremaa Teataja",
@@ -1054,10 +1054,6 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1534921"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
     }
    ],
    "id": "0b72aae6f4b9",
