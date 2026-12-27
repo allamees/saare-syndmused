@@ -10,6 +10,7 @@ import re
 from datetime import date
 
 from ..common import ET_MONTHS, Event, clean_text, get, infer_year, today
+from .piletilevi import SAARE_PLACES
 
 NAME = "Kuressaare Teater"
 NAME_NEXT = "Kuressaare Teater (järgmised kuud)"
@@ -21,6 +22,15 @@ MONTHS_AHEAD = 6
 def _field(block: str, cls: str) -> str:
     m = re.search(rf'class="item-calendar__{cls}"[^>]*>(.*?)</(?:div|h2)>', block, re.S)
     return " ".join(clean_text(m.group(1)).split()) if m else ""
+
+
+# Teater annab etendusi ka mandril — jätame ainult Saare maakonna mängupaigad
+SAARE_VENUE = re.compile(r"\b(?:" + SAARE_PLACES.pattern + r")\b", re.I)
+SAARE_ADDRESS = re.compile(r"\b(kuressaare|saaremaa|saare maakond|saare mk|muhu)\b", re.I)
+
+
+def in_saare(venue: str, address: str) -> bool:
+    return bool(SAARE_VENUE.search(venue) or SAARE_ADDRESS.search(address))
 
 
 def split_title(raw: str) -> tuple[str, str]:
@@ -54,6 +64,9 @@ def parse(page: str, year: int | None = None) -> list[Event]:
             start += f"T{int(t.group(1)):02d}:{t.group(2)}"
         link = re.search(r'item-calendar__title[^>]*>\s*<a[^>]*href="([^"]+)"', block)
         place = re.search(r'item-calendar__address[^>]*>\s*<strong>(.*?)</strong>', block, re.S)
+        venue = clean_text(place.group(1)) if place else ""
+        if venue and not in_saare(venue, _field(block, "address")):
+            continue
         troupe = _field(block, "theater-name")
         kind = _field(block, "tipe")
         info = [author, troupe if troupe != NAME else "", _field(block, "duration")]
@@ -65,7 +78,7 @@ def parse(page: str, year: int | None = None) -> list[Event]:
             all_day=not t,
             url=link.group(1) if link else LIST_URL,
             source=NAME,
-            location=clean_text(place.group(1)) if place else NAME,
+            location=venue or NAME,
             description=" · ".join(x for x in info if x),
             raw_categories=[kind] if kind else ["Teater"],
         ))
@@ -101,7 +114,7 @@ def fetch() -> list[Event]:
     if nxt:
         year = int(nxt.group(1)) - (1 if nxt.group(2) == "01" else 0)
     out = parse(page, year)
-    if not out and 'class="event-id-' in page:
+    if 'class="event-id-' in page and 'item-calendar__date' not in page:
         raise RuntimeError("mängukava ei õnnestunud lugeda — lehe ülesehitus on muutunud?")
     if "calendar-block" not in page:
         raise RuntimeError("mängukava plokki ei leitud — lehe ülesehitus on muutunud?")
@@ -126,7 +139,7 @@ def fetch_next() -> list[Event]:
         for e in events:
             e.source = NAME_NEXT
         out += events
-        if not events and "calendar-empty" not in page:
+        if not events and "calendar-empty" not in page and "item-calendar__date" not in page:
             unknown = " ".join(r.text.split())[:120]
     if not out and unknown:
         raise RuntimeError(f"järgmiste kuude vastus oli tundmatu: {unknown!r}")
