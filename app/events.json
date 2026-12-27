@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:11+02:00",
+ "generated": "2026-12-27T16:55+02:00",
  "categories": [
   {
    "key": "film",
@@ -73,6 +73,19 @@
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Forbidden for url: https://www.piletilevi.ee/api/v1/search?query=Kuressaare&language=et&page=1&pageSize=36&sortBy=score&sortOrder=DESC"
+  },
+  {
+   "name": "Kuressaare Teater",
+   "url": "https://kuressaareteater.ee/mangukava/",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "Kuressaare Teater (järgmised kuud)",
+   "url": "https://kuressaareteater.ee/mangukava/",
+   "ok": false,
+   "count": 0,
+   "error": "järgmiste kuude vastus oli tundmatu: '{\"update\":true,\"output_html\":\"<li class=\\\\\"calendar-empty\\\\\">\\\\n <div class=\\\\\"item-calendar__column item-calendar__column_2'"
   },
   {
    "name": "piletimaailm.com",
@@ -1031,7 +1044,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-04/AS_2_1.jpg?h=866b9321&itok=4KdqlgxD",
-   "description": "",
+   "description": "Aarne Mägi · 1.20 h",
    "categories": [
     "lava"
    ],
@@ -1039,6 +1052,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1534921"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
     },
     {
      "name": "piletimaailm.com",
@@ -1173,7 +1190,7 @@
    "location": "Kuressaare Teater",
    "price": "4.00 - 12.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kaval_Ants_kodukas_1920x627px.jpg?itok=khHdTVXB",
-   "description": "",
+   "description": "Aarne Mägi · 50 min",
    "categories": [
     "lava"
    ],
@@ -1181,6 +1198,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1590724"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
     },
     {
      "name": "piletimaailm.com",
@@ -1551,7 +1572,7 @@
    "location": "Kuressaare Teater",
    "price": "15.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/DSC_5272.jpg?h=359ab99f&itok=r37MuSOZ",
-   "description": "",
+   "description": "Mari Kujanpää · 1.20 h",
    "categories": [
     "lava"
    ],
@@ -1559,6 +1580,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1575118"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
     },
     {
      "name": "piletimaailm.com",
@@ -2088,7 +2113,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/1920x1080.jpg?itok=p0mi7NFo",
-   "description": "",
+   "description": "Neil Simon · 2.30 h · Välja müüdud",
    "categories": [
     "lava"
    ],
@@ -2096,6 +2121,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1575044"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://www.piletimaailm.com/performances/153093"
     },
     {
      "name": "piletimaailm.com",
@@ -2625,7 +2654,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/1920x1080.jpg?itok=p0mi7NFo",
-   "description": "",
+   "description": "Neil Simon · 2.30 h · Välja müüdud",
    "categories": [
     "lava"
    ],
@@ -2633,6 +2662,10 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1575045"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://www.piletimaailm.com/performances/153093"
     },
     {
      "name": "piletimaailm.com",
@@ -4033,9 +4066,9 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1790542",
+   "url": "https://www.saare.events/node/1791641",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4048,7 +4081,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790542"
+     "url": "https://www.saare.events/node/1791641"
     }
    ],
    "id": "330d9bc3dd45",
@@ -6936,26 +6969,26 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1539964",
+   "url": "https://www.saare.events/node/1536450",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "90.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
+   "price": "92.00 - 117.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539964"
+     "url": "https://www.saare.events/node/1536450"
     }
    ],
-   "id": "a677be26a0f5",
+   "id": "5b32a3378c80",
    "theatre": true,
    "kuressaare": true
   },
@@ -6984,26 +7017,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Fado-muusika õhtu. Lissaboni Öö",
+   "title": "Saaremaa ooperipäevad. Fado-muusika õhtu. Lissaboni Öö",
    "start": "2027-07-22T20:00",
-   "url": "https://www.saare.events/node/1536454",
+   "url": "https://www.saare.events/node/1540000",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "82.00 - 152.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505801.jpg?itok=zutrTQE3",
+   "price": "80.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fado_1500x785px.jpg?itok=mCmewrOX",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536454"
+     "url": "https://www.saare.events/node/1540000"
     }
    ],
-   "id": "d544df43d27d",
+   "id": "935458b2db9b",
    "theatre": true,
    "kuressaare": true
   },
@@ -7056,26 +7089,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027.Bizet. Carmen",
+   "title": "Saaremaa ooperipäevad. Bizet. Carmen",
    "start": "2027-07-23T20:00",
-   "url": "https://www.saare.events/node/1536449",
+   "url": "https://www.saare.events/node/1540002",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "-  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505802.jpg?itok=mijKbJsD",
+   "price": "95.00 - 250.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Carmen_1500x785px.jpg?itok=WG2l6x5x",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536449"
+     "url": "https://www.saare.events/node/1540002"
     }
    ],
-   "id": "89bf18188f31",
+   "id": "a492632e3486",
    "theatre": true,
    "kuressaare": true
   },
@@ -7128,14 +7161,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
+   "title": "Saaremaa ooperipäevad 2027. ooperigala",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1540006",
+   "url": "https://www.saare.events/node/1536448",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 275.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
+   "price": "277.00 -  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505803.jpg?itok=a6rZBWQR",
    "description": "",
    "categories": [
     "lava",
@@ -7144,10 +7177,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540006"
+     "url": "https://www.saare.events/node/1536448"
     }
    ],
-   "id": "cb2b670b93b2",
+   "id": "9700ca38831e",
    "theatre": true,
    "kuressaare": true
   },
