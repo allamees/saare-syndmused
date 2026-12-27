@@ -7,10 +7,9 @@ from __future__ import annotations
 
 import json
 import re
-import time
 from datetime import date
 
-from ..common import ET_MONTHS, Event, _session, clean_text, get, infer_year, today
+from ..common import ET_MONTHS, Event, clean_text, get, infer_year, today
 
 NAME = "Kuressaare Teater"
 NAME_NEXT = "Kuressaare Teater (järgmised kuud)"
@@ -113,26 +112,22 @@ def fetch_next() -> list[Event]:
     """Järgmised kuud."""
     out: list[Event] = []
     y, m = today().year, today().month
-    empty, last = 0, ""
+    unknown = ""
     for _ in range(MONTHS_AHEAD):
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
-        time.sleep(0.5)
-        r = _session.post(
+        # Leht ise küsib kuud GET-päringuga (parameetrid aadressis)
+        r = get(
             AJAX_URL,
-            data={"action": "post_handler", "month": f"{y}-{m:02d}", "post_type": "mangukava"},
+            params={"action": "post_handler", "month": f"{y}-{m:02d}", "post_type": "mangukava"},
             headers={"X-Requested-With": "XMLHttpRequest", "Referer": LIST_URL},
-            timeout=30,
         )
-        r.raise_for_status()
-        last = r.text
-        events = [e for e in parse(_html_in(r.text), y) if e.start.startswith(f"{y}-{m:02d}")]
+        page = _html_in(r.text)
+        events = [e for e in parse(page, y) if e.start.startswith(f"{y}-{m:02d}")]
         for e in events:
             e.source = NAME_NEXT
         out += events
-        empty = 0 if events else empty + 1
-        if empty == 2:
-            break
-    if not out:
-        snippet = " ".join(last.split())[:120]
-        raise RuntimeError(f"järgmiste kuude vastus oli tundmatu: {snippet!r}")
+        if not events and "calendar-empty" not in page:
+            unknown = " ".join(r.text.split())[:120]
+    if not out and unknown:
+        raise RuntimeError(f"järgmiste kuude vastus oli tundmatu: {unknown!r}")
     return out
