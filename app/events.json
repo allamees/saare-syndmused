@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:50+02:00",
+ "generated": "2026-12-27T08:32+02:00",
  "categories": [
   {
    "key": "film",
@@ -32,6 +32,11 @@
    "icon": ""
   },
   {
+   "key": "kirik",
+   "label": "Kirik",
+   "icon": ""
+  },
+  {
    "key": "muu",
    "label": "Muu",
    "icon": ""
@@ -48,13 +53,14 @@
    "name": "saare.events",
    "url": "https://www.saare.events/",
    "ok": true,
-   "count": 212
+   "count": 183
   },
   {
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTPSConnectionPool(host='www.saaresport.ee', port=443): Max retries exceeded with url: /?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true (Cause"
   },
   {
    "name": "saaremaaspordikool.ee",
@@ -79,7 +85,7 @@
    "name": "Saaremaa Teataja",
    "url": "https://www.saaremaavald.ee/vallaleht",
    "ok": true,
-   "count": 12
+   "count": 6
   },
   {
    "name": "Kuressaare Muusikakool",
@@ -91,19 +97,61 @@
    "name": "Saaremaa Muuseum",
    "url": "https://saaremaamuuseum.ee/sundmused/",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "ticketer.ee",
    "url": "https://www.ticketer.ee/",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "Saare Mäng",
    "url": "https://saaremang.ee/blog/76-2/",
    "ok": true,
    "count": 12
+  },
+  {
+   "name": "Kihelkonna kogudus",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "ok": true,
+   "count": 77
+  },
+  {
+   "name": "Korduvad teenistused",
+   "url": "",
+   "ok": true,
+   "count": 31
+  },
+  {
+   "name": "Valjala kogudus",
+   "url": "https://valjala.eelk.ee/",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "name": "Muhu kogudus",
+   "url": "https://muhu.eelk.ee/",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "Kaarma kogudus",
+   "url": "https://kaarma.eelk.ee/",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "name": "Õigeusu kirik (EAÕK)",
+   "url": "https://www.eoc.ee/koguduste-uudised/",
+   "ok": true,
+   "count": 24
+  },
+  {
+   "name": "Püha Jakobi kogudus",
+   "url": "https://puha.eelk.ee/",
+   "ok": true,
+   "count": 18
   }
  ],
  "events": [
@@ -365,14 +413,14 @@
    "kuressaare": true
   },
   {
-   "title": "Laimjala rahvamaja Aastalõpupidu",
-   "start": "2026-12-25",
-   "url": "https://www.saare.events/node/1626440",
-   "end": "2026-12-26",
+   "title": "Aastalõpupidu",
+   "start": "2026-12-26",
+   "url": "https://www.saare.events/node/1765937",
+   "end": "2026-12-27",
    "all_day": true,
-   "location": "Laimjala rahvamaja",
-   "price": "30.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-10/1ef8524cae856a6587ee4473f857602aa57209.jpg?itok=kNLrUxug",
+   "location": "Sandla Rahvamaja",
+   "price": "25.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/5d1b7fb450f0740cd9c39c09a5bf09bdbf93bf.png?itok=y1ChQjzA",
    "description": "",
    "categories": [
     "lava",
@@ -381,22 +429,22 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1626440"
+     "url": "https://www.saare.events/node/1765937"
     }
    ],
-   "id": "b44891fd0e0a",
+   "id": "de79aad8d2b8",
    "theatre": false,
    "kuressaare": false
   },
   {
-   "title": "Mustjala aastalõpupidu",
-   "start": "2026-12-25",
-   "url": "https://www.saare.events/node/1741422",
-   "end": "2026-12-26",
+   "title": "Jõulumekiga aastalõpupidu Kihelkonnal",
+   "start": "2026-12-26",
+   "url": "https://www.saare.events/node/1798871",
+   "end": "2026-12-27",
    "all_day": true,
-   "location": "Mustjala rahvamaja",
-   "price": "25.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/c876695a1bde079deca7747bdd6d5aaebc3003.png?itok=wfOWhFMb",
+   "location": "Kihelkonna rahvamaja",
+   "price": "20.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/b8c96f9229bab26a8c9b14e1eb0b063778e13c.png?itok=Xcc4Lf76",
    "description": "",
    "categories": [
     "lava",
@@ -405,10 +453,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1741422"
+     "url": "https://www.saare.events/node/1798871"
     }
    ],
-   "id": "1ddb4fca097e",
+   "id": "fec5b91aedae",
    "theatre": false,
    "kuressaare": false
   },
@@ -437,714 +485,15 @@
    "kuressaare": false
   },
   {
-   "title": "Lauamängude mitmevõistlus",
-   "start": "2026-12-26T10:00",
-   "url": "https://www.saaresport.ee/event/lauamangude-mitmevoistlus/",
-   "end": null,
-   "all_day": false,
-   "location": "Valjala rahvamaja @ Saaremaa",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/lauamangude-mitmevoistlus/"
-    }
-   ],
-   "id": "32607d1f876c",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Pekist Priiks x Saare Sörk",
-   "start": "2026-12-26T10:00",
-   "url": "https://www.saaresport.ee/event/pekist-priiks-x-saare-sork/",
-   "end": null,
-   "all_day": false,
-   "location": "Kgunemine Kuressaare kesklinna kuuse juures @ Saaremaa",
-   "price": "Tasuta",
-   "image": "",
-   "description": "PEKIST PRIIKS x Saare Sörk\nArmas Sörkija!\nAasta lõpp on ideaalne aeg üks mõnus jooks ette võtta ja pühadepraadidele veidi tuult alla teha!\nSel aastal saab Pekist Priiks jooksurõõmust osa nii Tartus kui ka Saaremaal – meie võtame vahvast ettevõtmisest eeskuju ja paneme ka Saaremaal sammud liikuma!\nOled oodatud 26. detsembril kell 10.00 ühisele Pekist Priiks jooksule!\nDistants: 21 km Rütm: 6 min…",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/pekist-priiks-x-saare-sork/"
-    }
-   ],
-   "id": "5622baa4fe81",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Asterix. Nuubia kuningriik",
-   "start": "2026-12-26T11:15",
-   "url": "https://www.saare.events/node/1809241",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/9Ood7M93S5SP5eyh2jfN875gL6vp3F-metaYXN0ZXJpeC1udXViaWEta3VuaW5ncmlpay1wb3N0ZXIuanBn-.jpg?itok=N5UzlQnC",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809241"
-    }
-   ],
-   "id": "7c6a64c8b1fc",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jõuluvana töökoda",
-   "start": "2026-12-26T11:30",
-   "url": "https://www.saare.events/node/1809242",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/08ldEQ9MVymQwgHNY8oGxxURuLMS5C-metaam91bHV2YW5hLXRvb2tvZGEtcG9zdGVyLmpwZw%3D%3D-.jpg?itok=am4P5Oa-",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809242"
-    }
-   ],
-   "id": "d113a99fdcbe",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Talvine Lossipäev Kuressaare linnuses",
-   "start": "2026-12-26T12:00",
-   "url": "https://www.saare.events/node/1747407",
-   "end": "2026-12-26T16:00",
-   "all_day": false,
-   "location": "Kuressaare linnus",
-   "price": "9.00 - 12.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/2612__talvine-lossip2ev__A3_page-0001%20%281%29.jpg?itok=-yWK9Y-g",
-   "description": "",
-   "categories": [
-    "naitus",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1747407"
-    },
-    {
-     "name": "Saaremaa Muuseum",
-     "url": "https://linnus.samu.ee/mis-toimub/talvine-lossipaev-2026/"
-    }
-   ],
-   "id": "4cae6cd77744",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Taritu jõulupidu",
-   "start": "2026-12-26T12:00",
-   "url": "https://www.saare.events/node/1709090",
-   "end": "2026-12-26T14:00",
-   "all_day": false,
-   "location": "Taritu rahvamaja",
-   "price": "Tasuta",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/f38b4d78889de81e7085c51de56281d5488001.png?itok=z48KKCYX",
-   "description": "esinevad Kristin & Sander duo, külla tuleb jõuluvana, üritus on tasuta, info 527 0436",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1709090"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "bad1f505080a",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Teelistemaja jõuluajal",
-   "start": "2026-12-26T12:00",
-   "url": "https://www.saare.events/node/1804853",
-   "end": null,
-   "all_day": false,
-   "location": "Teelistemaja, Anseküla",
-   "price": "Tasuta",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/teelistemaja%20j%C3%B5uluajal.jpg?itok=x3Cyx0GI",
-   "description": "",
-   "categories": [
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1804853"
-    }
-   ],
-   "id": "746946f18b9c",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Trollipoiss Krussi",
-   "start": "2026-12-26T12:00",
-   "url": "https://www.saare.events/node/1808394",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/CurlyBurly_EE_Apollo_EPstr_2592x3840.jpg?itok=OZLYCB_D",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808394"
-    }
-   ],
-   "id": "6d9ffd7251ff",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jumanji. Avatud maailm",
-   "start": "2026-12-26T12:15",
-   "url": "https://www.saare.events/node/1808395",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Jumanji3_EE_Totem_Apollo_EPstr_2592x3840.jpg?itok=lOoZzhL-",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808395"
-    }
-   ],
-   "id": "1271683e696d",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Angry Birds: Kurjad linnud - 3. film",
-   "start": "2026-12-26T13:00",
-   "url": "https://www.saare.events/node/1809243",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/IFTGjH4o5RJuRMhPFRBKOJzeQrJjd6-metaYW5ncnktYmlyZHMta3VyamFkLWxpbm51ZC0zLWZpbG0tcG9zdGVyLmpwZw%3D%3D-.jpg?itok=t7ulroN1",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809243"
-    }
-   ],
-   "id": "6ee0cfcccf29",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Trollipoiss Krussi",
-   "start": "2026-12-26T13:15",
-   "url": "https://www.saare.events/node/1809244",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/P06xz1fmj0lilYRmMyobI909cY7RSL-metaY3VybHktYnVybHktcG9zdGVyLmpwZw%3D%3D-.jpg?itok=qe93_4GT",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809244"
-    }
-   ],
-   "id": "d410b9011953",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Angry Birds: Kurjad linnud - 3. film",
-   "start": "2026-12-26T14:00",
-   "url": "https://www.saare.events/node/1808396",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/AngryBirds3-2592x3840.jpg?itok=nW5YNIgp",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808396"
-    }
-   ],
-   "id": "5f1ae4d5831c",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jõulumaa loomadega",
-   "start": "2026-12-26T14:00",
-   "url": "https://www.saare.events/node/1798872",
-   "end": null,
-   "all_day": false,
-   "location": "Veeriku tall",
-   "price": "5.00 - 8.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/tALVEJ%C3%95ULUMAA%20LOOMADEGA%20%281%29.png?itok=XpBQptKP",
-   "description": "",
-   "categories": [
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1798872"
-    }
-   ],
-   "id": "74d631d3f6e9",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Düün: kolmas osa",
-   "start": "2026-12-26T15:00",
-   "url": "https://www.saare.events/node/1809245",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/JVXqwTOjkMHtYRBvr328AFrXhVjczR-metaZHV1bi1rb2xtYXMtb3NhLXBvc3Rlci5qcGc%3D-.jpg?itok=GeZV_bZd",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809245"
-    }
-   ],
-   "id": "ad97562bbf03",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Tasujad: Doktor Doomi sünd",
-   "start": "2026-12-26T15:00",
-   "url": "https://www.saare.events/node/1808397",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Avengers-Doomsday-2592x3840.jpg?itok=VPKjurap",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808397"
-    }
-   ],
-   "id": "ed659ea09607",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Sa võid näha kõike",
-   "start": "2026-12-26T15:15",
-   "url": "https://www.saare.events/node/1809246",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/cbAfaxpU3qBFqszvIIUrQ0L4H9ySAE-metac2Etdm9pZC1uYWhhLWtvaWtlLXBvc3Rlci5qcGc%3D-.jpg?itok=ORV4RaAx",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809246"
-    }
-   ],
-   "id": "efdd95c07af8",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Angry Birds: Kurjad linnud - 3. film",
-   "start": "2026-12-26T16:15",
-   "url": "https://www.saare.events/node/1808398",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/AngryBirds3-2592x3840.jpg?itok=nW5YNIgp",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808398"
-    }
-   ],
-   "id": "1747672421b8",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jumanji. Avatud maailm",
-   "start": "2026-12-26T18:00",
-   "url": "https://www.saare.events/node/1809247",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/QYBqdNIbTiNqnRhPYoAaHqZfEgXVT4-metaanVtYW5qaS1hdmF0dWQtbWFhaWxtLXBvc3Rlci5qcGc%3D-.jpg?itok=2DLwFROx",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809247"
-    }
-   ],
-   "id": "8fbab23f67f6",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Jõulukontsert - \"Ooperikõla küünlasäras kasvuhoones\"",
-   "start": "2026-12-26T18:00",
-   "url": "https://www.saare.events/node/1691080",
-   "end": null,
-   "all_day": false,
-   "location": "Saarelill, Väike-Saadu talu, Valjala-Nurme küla, Saaremaa",
-   "price": "35.00 - 39.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/J%C3%B5ulukontsert%20%283%29%20fb%20event.png?itok=xSvZ16W_",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1691080"
-    }
-   ],
-   "id": "4a057065d9fd",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Jõulupidu Mait Maltisega ja Mikko Maltisega. \"Veedame jõulud koos\" Salme rahvamajas",
-   "start": "2026-12-26T18:00",
-   "url": "https://www.saare.events/node/1771229",
-   "end": "2026-12-27",
-   "all_day": false,
-   "location": "Salme rahvamaja",
-   "price": "25.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/bd86b9f092a0bb5676ec181cd2337ba5e658b4.jpg?itok=uJiqhUQj",
-   "description": "Üks mõnus, soe ja südamlik jõulupidu, kus tunned end justkui kodus! Jõulud on koosolemise, rõõmu ja heade hetkede aeg! Kujuta ette mõnusat jõuluhõngu, sooja kaminavalgust, head muusikat, naeru ja armsaid inimesi. Just sellist õhtut tahamegi teile pakkuda! Jõulumeeleolu ja tantsurõõmu loovad Mait Maltis ja Mikko Maltis; videodiskor Urmas Rämmal. Külla tuleb ka jõuluvana! Lastele (kui on neid soovi…",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1771229"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "b7dabcd86177",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Düün: kolmas osa",
-   "start": "2026-12-26T18:15",
-   "url": "https://www.saare.events/node/1808399",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/EE_DUNE3_VERT_STANDOFF_2764x4096_INTL.jpg?itok=jZGXNqgs",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808399"
-    }
-   ],
-   "id": "b8dc7fda3578",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Tasujad: Doktor Doomi sünd",
-   "start": "2026-12-26T18:30",
-   "url": "https://www.saare.events/node/1808400",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Avengers-Doomsday-2592x3840.jpg?itok=VPKjurap",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808400"
-    }
-   ],
-   "id": "b5f3dccac34a",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Metsik hobu üheksa",
-   "start": "2026-12-26T18:45",
-   "url": "https://www.saare.events/node/1809248",
-   "end": null,
-   "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/DZN9bdp4UL0iln70fc6A1VTBXyW9zc-metabWV0c2lrLWhvYnUtdWhla3NhLXBvc3Rlci5qcGc%3D-.jpg?itok=PUx-PJO6",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809248"
-    }
-   ],
-   "id": "4b48e6d42a06",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Saare KEK live- Siiri Sisask- Oma laulud",
-   "start": "2026-12-26T19:00",
-   "url": "https://www.saare.events/node/1612461",
-   "end": "2026-12-26T22:00",
-   "all_day": false,
-   "location": "SAARE KEK MUUSEUM",
-   "price": "20.00 - 30.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-10/KEK_siiri%20sisask_sotsmeedia_1920x1005_FB.jpg?itok=ZeTPcDxq",
-   "description": "SAARE KEK LIVE programmi raames toimub kohtumine Eesti armastatud laulja ja näitleja Siiri Sisaskiga, kelle loomingulised väljendusvahendid on aja jooksul ulatunud oma mitmekesisuses-\nlaulmise, filminäitlemise, varietee-kabaree, 12 erineva mängufilmi, sügavalt isikliku muusikalise omaloomingu, ning raamatute kirjutamiseni.",
-   "categories": [
-    "naitus",
-    "pidu",
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1612461"
-    },
-    {
-     "name": "ticketer.ee",
-     "url": "https://www.ticketer.ee/saare-kek-live-siiri-sisask/"
-    }
-   ],
-   "id": "eee7f34f5bf2",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Vestlusõhtute sari „Ikkagi inimene“ – külas Tiit Trofimov",
-   "start": "2026-12-26T19:00",
-   "url": "https://www.saare.events/node/1807470",
-   "end": null,
-   "all_day": false,
-   "location": "Pritsumaja Pizz&Pub, 2. korrus",
-   "price": "27.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/3a3d9334-fb44-48fb-af0a-20cc75335097.jpeg?itok=J0kcnOPF",
-   "description": "",
-   "categories": [
-    "muu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1807470"
-    }
-   ],
-   "id": "74c28523a76a",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Aastalõpupidu",
-   "start": "2026-12-26T20:00",
-   "url": "https://www.saare.events/node/1765937",
-   "end": "2026-12-27",
-   "all_day": false,
-   "location": "Sandla Rahvamaja",
-   "price": "25.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/5d1b7fb450f0740cd9c39c09a5bf09bdbf93bf.png?itok=y1ChQjzA",
-   "description": "Tantsuks mängib ansambel Mis Siis, õhtut juhib Rasmus Tüüts, show-programm tantsutrupilt Showstep ja peo lõpetab videodisko, VJ Elar Merelaid. Pilet 25 €, müügil Fienta.com, Sandla rahvamajas ja poes. Kohtade broneerimine 5302 5620, broneeritud kohad palume välja osta hiljemalt 19. detsembriks. Lauale võta ise kaasa head-paremat, avatud ka kohvik",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1765937"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "de79aad8d2b8",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Jõulumekiga aastalõpupidu Kihelkonnal",
-   "start": "2026-12-26T20:00",
-   "url": "https://www.saare.events/node/1798871",
-   "end": "2026-12-27",
-   "all_day": false,
-   "location": "Kihelkonna rahvamaja",
-   "price": "20.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/b8c96f9229bab26a8c9b14e1eb0b063778e13c.png?itok=Xcc4Lf76",
-   "description": "info 527 0436",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1798871"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "fec5b91aedae",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Särav aastalõpu Lümanda rahvamajas//Madis Arro & Reminders",
-   "start": "2026-12-26T20:00",
-   "url": "https://www.saare.events/node/1735279",
-   "end": null,
-   "all_day": false,
-   "location": "Lümanda Rahvamaja",
-   "price": "25.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/39b18fe5fd4d4a4306caad5de0bc85536188b1.png?itok=dcc4mdOD",
-   "description": "",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1735279"
-    }
-   ],
-   "id": "eb642c30c6b2",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Särav aastalõpupidu – Madis Arro & Reminders",
-   "start": "2026-12-26T20:00",
-   "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf",
-   "end": null,
-   "all_day": false,
-   "location": "Laimjala",
-   "price": "",
-   "image": "",
-   "description": "Õhtujuht ja DJ Kristjan Lepp. Laud kata ise hea ja paremaga. Pildid jäädvustab fotopeegel. Piletid müügil Fienta.com lehel ja rahvamajas",
-   "categories": [
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "078658dd7655",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
    "title": "Õdus jõuluõhtu",
-   "start": "2026-12-26T20:00",
+   "start": "2026-12-26",
    "url": "https://www.saare.events/node/1770184",
    "end": "2026-12-27",
-   "all_day": false,
+   "all_day": true,
    "location": "Karja Rahvamaja",
    "price": "15.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/8430cf91275c862985ce35a1498f79ed828338.jpg?itok=QauJMPwh",
-   "description": "tantsu, üllatusi ja toredat seltskonda. Pidutuju loob Aare Tomson. Eelmüügipilt 15 €, samal päeval 20 €",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -1152,10 +501,6 @@
     {
      "name": "saare.events",
      "url": "https://www.saare.events/node/1770184"
-    },
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
     }
    ],
    "id": "67ae5a906bdc",
@@ -1163,94 +508,71 @@
    "kuressaare": false
   },
   {
-   "title": "Tasujad: Doktor Doomi sünd",
-   "start": "2026-12-26T20:30",
-   "url": "https://www.saare.events/node/1809249",
+   "title": "Liturgia",
+   "start": "2026-12-27T10:00",
+   "url": "https://www.eoc.ee/uudised-teated/teenistused-p-rnu-ja-saare-piiskopkonnas-detsembrikuus/",
    "end": null,
    "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/YFUd1DlvczeVrH5X87DsjrM5ZqrN4z-metadGFzdWphZC1kb2t0b3ItZG9vbWktc3VuZC1wb3N0ZXIuanBn-.jpg?itok=vx8WMRj_",
+   "location": "Kuressaare õigeusu kirik",
+   "price": "",
+   "image": "",
    "description": "",
    "categories": [
-    "film"
+    "kirik"
    ],
    "sources": [
     {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809249"
+     "name": "Õigeusu kirik (EAÕK)",
+     "url": "https://www.eoc.ee/uudised-teated/teenistused-p-rnu-ja-saare-piiskopkonnas-detsembrikuus/"
     }
    ],
-   "id": "077f3d1a3ffe",
+   "id": "1d5ed96568a2",
    "theatre": false,
    "kuressaare": true
   },
   {
-   "title": "Armastatu",
-   "start": "2026-12-26T21:15",
-   "url": "https://www.saare.events/node/1809250",
+   "title": "Jumalateenistus",
+   "start": "2026-12-27T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
    "end": null,
    "all_day": false,
-   "location": "Thule Kino",
-   "price": "4.00 - 10.50 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/BBAX7sT9mvfnrmaOUEU09USzbgulBS-metaYXJtYXN0YXR1LXBvc3Rlci5qcGc%3D-.jpg?itok=IiuvEExv",
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
    "description": "",
    "categories": [
-    "film"
+    "kirik"
    ],
    "sources": [
     {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1809250"
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
     }
    ],
-   "id": "cca839a5acf8",
+   "id": "067377e11eda",
    "theatre": false,
-   "kuressaare": true
+   "kuressaare": false
   },
   {
-   "title": "Jumanji. Avatud maailm",
-   "start": "2026-12-26T21:20",
-   "url": "https://www.saare.events/node/1808401",
+   "title": "Jumalateenistus",
+   "start": "2026-12-27T11:00",
+   "url": "https://kuressaare.eelk.ee/",
    "end": null,
    "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Jumanji3_EE_Totem_Apollo_EPstr_2592x3840.jpg?itok=lOoZzhL-",
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
    "description": "",
    "categories": [
-    "film"
+    "kirik"
    ],
    "sources": [
     {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808401"
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
     }
    ],
-   "id": "9656f3f5227a",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Uustulnuk",
-   "start": "2026-12-26T21:40",
-   "url": "https://www.saare.events/node/1808402",
-   "end": null,
-   "all_day": false,
-   "location": "Apollo Kino Saaremaa",
-   "price": "4.69 - 8.29 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Incomer_2592x3840.jpg?itok=GLrCnWGj",
-   "description": "",
-   "categories": [
-    "film"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1808402"
-    }
-   ],
-   "id": "ffe30ac6ba6c",
+   "id": "0c96fef3e279",
    "theatre": false,
    "kuressaare": true
   },
@@ -1393,6 +715,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2026-12-27T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "928ef4349b86",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saare Maakonna kv sasku üksikmäng 6. etapp",
    "start": "2026-12-27T13:00",
    "url": "https://saaremang.ee/blog/76-2/",
@@ -1483,6 +828,29 @@
    "id": "1c940a076161",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2026-12-27T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "fecaaa55fb96",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Tasujad: Doktor Doomi sünd",
@@ -2402,27 +1770,23 @@
   {
    "title": "Kabemeistrivõistlused 2026",
    "start": "2026-12-29T12:00",
-   "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/",
-   "end": "2026-12-29T16:00",
+   "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/",
+   "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "Kohapeal registreerimine.",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/"
     }
    ],
-   "id": "585e621b59ce",
+   "id": "726e39a295b1",
    "theatre": false,
    "kuressaare": true
   },
@@ -2891,29 +2255,6 @@
    "kuressaare": true
   },
   {
-   "title": "Vana-aasta matk Allikaniidi allikatele ja Hiiemäele",
-   "start": "2026-12-30T12:00",
-   "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/",
-   "end": null,
-   "all_day": false,
-   "location": "Algus Laimjala mõisa parklast",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/"
-    }
-   ],
-   "id": "1686db1df152",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
    "title": "Jumanji. Avatud maailm",
    "start": "2026-12-30T12:30",
    "url": "https://www.saare.events/node/1810205",
@@ -3144,13 +2485,13 @@
    "kuressaare": true
   },
   {
-   "title": "Liikudes Tervemaks – Aastaloos",
+   "title": "LT 2026 Aastaloos",
    "start": "2026-12-30T18:00",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/",
+   "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "price": "",
    "image": "",
    "description": "",
    "categories": [
@@ -3158,15 +2499,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/"
     }
    ],
-   "id": "eb4535d7dad8",
+   "id": "ddfefa15bde9",
    "theatre": false,
    "kuressaare": true
   },
@@ -3483,6 +2820,98 @@
    "kuressaare": false
   },
   {
+   "title": "Missa",
+   "start": "2026-12-31T15:00",
+   "url": "https://kaarma.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kaarma talvekirik (pastoraat)",
+   "price": "",
+   "image": "",
+   "description": "Vana-aasta",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kaarma kogudus",
+     "url": "https://kaarma.eelk.ee/"
+    }
+   ],
+   "id": "5d3a999fd53d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Missa",
+   "start": "2026-12-31T17:00",
+   "url": "https://valjala.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Valjala talvekirik (pastoraat)",
+   "price": "",
+   "image": "",
+   "description": "Vana-aasta",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Valjala kogudus",
+     "url": "https://valjala.eelk.ee/"
+    }
+   ],
+   "id": "c98102d036a7",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Vana-aasta õhtu jumalateenistus armulauaga",
+   "start": "2026-12-31T17:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "07ade0c7a3ac",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Missa",
+   "start": "2026-12-31T19:00",
+   "url": "https://muhu.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Muhu Katariina kirik",
+   "price": "",
+   "image": "",
+   "description": "Vana-aasta",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Muhu kogudus",
+     "url": "https://muhu.eelk.ee/"
+    }
+   ],
+   "id": "6884b14cf4ac",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Aastavahetuse pidu Aste rahvamajas",
    "start": "2026-12-31T21:00",
    "url": "https://www.saare.events/node/1606286",
@@ -3534,6 +2963,52 @@
    "kuressaare": false
   },
   {
+   "title": "Uusaasta palvus kirikus, palveküünalde süütamine",
+   "start": "2027-01-01T00:20",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "e6a78c5c2ac3",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Billie ja võlumaailm",
+   "start": "2027-01-01T13:00",
+   "url": "https://www.saare.events/node/1811064",
+   "end": null,
+   "all_day": false,
+   "location": "Apollo Kino Saaremaa",
+   "price": "4.69 - 8.29 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Hexed_2592x3840fixed.jpg?itok=PKETTpKe",
+   "description": "",
+   "categories": [
+    "film"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1811064"
+    }
+   ],
+   "id": "7101456f0bed",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
    "title": "Ipizza live - Hovery Covery",
    "start": "2027-01-01T21:00",
    "url": "https://www.saare.events/node/1806171",
@@ -3558,6 +3033,121 @@
     }
    ],
    "id": "6817cd28fd22",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-03T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "7ab28d181ab8",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-03T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "5ede451a42a2",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-03T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "836a28dd3a4f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-03T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "a3cc7d0af297",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-03T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Püha Vaimu kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "9a5934ab305c",
    "theatre": false,
    "kuressaare": false
   },
@@ -3706,39 +3296,12 @@
   },
   {
    "title": "Taliharja Vanakuri – talvine ultravõistlus",
-   "start": "2027-01-09T11:00",
+   "start": "2027-01-09",
    "url": "https://taliharjavanakuri.ee/",
    "end": "2027-01-10",
-   "all_day": false,
+   "all_day": true,
    "location": "Saaremaa",
    "price": "0 €",
-   "image": "",
-   "description": "Laupäev 9. jaanuar 2027\n8.00 avatakse mandaat, võistlusmaterjalide kättesaamine võistluskeskuses Saaremaa Rannahotellis Mändjalas\n9.40 bussid väljuvad 101 km starti\n11.00 Start 101 km\n11.30 stardibussid väljuvad Pehmo starti\n~12.20 Start Pehmo\n21.00 Kesklaager pakitakse kokku\n3.00. Tugipunkt pakitakse kokku (75 km (pehmo 30 km))\nPühapäev 10. jaanuar 2027\n11.00 Finiši teenused suletakse\nVõistluste…",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "Lisatud käsitsi",
-     "url": "https://taliharjavanakuri.ee/"
-    },
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/10-taliharja-vanakuri/"
-    }
-   ],
-   "id": "3fd7fd145ee1",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Voldemar Väli mälestusvõistlused maadluses",
-   "start": "2027-01-09T11:30",
-   "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare Spordihoone",
-   "price": "Tasuta",
    "image": "",
    "description": "",
    "categories": [
@@ -3746,11 +3309,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/"
+     "name": "Lisatud käsitsi",
+     "url": "https://taliharjavanakuri.ee/"
     }
    ],
-   "id": "24f994c34636",
+   "id": "3fd7fd145ee1",
    "theatre": false,
    "kuressaare": false
   },
@@ -3824,6 +3387,98 @@
    "id": "327292b560ad",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Kolmekuningapäeva jumalateenistus armulauaga peale seda kohvilaud",
+   "start": "2027-01-10T10:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "d5f34d058fcb",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-10T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "905f5836b1ac",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-10T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "7b5050b2d0ee",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-10T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "d703886c9b87",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Ballett „Luikede järv“",
@@ -3950,23 +3605,19 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 1. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 1. etapp",
    "start": "2027-01-16T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
    "location": "Muhu Spordihoone",
-   "price": "Tasuta",
+   "price": "7 € / 5 €",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/"
-    },
     {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
@@ -3977,40 +3628,13 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 2. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 2. etapp",
    "start": "2027-01-17T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
-   "image": "",
-   "description": "www.saaremang.ee",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/"
-    },
-    {
-     "name": "Saare Mäng",
-     "url": "https://saaremang.ee/blog/76-2/"
-    }
-   ],
-   "id": "32b452ea9c4b",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Pühapäev Spordiga 18.hooaeg II etapp",
-   "start": "2027-01-17T11:00",
-   "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "7 € / 5 €",
    "image": "",
    "description": "",
    "categories": [
@@ -4018,15 +3642,80 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/"
-    },
+     "name": "Saare Mäng",
+     "url": "https://saaremang.ee/blog/76-2/"
+    }
+   ],
+   "id": "0d8fd725a3b8",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-17T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "f8a26efd6a82",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-17T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "9cadf2900d57",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Pühapäev spordiga 19H. III etapp",
+   "start": "2027-01-17T11:00",
+   "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "sport"
+   ],
+   "sources": [
     {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/"
     }
    ],
-   "id": "6bc6fe231125",
+   "id": "fe2592b3fe41",
    "theatre": false,
    "kuressaare": true
   },
@@ -4052,6 +3741,98 @@
    "id": "f32754d3adeb",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-01-17T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "274987f4ce0f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-17T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "753ad96a3321",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-17T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "ea80c74bfd40",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-17T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Püha Vaimu kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "e117eb6df4d9",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Hymn",
@@ -4100,29 +3881,6 @@
    "kuressaare": true
   },
   {
-   "title": "Liikudes Tervemaks – Rahvusvaheline lumepäev",
-   "start": "2027-01-22",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare",
-   "price": "Tasuta",
-   "image": "",
-   "description": "www.saaremaaspordikool.ee",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/"
-    }
-   ],
-   "id": "a6b445b72756",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
    "url": "https://www.saare.events/node/1790542",
@@ -4144,29 +3902,6 @@
    "id": "330d9bc3dd45",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Muhu male- ja kabeturniir",
-   "start": "2027-01-23T12:00",
-   "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/",
-   "end": "2027-01-23T17:00",
-   "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/"
-    }
-   ],
-   "id": "43ed4db3da90",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Neil Simon \"Paljajalu pargis\"",
@@ -4244,6 +3979,121 @@
    "id": "609ea4868e5a",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-24T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "cce12432e95f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-24T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "9cd614cfe64d",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-01-24T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "079683b3d50e",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-24T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "1567fb989dc2",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-24T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "4e71151834f2",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Neil Simon \"Paljajalu pargis\"",
@@ -4343,30 +4193,26 @@
    "kuressaare": true
   },
   {
-   "title": "Tantsufestival-võistlus tantsulaine",
+   "title": "Maakondlik tantsu- ja liikumisfestival tantsulaine 2027",
    "start": "2027-01-30T12:00",
-   "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/",
+   "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a Kuressaare",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "JUHENDAJAD: Kavade registreerimine on avatud kuni 10.01.2027: https://www.saarecheer.eu/tantsulaine/registreerumine\nPublikupilet 10€, 9-aastased ja nooremad tasuta. Piletid müügil Fientas ja kohapeal.\nÜritust korraldab MTÜ Saaremaa Tantsutüdrukud\nLisainfo: https://www.saarecheer.eu/tantsulaine\nFB info SIIT",
+   "description": "Tickets: https://fienta.com/et/tantsufestival-voistlus-tantsulaine-2027.",
    "categories": [
     "sport",
     "pidu"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/"
     }
    ],
-   "id": "9aa76a7b0cb1",
+   "id": "257ec1ee5079",
    "theatre": false,
    "kuressaare": true
   },
@@ -4392,6 +4238,98 @@
    "id": "4c20ef5523ba",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-31T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "cbe1c0ad3e51",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-31T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "f021b337e092",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-31T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "f7f8f829b51d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-01-31T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "e1056047c0af",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Saaremaa kunstiklubi aastanäitus „Mis värvi on punane?“",
@@ -4463,29 +4401,25 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 3. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 3. etapp",
    "start": "2027-02-06T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "7a5d12188fb4",
+   "id": "cc6fea89bf87",
    "theatre": false,
    "kuressaare": false
   },
@@ -4540,29 +4474,163 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 4. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 4. etapp",
    "start": "2027-02-07T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "96efe7e19d98",
+   "id": "84067d8c53b9",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-07T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "f1501c73c676",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus armulauaga",
+   "start": "2027-02-07T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "9ad1d1e22fb6",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-02-07T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "d386687e3c42",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-07T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "478cd7752acc",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-07T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "04feef51cfbb",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-07T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Püha Vaimu kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "bc8a7d5c7a02",
    "theatre": false,
    "kuressaare": false
   },
@@ -4682,6 +4750,121 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-02-14T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "933c1ae05aea",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-14T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "7106e33b0395",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-02-14T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "60240aaef305",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-14T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "57c2679a749a",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-14T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "09244d41ecfe",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Neil Simon \"Paljajalu pargis\"",
    "start": "2027-02-14T16:00",
    "url": "https://www.saare.events/node/1678012",
@@ -4734,6 +4917,236 @@
    "id": "b5af1623040e",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-21T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "55014ee0192f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-21T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "fb0e72f75356",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-02-21T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "cdedd522402d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-21T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "0e8ba721b99d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-21T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "d9e939a01884",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-21T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Püha Vaimu kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "0436cacbd997",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Pärja asetamine Vabadussõja ausamba juurde",
+   "start": "2027-02-24T10:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "721f547b6558",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Vabariigi aastapäeva muusikaline palvus",
+   "start": "2027-02-24T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "4ee9016448e4",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-28T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "8087e5901fc8",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Pühapäevakool pastoraadis",
+   "start": "2027-02-28T12:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "0e33440d10ea",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Sasku paarismängu turniir Saarte cup 6. etapp",
@@ -4811,6 +5224,29 @@
    "id": "59091b8ec44e",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus armulauaga",
+   "start": "2027-03-07T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "7906aa912d26",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Kellerteater esitab: \"Väike tüdruk, kes armastas liialt tuletikke\"",
@@ -4911,6 +5347,29 @@
    "id": "df0cead4f9ac",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-03-14T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "9c32ed88a196",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Koleda tüdruku päevaraamat",
@@ -5036,6 +5495,29 @@
    "kuressaare": true
   },
   {
+   "title": "Palmipuudepüha jumalateenistus",
+   "start": "2027-03-21T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna pastoraat",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "114660d1c674",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saare Maakonna kv sasku üksikmäng mastikaotusega 2. etapp",
    "start": "2027-03-25",
    "url": "https://saaremang.ee/blog/76-2/",
@@ -5055,6 +5537,75 @@
     }
    ],
    "id": "ebebfc114c8f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Suure Neljapäeva jumalateenistus armulauaga",
+   "start": "2027-03-25T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "7d77440d6cfd",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Suure Reede jumalateenistus armulauaga",
+   "start": "2027-03-26T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "bb8548fc0451",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Ülestõusmispüha jumalateenistus",
+   "start": "2027-03-29T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "5d1e8ab624a3",
    "theatre": false,
    "kuressaare": false
   },
@@ -5286,6 +5837,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-04-04T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "d83aebb7fef3",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Neil Simon \"Paljajalu pargis\"",
    "start": "2027-04-10T19:00",
    "url": "https://www.saare.events/node/1789068",
@@ -5311,6 +5885,29 @@
    "id": "5df96ed0f5a4",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-04-11T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "68f36b8efb53",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Aarne Mägi \"Abruka sõda\"",
@@ -5388,6 +5985,75 @@
    "id": "e96feed83b0c",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-04-18T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "1e9fdaa588d5",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-04-25T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "119be0de7086",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-05-02T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "3d616307ce5b",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Kriminaalkomöödia ''Stockmann Yard - Kaubamaja kurikaelad'' / Vana Baskini Teater",
@@ -5471,6 +6137,29 @@
    "kuressaare": true
   },
   {
+   "title": "Emadepäeva jumalateenistus",
+   "start": "2027-05-09T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "39f194d88a25",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Lasteaed / Rakvere Teater",
    "start": "2027-05-11T19:00",
    "url": "https://www.saare.events/node/1727796",
@@ -5525,6 +6214,75 @@
    "kuressaare": true
   },
   {
+   "title": "Nelipüha jumalateenistus armulauaga",
+   "start": "2027-05-16T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "2cefa68b01c0",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Kolmainupüha jumalateenistus armulauaga",
+   "start": "2027-05-23T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "421e2fdde364",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-05-30T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "f1b5a592e7fc",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saaremaa Pojengifestival 2027",
    "start": "2027-06-01",
    "url": "https://www.saare.events/node/1617083",
@@ -5544,6 +6302,29 @@
     }
    ],
    "id": "fa13c10c75a6",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus armulauaga",
+   "start": "2027-06-06T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "0dab27d787bf",
    "theatre": false,
    "kuressaare": false
   },
@@ -5575,6 +6356,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-06-13T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "004aa36af4ef",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Tiit Palu \"Tormide poeg\"- Lisaetendused 2027",
    "start": "2027-06-13T19:00",
    "url": "https://www.saare.events/node/1678018",
@@ -5602,6 +6406,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-06-20T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "baf4b4883b0e",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saaremaa Jaanituli 2027",
    "start": "2027-06-23T18:00",
    "url": "https://www.saare.events/node/1623932",
@@ -5623,6 +6450,52 @@
    "id": "bb467ceffb76",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Surnuaiapühapüha jumalateenistus Kihelkonna kalmistul, musitseerib Kuressaare Linnaorkestri puhkpilliansambel, kell 12.30 armulauapalvus kirikus",
+   "start": "2027-06-24T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kalmistu",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "6c45d137bd8b",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-06-27T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "b70e90e699b9",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Jaan Tätte \"Ristumine peateega ehk Muinasjutt kuldsest kalakesest\". Lisaetendused 2027",
@@ -5709,6 +6582,98 @@
    "kuressaare": true
   },
   {
+   "title": "XXXII Kirikumuusikapäevade kontsert",
+   "start": "2027-07-02T19:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "ba84234d8cb5",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "XXXII Kirikumuusikapäevade kontsert Hortus Musicus",
+   "start": "2027-07-03T19:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "82fafa351a9d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "XXXII Kirikumuusikapäevade Kontsert - Jumalateenistus",
+   "start": "2027-07-04T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "a0ea39a415d4",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Kirgastamispüha jumalateenistus armulauaga",
+   "start": "2027-07-11T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "39661e17cd97",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "I Land Sound 2027",
    "start": "2027-07-15T18:00",
    "url": "https://www.saare.events/node/1540004",
@@ -5759,6 +6724,29 @@
    "id": "842e7a8e5786",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-07-18T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "fbb92f391858",
+   "theatre": false,
+   "kuressaare": false
   },
   {
    "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
@@ -6001,6 +6989,29 @@
    "kuressaare": true
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-07-25T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "aadd82ea5815",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
    "url": "https://www.saare.events/node/1536451",
@@ -6023,6 +7034,489 @@
    "id": "c07efea3cab2",
    "theatre": true,
    "kuressaare": true
+  },
+  {
+   "title": "Jumalateenistus armulauaga",
+   "start": "2027-08-01T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "cf85f6633df9",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-08-08T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "1485b9c641c1",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-08-15T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "4048991076cc",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-08-22T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "7ec29fd76db2",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-08-29T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "eb074b14aaa5",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-09-05T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "a3ddcc9f1b74",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-09-12T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "b786bae90820",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-09-19T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "29414034b4ce",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Koguduse aastapäeva jumalateenistus armulauaga kirikus",
+   "start": "2027-09-26T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "48c3c3495456",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Lastehommik rahvamajas",
+   "start": "2027-09-26T11:30",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "4027d60cb1e6",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Kohvilaud, loterii ja kontsert rahvamajas",
+   "start": "2027-09-26T12:45",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "3396f9c2d11e",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Palvus Kihelkonna hooldekodus",
+   "start": "2027-09-26T15:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "0f08ff0145d7",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-10-03T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "3598d03b60a7",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Lõikustänupüha jumalateenistus",
+   "start": "2027-10-10T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "ace673ee087f",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-10-17T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "9de9142e1333",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Misjonipüha jumalateenistus",
+   "start": "2027-10-24T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "9ef6195787f1",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Usupuhastuspüha jumalateenistus",
+   "start": "2027-10-31T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "5b23fc2b6d80",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-11-07T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "a7350665c912",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Isadepäeva jumalateenistus",
+   "start": "2027-11-14T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "2adf50c605b6",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Igavikupühapäeva jumalateenistus armulauaga",
+   "start": "2027-11-21T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "67ceaffcc817",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "1. Advendi jumalateenistus",
+   "start": "2027-11-28T11:00",
+   "url": "https://www.kihelkonnakogudus.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kihelkonna kogudus",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kihelkonna kogudus",
+     "url": "https://www.kihelkonnakogudus.ee/"
+    }
+   ],
+   "id": "7487edde6f8a",
+   "theatre": false,
+   "kuressaare": false
   }
  ]
 }
