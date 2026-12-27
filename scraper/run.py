@@ -16,7 +16,7 @@ from pathlib import Path
 
 from .categorize import CATEGORIES, categorize, is_kuressaare, is_theatre
 from .common import Event, fix_caps, now, strip_emoji, today
-from .sources import eoc, puha, ical_sources, kihelkonna, kirikudokumendid, lisasundmused, muusikakool, piletilevi, piletimaailm, saare_events, saaremaamuuseum, saaremang, teataja, teenistused, ticketer
+from .sources import eoc, kuressaare, puha, ical_sources, kihelkonna, kirikudokumendid, lisasundmused, muusikakool, piletilevi, piletimaailm, saare_events, saaremaamuuseum, saaremang, teataja, teenistused, ticketer
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "events.json"
@@ -40,6 +40,7 @@ SOURCES = [
     *kirikudokumendid.SOURCES,
     (eoc.NAME, eoc.LIST_URL, eoc.fetch),
     (puha.NAME, puha.LIST_URL, puha.fetch),
+    (kuressaare.NAME, kuressaare.LIST_URL, kuressaare.fetch),
 ]
 
 # Allikate eelistus ühendamisel (väiksem = eelistatum põhiandmete jaoks)

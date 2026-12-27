@@ -24,6 +24,7 @@ allikad (veebilehed, iCal, API-d)
 | saaremaaspordikool.ee | iCal-voog | „SULETUD“ jms kirjed jäetakse välja |
 | Saare Mäng | HTML | saaremang.ee võistluskalender: sasku ja koroona. Ainult Saare maakonnas toimuvad; kindla kuupäevata read jäetakse vahele. |
 | Kihelkonna kogudus | HTML | kihelkonnakogudus.ee kirikukalender. |
+| Kuressaare Laurentiuse kogudus | HTML | kuressaare.eelk.ee postitustes olevad kavad. |
 | Püha Jakobi kogudus | HTML | puha.eelk.ee kuuteated (teenistused ja sündmused). |
 | Õigeusu kirik (EAÕK) | HTML | eoc.ee Pärnu ja Saare piiskopkonna kuukava; ainult Saaremaa ja Muhu kirikud. |
 | Valjala, Muhu, Kaarma kogudus | Google Docs | Koguduse teenistuste kava; link võetakse koguduse veebilehelt. |
