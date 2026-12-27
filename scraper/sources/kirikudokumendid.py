@@ -31,14 +31,16 @@ PARISHES = {
 
 
 def _date(weekday: str, day: int, month: int) -> date | None:
-    for year in (today().year, today().year + 1, today().year - 1):
+    options = []
+    for year in (today().year - 1, today().year, today().year + 1):
         try:
-            d = date(year, month, day)
+            options.append(date(year, month, day))
         except ValueError:
-            continue
-        if d.weekday() == DAYS.index(weekday):
-            return d
-    return None
+            pass
+    # nädalapäev loeb ainult lähiaja kuupäeva puhul: dokumendis võib see olla vale
+    options = [d for d in options
+               if d.weekday() == DAYS.index(weekday) and abs((d - today()).days) < 180] or options
+    return min(options, key=lambda d: abs((d - today()).days)) if options else None
 
 
 def parse(text: str, url: str, church: str, source: str) -> list[Event]:

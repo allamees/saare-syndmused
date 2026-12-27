@@ -29,7 +29,9 @@ def _date(weekday: str, day: int, month: int) -> date | None:
         except ValueError:
             pass
     if weekday in DAYS:
-        options = [d for d in options if d.weekday() == DAYS.index(weekday)] or options
+        # nädalapäev loeb ainult lähiaja kuupäeva puhul: teadetes võib see olla vale
+        options = [d for d in options
+                   if d.weekday() == DAYS.index(weekday) and abs((d - today()).days) < 180] or options
     return min(options, key=lambda d: abs((d - today()).days)) if options else None
 
 

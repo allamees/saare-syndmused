@@ -38,7 +38,8 @@ def _date(wd: str | None, d: int, m: int) -> date | None:
         except ValueError:
             pass
     if wd:
-        options = [x for x in options if x.weekday() == WEEKDAY[wd.lower()]] or options
+        options = [x for x in options
+                   if x.weekday() == WEEKDAY[wd.lower()] and abs((x - today()).days) < 180] or options
     return min(options, key=lambda x: abs((x - today()).days)) if options else None
 
 
