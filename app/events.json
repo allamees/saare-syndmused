@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:57+02:00",
+ "generated": "2026-12-27T10:41+02:00",
  "categories": [
   {
    "key": "film",
@@ -156,7 +156,7 @@
    "name": "Kuressaare Laurentiuse kogudus",
    "url": "https://kuressaare.eelk.ee/sundmused",
    "ok": true,
-   "count": 12
+   "count": 13
   }
  ],
  "events": [
@@ -513,29 +513,6 @@
    "kuressaare": false
   },
   {
-   "title": "Kell",
-   "start": "2026-12-27",
-   "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare Laurentiuse kirik",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Laurentiuse kogudus",
-     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
-    }
-   ],
-   "id": "dd26d00ef105",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Liturgia",
    "start": "2026-12-27T10:00",
    "url": "https://www.eoc.ee/uudised-teated/teenistused-p-rnu-ja-saare-piiskopkonnas-detsembrikuus/",
@@ -598,6 +575,10 @@
     {
      "name": "Korduvad teenistused",
      "url": "https://kuressaare.eelk.ee/"
+    },
+    {
+     "name": "Kuressaare Laurentiuse kogudus",
+     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
     }
    ],
    "id": "0c96fef3e279",
@@ -2832,29 +2813,6 @@
    "kuressaare": true
   },
   {
-   "title": "Kell",
-   "start": "2026-12-31",
-   "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare Laurentiuse kirik",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Laurentiuse kogudus",
-     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
-    }
-   ],
-   "id": "33295213fe85",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Meri Spa aastavahetus 2026︱kassett Live & Mikk Saarela",
    "start": "2026-12-31",
    "url": "https://www.saare.events/node/1774852",
@@ -2969,6 +2927,29 @@
    "id": "07ade0c7a3ac",
    "theatre": false,
    "kuressaare": false
+  },
+  {
+   "title": "Vana-aasta õhtu jumalateenistus armulauaga",
+   "start": "2026-12-31T18:00",
+   "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Kuressaare Laurentiuse kogudus",
+     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
+    }
+   ],
+   "id": "c14c1df5dbd3",
+   "theatre": false,
+   "kuressaare": true
   },
   {
    "title": "Missa",
@@ -3119,29 +3100,6 @@
    "kuressaare": false
   },
   {
-   "title": "Jõuluaja 2",
-   "start": "2027-01-03",
-   "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare Laurentiuse kirik",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Laurentiuse kogudus",
-     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
-    }
-   ],
-   "id": "2751bb917997",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
    "title": "Jumalateenistus",
    "start": "2027-01-03T11:00",
    "url": "https://www.kihelkonnakogudus.ee/",
@@ -3181,6 +3139,10 @@
     {
      "name": "Korduvad teenistused",
      "url": "https://kuressaare.eelk.ee/"
+    },
+    {
+     "name": "Kuressaare Laurentiuse kogudus",
+     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
     }
    ],
    "id": "5ede451a42a2",
@@ -4048,9 +4010,9 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1791641",
+   "url": "https://www.saare.events/node/1790542",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4063,7 +4025,7 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1791641"
+     "url": "https://www.saare.events/node/1790542"
     }
    ],
    "id": "330d9bc3dd45",
@@ -6951,26 +6913,26 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1536450",
+   "url": "https://www.saare.events/node/1539964",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "92.00 - 117.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
+   "price": "90.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536450"
+     "url": "https://www.saare.events/node/1539964"
     }
    ],
-   "id": "5b32a3378c80",
+   "id": "a677be26a0f5",
    "theatre": true,
    "kuressaare": true
   },
@@ -6999,26 +6961,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Fado-muusika õhtu. Lissaboni Öö",
+   "title": "Saaremaa ooperipäevad 2027. Fado-muusika õhtu. Lissaboni Öö",
    "start": "2027-07-22T20:00",
-   "url": "https://www.saare.events/node/1540000",
+   "url": "https://www.saare.events/node/1536454",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "80.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fado_1500x785px.jpg?itok=mCmewrOX",
+   "price": "82.00 - 152.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-08/505801.jpg?itok=zutrTQE3",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540000"
+     "url": "https://www.saare.events/node/1536454"
     }
    ],
-   "id": "935458b2db9b",
+   "id": "d544df43d27d",
    "theatre": true,
    "kuressaare": true
   },
@@ -7071,26 +7033,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad. Bizet. Carmen",
+   "title": "Saaremaa ooperipäevad 2027.Bizet. Carmen",
    "start": "2027-07-23T20:00",
-   "url": "https://www.saare.events/node/1540002",
+   "url": "https://www.saare.events/node/1536449",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "95.00 - 250.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Carmen_1500x785px.jpg?itok=WG2l6x5x",
+   "price": "-  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505802.jpg?itok=mijKbJsD",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540002"
+     "url": "https://www.saare.events/node/1536449"
     }
    ],
-   "id": "a492632e3486",
+   "id": "89bf18188f31",
    "theatre": true,
    "kuressaare": true
   },
@@ -7143,14 +7105,14 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. ooperigala",
+   "title": "Saaremaa ooperipäevad. Ooperigala \"Õhtu ooperis\"",
    "start": "2027-07-24T20:00",
-   "url": "https://www.saare.events/node/1536448",
+   "url": "https://www.saare.events/node/1540006",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "277.00 -  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505803.jpg?itok=a6rZBWQR",
+   "price": "100.00 - 275.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Ooperigala_1500x785px.jpg?itok=RWozppUw",
    "description": "",
    "categories": [
     "lava",
@@ -7159,10 +7121,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536448"
+     "url": "https://www.saare.events/node/1540006"
     }
    ],
-   "id": "9700ca38831e",
+   "id": "cb2b670b93b2",
    "theatre": true,
    "kuressaare": true
   },
