@@ -16,6 +16,7 @@ from pathlib import Path
 
 from .categorize import CATEGORIES, categorize, is_kuressaare, is_theatre
 from .common import Event, fix_caps, now, strip_emoji, today
+from . import previous
 from .sources import eoc, kuressaare, puha, ical_sources, kihelkonna, kuressaareteater, kirikudokumendid, lisasundmused, muusikakool, piletilevi, piletimaailm, saare_events, saaremaamuuseum, saaremang, teataja, teenistused, ticketer
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,6 +147,7 @@ def _merge(events: list[Event]) -> list[Event]:
             base.start, base.all_day = e.start, False
         base.raw_categories += e.raw_categories
         base.theatre = base.theatre or e.theatre
+        base.categories += e.categories
     return merged
 
 
@@ -154,6 +156,7 @@ def main() -> int:
     horizon = (t0 + timedelta(days=365)).isoformat()
     all_events: list[Event] = []
     report = []
+    old = previous.load(OUT)
     for name, url, fn in SOURCES:
         print(f"→ {name} …", flush=True)
         try:
@@ -168,8 +171,13 @@ def main() -> int:
             print(f"  {len(evs)} sündmust")
         except Exception as ex:
             traceback.print_exc()
-            report.append({"name": name, "url": url, "ok": False, "count": 0, "error": str(ex)[:200]})
-            print(f"  VIGA: {ex}")
+            cached = previous.events_of(old, name)
+            all_events += cached
+            entry = {"name": name, "url": url, "ok": False, "count": len(cached), "error": str(ex)[:200]}
+            if cached:
+                entry["since"] = previous.data_date(old, name)
+            report.append(entry)
+            print(f"  VIGA: {ex} — eelmisest nimekirjast {len(cached)} sündmust")
 
     merged = _merge(all_events)
     keep = []
@@ -177,7 +185,13 @@ def main() -> int:
         last_day = (e.end or e.start)[:10]
         if last_day < t0.isoformat() or e.start[:10] > horizon:
             continue
-        e.categories = categorize(e.title, e.raw_categories, e.description, e.location)
+        # eelmisest nimekirjast võetud sündmustel on kategooriad juba küljes
+        found = categorize(e.title, e.raw_categories, e.description, e.location)
+        if e.categories:
+            found = list(dict.fromkeys(e.categories + ([] if found == ["muu"] else found)))
+            if len(found) > 1 and "muu" in found:
+                found.remove("muu")
+        e.categories = found
         e.kuressaare = is_kuressaare(e.location)
         keep.append(e)
     keep.sort(key=lambda e: (e.start, e.title))

@@ -40,6 +40,8 @@ allikad (veebilehed, iCal, API-d)
 | saaremaavald.ee/sundmused | — | **Pole veel lisatud**: valla liides lubab päringuid ainult valla enda lehelt. |
 | Facebooki sündmused | — | **Ei ole võimalik**: Facebook nõuab sisselogimist ja keelab automaatse kogumise. |
 
+Kui allikas ei vasta, jäävad selle sündmused alles eelmisest nimekirjast ja lehe jaluses on näha andmete kuupäev.
+
 Kui sama sündmus esineb mitmes allikas (sama pealkiri ja kuupäev), ühendatakse need üheks. Detailvaates on siis näha kõik allikad.
 
 ## Sündmuste käsitsi lisamine (nt Facebookist)

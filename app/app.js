@@ -293,7 +293,9 @@ function renderFoot() {
   const gen = d.generated ? new Date(d.generated) : null;
   const src = d.sources.filter((s) => s.url || s.count).map((s) =>
     (s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" class="${s.ok ? "" : "bad"}">${esc(s.name)}</a>` : esc(s.name)) +
-    (s.ok ? "" : " (ei vastanud)")).join(", ");
+    (s.ok ? "" : s.since
+      ? ` (ei vastanud, andmed seisuga ${new Date(s.since).toLocaleDateString("et-EE", { day: "numeric", month: "short" })})`
+      : " (ei vastanud)")).join(", ");
   $("#foot").innerHTML = `<p>Uuendatud: ${gen ? gen.toLocaleString("et-EE", { dateStyle: "medium", timeStyle: "short" }) : "?"} · ${state.events.length} sündmust</p>
     <p>Allikad: ${src}. Andmed on koondatud avalikelt lehtedelt — täpsema info ja piletid leiad alati algallikast.</p>`;
 }

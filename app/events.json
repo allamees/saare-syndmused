@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:08+02:00",
+ "generated": "2026-12-27T22:33+02:00",
  "categories": [
   {
    "key": "film",
@@ -58,8 +58,9 @@
   {
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "count": 0,
+   "error": "HTTPSConnectionPool(host='www.saaresport.ee', port=443): Max retries exceeded with url: /?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true (Cause"
   },
   {
    "name": "saaremaaspordikool.ee",
@@ -77,20 +78,24 @@
   {
    "name": "Kuressaare Teater",
    "url": "https://kuressaareteater.ee/mangukava/",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 5,
+   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7fc7f6d",
+   "since": "2026-12-27T17:08+02:00"
   },
   {
    "name": "Kuressaare Teater (järgmised kuud)",
    "url": "https://kuressaareteater.ee/mangukava/",
-   "ok": true,
-   "count": 62
+   "ok": false,
+   "count": 40,
+   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /wp-admin/admin-ajax.php?action=post_handler&month=2027-01&post_type=mangukava (Caused by ConnectTimeoutError(",
+   "since": "2026-12-27T17:08+02:00"
   },
   {
    "name": "piletimaailm.com",
    "url": "https://www.piletimaailm.com/performances/search?venue%5Bname%5D=Kuressaare&commit=Otsi",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "name": "Saaremaa Teataja",
@@ -1043,7 +1048,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-04/AS_2_1.jpg?h=866b9321&itok=4KdqlgxD",
-   "description": "Aarne Mägi · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -1055,10 +1060,6 @@
     {
      "name": "Kuressaare Teater",
      "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
     }
    ],
    "id": "0b72aae6f4b9",
@@ -1189,7 +1190,7 @@
    "location": "Kuressaare Teater",
    "price": "4.00 - 12.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kaval_Ants_kodukas_1920x627px.jpg?itok=khHdTVXB",
-   "description": "Aarne Mägi · 50 min",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -1199,12 +1200,12 @@
      "url": "https://www.saare.events/node/1590724"
     },
     {
-     "name": "Kuressaare Teater",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
     }
    ],
    "id": "4e467f1fcc6e",
@@ -1571,7 +1572,7 @@
    "location": "Kuressaare Teater",
    "price": "15.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/DSC_5272.jpg?h=359ab99f&itok=r37MuSOZ",
-   "description": "Mari Kujanpää · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -1581,12 +1582,12 @@
      "url": "https://www.saare.events/node/1575118"
     },
     {
-     "name": "Kuressaare Teater",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
     }
    ],
    "id": "bdeebd2430c6",
@@ -1803,27 +1804,23 @@
   {
    "title": "Kabemeistrivõistlused 2026",
    "start": "2026-12-29T12:00",
-   "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/",
-   "end": "2026-12-29T16:00",
+   "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/",
+   "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "Kohapeal registreerimine.",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/kabemeistrivoistlused-2026/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/kabemeistrivoistlused-2026/"
     }
    ],
-   "id": "585e621b59ce",
+   "id": "726e39a295b1",
    "theatre": false,
    "kuressaare": true
   },
@@ -2112,7 +2109,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/1920x1080.jpg?itok=p0mi7NFo",
-   "description": "Neil Simon · 2.30 h · Välja müüdud",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -2122,12 +2119,12 @@
      "url": "https://www.saare.events/node/1575044"
     },
     {
-     "name": "Kuressaare Teater",
-     "url": "https://www.piletimaailm.com/performances/153093"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://www.piletimaailm.com/performances/153093"
     }
    ],
    "id": "a5bd338a1776",
@@ -2294,29 +2291,6 @@
    "id": "5fa7e913b5bc",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Vana-aasta matk Allikaniidi allikatele ja Hiiemäele",
-   "start": "2026-12-30T12:00",
-   "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/",
-   "end": null,
-   "all_day": false,
-   "location": "Algus Laimjala mõisa parklast",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/"
-    }
-   ],
-   "id": "1686db1df152",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Jumanji. Avatud maailm",
@@ -2549,13 +2523,13 @@
    "kuressaare": true
   },
   {
-   "title": "Liikudes Tervemaks – Aastaloos",
+   "title": "LT 2026 Aastaloos",
    "start": "2026-12-30T18:00",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/",
+   "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "price": "",
    "image": "",
    "description": "",
    "categories": [
@@ -2563,15 +2537,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/"
     }
    ],
-   "id": "eb4535d7dad8",
+   "id": "ddfefa15bde9",
    "theatre": false,
    "kuressaare": true
   },
@@ -2653,7 +2623,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/1920x1080.jpg?itok=p0mi7NFo",
-   "description": "Neil Simon · 2.30 h · Välja müüdud",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -2663,12 +2633,12 @@
      "url": "https://www.saare.events/node/1575045"
     },
     {
-     "name": "Kuressaare Teater",
-     "url": "https://www.piletimaailm.com/performances/153093"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater",
+     "url": "https://www.piletimaailm.com/performances/153093"
     }
    ],
    "id": "d4659b72d330",
@@ -3556,14 +3526,14 @@
   },
   {
    "title": "Taliharja Vanakuri – talvine ultravõistlus",
-   "start": "2027-01-09T11:00",
+   "start": "2027-01-09",
    "url": "https://taliharjavanakuri.ee/",
    "end": "2027-01-10",
-   "all_day": false,
+   "all_day": true,
    "location": "Saaremaa",
    "price": "0 €",
    "image": "",
-   "description": "Laupäev 9. jaanuar 2027\n8.00 avatakse mandaat, võistlusmaterjalide kättesaamine võistluskeskuses Saaremaa Rannahotellis Mändjalas\n9.40 bussid väljuvad 101 km starti\n11.00 Start 101 km\n11.30 stardibussid väljuvad Pehmo starti\n~12.20 Start Pehmo\n21.00 Kesklaager pakitakse kokku\n3.00. Tugipunkt pakitakse kokku (75 km (pehmo 30 km))\nPühapäev 10. jaanuar 2027\n11.00 Finiši teenused suletakse\nVõistluste…",
+   "description": "",
    "categories": [
     "sport"
    ],
@@ -3571,10 +3541,6 @@
     {
      "name": "Lisatud käsitsi",
      "url": "https://taliharjavanakuri.ee/"
-    },
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/10-taliharja-vanakuri/"
     }
    ],
    "id": "3fd7fd145ee1",
@@ -3603,29 +3569,6 @@
    "id": "efdf4fb38363",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Voldemar Väli mälestusvõistlused maadluses",
-   "start": "2027-01-09T11:30",
-   "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare Spordihoone",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/voldemar-vali-malestusvoistlused-maadluses/"
-    }
-   ],
-   "id": "24f994c34636",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Aleviteater Rändtirtsud etendus \"Pühapäev on tore päev\"",
@@ -3915,23 +3858,19 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 1. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 1. etapp",
    "start": "2027-01-16T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
    "location": "Muhu Spordihoone",
-   "price": "Tasuta",
+   "price": "7 € / 5 €",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-1-etapp/"
-    },
     {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
@@ -3942,29 +3881,25 @@
    "kuressaare": false
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 2. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 2. etapp",
    "start": "2027-01-17T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "7 € / 5 €",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-2-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "32b452ea9c4b",
+   "id": "0d8fd725a3b8",
    "theatre": false,
    "kuressaare": false
   },
@@ -4015,13 +3950,13 @@
    "kuressaare": true
   },
   {
-   "title": "Pühapäev Spordiga 18.hooaeg II etapp",
+   "title": "Pühapäev spordiga 19H. III etapp",
    "start": "2027-01-17T11:00",
-   "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/",
+   "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
+   "price": "",
    "image": "",
    "description": "",
    "categories": [
@@ -4029,15 +3964,11 @@
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/puhapaev-spordiga-18-hooaeg-ii-etapp/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/puhapaev-spordiga-19h-iii-etapp/"
     }
    ],
-   "id": "6bc6fe231125",
+   "id": "fe2592b3fe41",
    "theatre": false,
    "kuressaare": true
   },
@@ -4157,72 +4088,26 @@
    "kuressaare": false
   },
   {
-   "title": "Paljajalu pargis",
-   "start": "2027-01-17T19:00",
-   "url": "https://www.piletimaailm.com/performances/153093",
-   "end": null,
-   "all_day": false,
-   "location": "Endla Teater",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://www.piletimaailm.com/performances/153093"
-    }
-   ],
-   "id": "9cfe72a168a4",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Koleda tüdruku päevaraamat",
-   "start": "2027-01-20T13:00",
-   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
-   "end": null,
-   "all_day": false,
-   "location": "Järvakandi Kultuurihall",
-   "price": "",
-   "image": "",
-   "description": "Mari Kujanpää · 1.20 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    }
-   ],
-   "id": "9fb03a44cc52",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Hymn",
    "start": "2027-01-20T19:00",
-   "url": "https://uusteater.ee/lavastused/hymn",
+   "url": "https://www.piletimaailm.com/performances/155169-hymn?lang=et_EE",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
    "price": "25 €",
    "image": "",
-   "description": "MTÜ UUS TEATER · 2.15 h",
+   "description": "",
    "categories": [
     "lava"
    ],
    "sources": [
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://uusteater.ee/lavastused/hymn"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155169-hymn?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://uusteater.ee/lavastused/hymn"
     }
    ],
    "id": "0c510d103c55",
@@ -4253,55 +4138,9 @@
    "kuressaare": true
   },
   {
-   "title": "Koleda tüdruku päevaraamat",
-   "start": "2027-01-21T13:00",
-   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
-   "end": null,
-   "all_day": false,
-   "location": "Mustamäe Kultuurikeskus Kaja",
-   "price": "",
-   "image": "",
-   "description": "Mari Kujanpää · 1.20 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    }
-   ],
-   "id": "0cee588cbee2",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Liikudes Tervemaks – Rahvusvaheline lumepäev",
-   "start": "2027-01-22",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/",
-   "end": null,
-   "all_day": true,
-   "location": "Kuressaare",
-   "price": "Tasuta",
-   "image": "",
-   "description": "www.saaremaaspordikool.ee",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-rahvusvaheline-lumepaev-8/"
-    }
-   ],
-   "id": "a6b445b72756",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa Gümnaasiumi 7. lend esitleb revüüetendus - Meie, Inimesed\"",
+   "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus \"Meie, Inimesed\"",
    "start": "2027-01-22T19:00",
-   "url": "https://www.saare.events/node/1790542",
+   "url": "https://www.saare.events/node/1791641",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Kultuurikeskus",
@@ -4314,35 +4153,12 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1790542"
+     "url": "https://www.saare.events/node/1791641"
     }
    ],
    "id": "330d9bc3dd45",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Muhu male- ja kabeturniir",
-   "start": "2027-01-23T12:00",
-   "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/",
-   "end": "2027-01-23T17:00",
-   "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/muhu-male-ja-kabeturniir-2/"
-    }
-   ],
-   "id": "43ed4db3da90",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Neil Simon \"Paljajalu pargis\"",
@@ -4353,7 +4169,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Paljajalu%20pargis.jpg?itok=EOjzQw02",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -4363,12 +4179,12 @@
      "url": "https://www.saare.events/node/1678009"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "a4ac773d4b95",
@@ -4549,7 +4365,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/Paljajalu%20pargis.jpg?itok=EOjzQw02",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -4559,12 +4375,12 @@
      "url": "https://www.saare.events/node/1678010"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "007d050c9f45",
@@ -4595,52 +4411,6 @@
    "kuressaare": true
   },
   {
-   "title": "Sipsik",
-   "start": "2027-01-28T11:00",
-   "url": "https://kuressaareteater.ee/repertuaar/sipsik/",
-   "end": null,
-   "all_day": false,
-   "location": "Elva Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Eno Raud · 40 min · Välja müüdud",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/sipsik/"
-    }
-   ],
-   "id": "94ea4f2b1a5f",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Hinnete pärast õpidki?",
-   "start": "2027-01-28T15:00",
-   "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/",
-   "end": null,
-   "all_day": false,
-   "location": "Elva Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Karl Koppelmaa, Jürgen Gansen · 1 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/"
-    }
-   ],
-   "id": "d7d0278799f9",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Eesti noorte lauljate konkurss Solistica 2027",
    "start": "2027-01-29",
    "url": "https://www.saare.events/node/1765066",
@@ -4663,29 +4433,6 @@
    "id": "e0e636a3ae53",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Hinnete pärast õpidki?",
-   "start": "2027-01-29T15:00",
-   "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/",
-   "end": null,
-   "all_day": false,
-   "location": "Tartu Karlova Teater",
-   "price": "",
-   "image": "",
-   "description": "Karl Koppelmaa, Jürgen Gansen · 1 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/"
-    }
-   ],
-   "id": "d92f37b17e77",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Sasku paarismängu turniir Saarte cup 4. etapp",
@@ -4711,30 +4458,26 @@
    "kuressaare": true
   },
   {
-   "title": "Tantsufestival-võistlus tantsulaine",
+   "title": "Maakondlik tantsu- ja liikumisfestival tantsulaine 2027",
    "start": "2027-01-30T12:00",
-   "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/",
+   "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/",
    "end": null,
    "all_day": false,
-   "location": "Kuressaare Spordikeskus @ Vallimaa 16a Kuressaare",
-   "price": "Tasuta",
+   "location": "Kuressaare Spordikeskus",
+   "price": "",
    "image": "",
-   "description": "JUHENDAJAD: Kavade registreerimine on avatud kuni 10.01.2027: https://www.saarecheer.eu/tantsulaine/registreerumine\nPublikupilet 10€, 9-aastased ja nooremad tasuta. Piletid müügil Fientas ja kohapeal.\nÜritust korraldab MTÜ Saaremaa Tantsutüdrukud\nLisainfo: https://www.saarecheer.eu/tantsulaine\nFB info SIIT",
+   "description": "Tickets: https://fienta.com/et/tantsufestival-voistlus-tantsulaine-2027.",
    "categories": [
     "sport",
     "pidu"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/tantsufestival-voistlus-tantsulaine/"
-    },
-    {
      "name": "saaremaaspordikool.ee",
      "url": "https://saaremaaspordikool.ee/event/maakondlik-taantsu-ja-liikumisfestival-tantsulaine-2027/"
     }
    ],
-   "id": "9aa76a7b0cb1",
+   "id": "257ec1ee5079",
    "theatre": false,
    "kuressaare": true
   },
@@ -4747,7 +4490,7 @@
    "location": "Kuressaare Teater",
    "price": "18.80 - 24.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/DVeinbergs_YlePrahi.jpg?itok=JxSapzig",
-   "description": "Daniel Veinbergs · 2 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -4858,52 +4601,6 @@
    "kuressaare": false
   },
   {
-   "title": "Kivid sinu taskutes",
-   "start": "2027-02-03T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/",
-   "end": null,
-   "all_day": false,
-   "location": "Märjamaa Rahvamaja",
-   "price": "",
-   "image": "",
-   "description": "Marie Jones · 2.10 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/"
-    }
-   ],
-   "id": "3c36781cb5ee",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Kivid sinu taskutes",
-   "start": "2027-02-04T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/",
-   "end": null,
-   "all_day": false,
-   "location": "Rannu Rahvamaja",
-   "price": "",
-   "image": "",
-   "description": "Marie Jones · 2.10 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/"
-    }
-   ],
-   "id": "cc84afa88b04",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Saaremaa kunstiklubi aastanäitus „Mis värvi on punane?“",
    "start": "2027-02-05",
    "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf",
@@ -4973,29 +4670,25 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 3. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 3. etapp",
    "start": "2027-02-06T10:30",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-3-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "7a5d12188fb4",
+   "id": "cc6fea89bf87",
    "theatre": false,
    "kuressaare": false
   },
@@ -5008,7 +4701,7 @@
    "location": "Kuressaare Teater",
    "price": "4.00 - 12.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kaval_Ants_kodukas_1920x627px.jpg?itok=khHdTVXB",
-   "description": "Aarne Mägi · 50 min",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5018,12 +4711,12 @@
      "url": "https://www.saare.events/node/1788832"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
     }
    ],
    "id": "cea682569955",
@@ -5054,29 +4747,25 @@
    "kuressaare": true
   },
   {
-   "title": "Saare maakonna kv koroona üksikmäng 4. etapp",
+   "title": "Saare Maakonna kv koroona üksikmäng 4. etapp",
    "start": "2027-02-07T10:00",
-   "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/",
+   "url": "https://saaremang.ee/blog/76-2/",
    "end": null,
    "all_day": false,
-   "location": "Muhu Spordihall",
-   "price": "Tasuta",
+   "location": "Muhu Spordihoone",
+   "price": "",
    "image": "",
-   "description": "www.saaremang.ee",
+   "description": "",
    "categories": [
     "sport"
    ],
    "sources": [
     {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/saare-maakonna-kv-koroona-uksikmang-4-etapp/"
-    },
-    {
      "name": "Saare Mäng",
      "url": "https://saaremang.ee/blog/76-2/"
     }
    ],
-   "id": "96efe7e19d98",
+   "id": "84067d8c53b9",
    "theatre": false,
    "kuressaare": false
   },
@@ -5242,49 +4931,26 @@
    "kuressaare": true
   },
   {
-   "title": "Kivid sinu taskutes",
-   "start": "2027-02-08T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/",
-   "end": null,
-   "all_day": false,
-   "location": "Endla Teater",
-   "price": "",
-   "image": "",
-   "description": "Marie Jones · 2.10 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kivid-sinu-taskutes/"
-    }
-   ],
-   "id": "108cb7d3a90d",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Tõll",
    "start": "2027-02-11T13:15",
-   "url": "https://kuressaareteater.ee/repertuaar/toll/",
+   "url": "https://www.piletimaailm.com/performances/124316-toll?lang=et_EE",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
    "price": "25 €",
    "image": "",
-   "description": "Andrus Kivirähk · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
    "sources": [
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/toll/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/124316-toll?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/toll/"
     }
    ],
    "id": "d422f486dceb",
@@ -5484,7 +5150,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/1920x1080.jpg?itok=J3pVlWdK",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5494,40 +5160,17 @@
      "url": "https://www.saare.events/node/1678012"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "fc82c279a0ca",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Kaval ants ja vana pagan",
-   "start": "2027-02-18T11:00",
-   "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/",
-   "end": null,
-   "all_day": false,
-   "location": "Jõgeva Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Aarne Mägi · 50 min",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    }
-   ],
-   "id": "34e6bfde035f",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Neil Simon \"Paljajalu pargis\"",
@@ -5538,7 +5181,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/1920x1080.jpg?itok=J3pVlWdK",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5548,12 +5191,12 @@
      "url": "https://www.saare.events/node/1678014"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "b5af1623040e",
@@ -5845,7 +5488,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/META%201200x630_0.jpg?h=4b5fd155&itok=5fXSHX7K",
-   "description": "Mark St. Germain Esietendus! · 1.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5855,12 +5498,12 @@
      "url": "https://www.saare.events/node/1788839"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
     }
    ],
    "id": "fad48d2957d4",
@@ -5876,7 +5519,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/META%201200x630_0.jpg?h=4b5fd155&itok=5fXSHX7K",
-   "description": "Mark St. Germain · 1.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5886,12 +5529,12 @@
      "url": "https://www.saare.events/node/1788873"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
     }
    ],
    "id": "59091b8ec44e",
@@ -5930,7 +5573,7 @@
    "location": "Kuressaare Teater",
    "price": "29.00 - 33.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/Kellerteater_Tydruk.jpg?h=a33a6858&itok=Rvaudo8P",
-   "description": "Kellerteater · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -5940,63 +5583,17 @@
      "url": "https://www.saare.events/node/1805740"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kellerteater.ee/lavastused/vaike-tydruk"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/156043-vaike-tudruk-kes-armastas-liialt-tuletikke?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kellerteater.ee/lavastused/vaike-tydruk"
     }
    ],
    "id": "1ee1c9bf0dfc",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Koleda tüdruku päevaraamat",
-   "start": "2027-03-10T12:00",
-   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
-   "end": null,
-   "all_day": false,
-   "location": "Mustvee Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Mari Kujanpää · 1.20 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    }
-   ],
-   "id": "48e59a9af964",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Koleda tüdruku päevaraamat",
-   "start": "2027-03-11T14:00",
-   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
-   "end": null,
-   "all_day": false,
-   "location": "Elva Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Mari Kujanpää · 1.20 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    }
-   ],
-   "id": "c69b6af5ea39",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Saaremaa Gümnaasiumi 7. lend esitleb - revüüetendus ''Meie, Inimesed''",
@@ -6030,7 +5627,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/META%201200x630_0.jpg?h=4b5fd155&itok=5fXSHX7K",
-   "description": "Mark St. Germain · 1.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6040,12 +5637,12 @@
      "url": "https://www.saare.events/node/1788874"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
     }
    ],
    "id": "791a4d3ecba4",
@@ -6101,52 +5698,29 @@
   {
    "title": "Koleda tüdruku päevaraamat",
    "start": "2027-03-17T13:00",
-   "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/",
+   "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE",
    "end": null,
    "all_day": false,
    "location": "Kuressaare Teater",
    "price": "15 €",
    "image": "",
-   "description": "Mari Kujanpää · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
    "sources": [
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/147112-koleda-tudruku-paevaraamat?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/koleda-tudruku-paevaraamat/"
     }
    ],
    "id": "3d08aa14d387",
    "theatre": true,
    "kuressaare": true
-  },
-  {
-   "title": "Hinnete pärast õpidki?",
-   "start": "2027-03-18T15:30",
-   "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/",
-   "end": null,
-   "all_day": false,
-   "location": "Püha Johannese Kool",
-   "price": "",
-   "image": "",
-   "description": "Karl Koppelmaa, Jürgen Gansen · 1 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/hinnete-parast-opidki/"
-    }
-   ],
-   "id": "355ed1106c6d",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Aarne Mägi \"Abruka sõda\"",
@@ -6157,7 +5731,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-04/AS_2_1.jpg?h=866b9321&itok=4KdqlgxD",
-   "description": "Aarne Mägi · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6167,12 +5741,12 @@
      "url": "https://www.saare.events/node/1788883"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
     }
    ],
    "id": "c1d99e62750a",
@@ -6211,7 +5785,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/1920x1080.jpg?itok=J3pVlWdK",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6221,12 +5795,12 @@
      "url": "https://www.saare.events/node/1788878"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "bee89c9ad3a8",
@@ -6277,29 +5851,6 @@
    ],
    "id": "114660d1c674",
    "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2027-03-23T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Rapla Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "1256fd2b30c4",
-   "theatre": true,
    "kuressaare": false
   },
   {
@@ -6422,29 +5973,6 @@
    "kuressaare": false
   },
   {
-   "title": "Kaval ants ja vana pagan",
-   "start": "2027-03-30T11:00",
-   "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/",
-   "end": null,
-   "all_day": false,
-   "location": "Rapla Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Aarne Mägi · 50 min",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    }
-   ],
-   "id": "dab11437e705",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
    "start": "2027-03-30T19:00",
    "url": "https://www.saare.events/node/1525251",
@@ -6534,7 +6062,7 @@
    "location": "Kuressaare Teater",
    "price": "4.00 - 12.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kaval_Ants_kodukas_1920x627px.jpg?itok=khHdTVXB",
-   "description": "Aarne Mägi · 50 min",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6544,12 +6072,12 @@
      "url": "https://www.saare.events/node/1788834"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
     }
    ],
    "id": "fd6c136f61cb",
@@ -6718,52 +6246,6 @@
    "kuressaare": false
   },
   {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-06T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Rahvusteater Vanemuine, Tartu",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "824656dd8e62",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-07T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Võru Kannel",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "6acc53f69859",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Neil Simon \"Paljajalu pargis\"",
    "start": "2027-04-10T19:00",
    "url": "https://www.saare.events/node/1789068",
@@ -6772,7 +6254,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/1920x1080.jpg?itok=J3pVlWdK",
-   "description": "Neil Simon · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6782,12 +6264,12 @@
      "url": "https://www.saare.events/node/1789068"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
     }
    ],
    "id": "5df96ed0f5a4",
@@ -6826,7 +6308,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-04/AS_2_1.jpg?h=866b9321&itok=4KdqlgxD",
-   "description": "Aarne Mägi · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6836,12 +6318,12 @@
      "url": "https://www.saare.events/node/1788885"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/149344-abruka-soda?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/abruka-soda/"
     }
    ],
    "id": "f9c6f22d13cd",
@@ -6857,7 +6339,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/META%201200x630_0.jpg?h=4b5fd155&itok=5fXSHX7K",
-   "description": "Mark St. Germain · 1.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6867,12 +6349,12 @@
      "url": "https://www.saare.events/node/1788875"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
     }
    ],
    "id": "156264ae68ca",
@@ -6888,7 +6370,7 @@
    "location": "Kuressaare Teater",
    "price": "28.00 - 33.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/maailmaparimhalbema_0.jpg?itok=ScJE-fhM",
-   "description": "Projektiteater Fiasko · 1.20 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -6953,98 +6435,6 @@
    "kuressaare": false
   },
   {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-25T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Rakvere Teatrimaja",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "c275efbd37ed",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-26T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Südalinna Teater",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "f42202417a7c",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-29T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Jõgeva Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "a9e5e8535f4d",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2027-04-30T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Aruküla Rahvamaja",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "462d85f14458",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Jumalateenistus",
    "start": "2027-05-02T11:00",
    "url": "https://www.kihelkonnakogudus.ee/",
@@ -7068,29 +6458,6 @@
    "kuressaare": false
   },
   {
-   "title": "Paljajalu pargis",
-   "start": "2027-05-03T19:00",
-   "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
-   "end": null,
-   "all_day": false,
-   "location": "Haapsalu Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "Neil Simon · 2.30 h",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/"
-    }
-   ],
-   "id": "5b6dfe08a342",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Kriminaalkomöödia ''Stockmann Yard - Kaubamaja kurikaelad'' / Vana Baskini Teater",
    "start": "2027-05-04T19:00",
    "url": "https://www.saare.events/node/1783364",
@@ -7099,7 +6466,7 @@
    "location": "Kuressaare Teater",
    "price": "30.00 - 33.00 €",
    "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
-   "description": "Vana Baskini Teater · 2.15 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7109,12 +6476,12 @@
      "url": "https://www.saare.events/node/1783364"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://www.piletimaailm.com/performances/149265"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/149265-stockmann-yard-kaubamaja-kurikaelad?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://www.piletimaailm.com/performances/149265"
     }
    ],
    "id": "1a184c66a418",
@@ -7130,7 +6497,7 @@
    "location": "Kuressaare Teater",
    "price": "4.00 - 12.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-09/Kaval_Ants_kodukas_1920x627px.jpg?itok=khHdTVXB",
-   "description": "Aarne Mägi · KURESSAARE LINNA SÜNNIPÄEVANÄDAL / Kuressaare Teater · 50 min",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7140,12 +6507,12 @@
      "url": "https://www.saare.events/node/1805777"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/153276-kaval-ants-ja-vana-pagan?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/kaval-ants-ja-vana-pagan/"
     }
    ],
    "id": "1d7c46d49d5b",
@@ -7161,7 +6528,7 @@
    "location": "Kuressaare Teater",
    "price": "20.00 - 25.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/META%201200x630_0.jpg?h=4b5fd155&itok=5fXSHX7K",
-   "description": "Mark St. Germain · KURESSAARE LINNA SÜNNIPÄEVANÄDAL / Kuressaare Teater · 1.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7171,12 +6538,12 @@
      "url": "https://www.saare.events/node/1805706"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/155606-tantsutund?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tantsutund/"
     }
    ],
    "id": "7496b6d474f4",
@@ -7215,7 +6582,7 @@
    "location": "Kuressaare Teater",
    "price": "21.00 - 31.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/515761.jpg?itok=YQTTiXcs",
-   "description": "Rakvere Teater · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7225,12 +6592,12 @@
      "url": "https://www.saare.events/node/1727796"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://www.rakvereteater.ee/lasteaed-0"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://www.rakvereteater.ee/lasteaed-0"
     }
    ],
    "id": "a5402d7058be",
@@ -7246,7 +6613,7 @@
    "location": "Kuressaare Teater",
    "price": "-  €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/515917.jpg?itok=pzu9Ognf",
-   "description": "Rakvere Teater · 2.30 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7256,12 +6623,12 @@
      "url": "https://www.saare.events/node/1727795"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://www.rakvereteater.ee/lasteaed-0"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/141082-lasteaed?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://www.rakvereteater.ee/lasteaed-0"
     }
    ],
    "id": "2bb1387f6c57",
@@ -7392,7 +6759,7 @@
    "location": "Kuressaare Teater",
    "price": "25.00 - 30.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/4I0A7218.jpg?h=c2e5662f&itok=EOQMuSst",
-   "description": "lisaetendused 2027! Tiit Palu · 2.15 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7402,12 +6769,12 @@
      "url": "https://www.saare.events/node/1678017"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
     }
    ],
    "id": "6d812eb4478f",
@@ -7446,7 +6813,7 @@
    "location": "Kuressaare Teater",
    "price": "25.00 - 30.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/4I0A7218.jpg?h=c2e5662f&itok=EOQMuSst",
-   "description": "lisaetendused 2027! Tiit Palu · 2.15 h",
+   "description": "",
    "categories": [
     "lava"
    ],
@@ -7456,12 +6823,12 @@
      "url": "https://www.saare.events/node/1678018"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/144264-tormide-poeg-lisaetendused-2027?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/tormide-poeg/"
     }
    ],
    "id": "d3ec91e4637c",
@@ -7569,7 +6936,7 @@
    "location": "Kuressaare Teater",
    "price": "27.00 - 30.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/DSC_2531.jpg?h=3353193d&itok=zswGtqfw",
-   "description": "ehk Muinasjutt kuldsest kalakesest – lisaetendused 2027! Jaan Tätte · 2.30 h",
+   "description": "",
    "categories": [
     "lava",
     "pidu"
@@ -7580,12 +6947,12 @@
      "url": "https://www.saare.events/node/1805774"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
     }
    ],
    "id": "164c13dbd526",
@@ -7601,7 +6968,7 @@
    "location": "Kuressaare Teater",
    "price": "27.00 - 30.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/DSC_2531.jpg?h=3353193d&itok=zswGtqfw",
-   "description": "ehk Muinasjutt kuldsest kalakesest – lisaetendused 2027! Jaan Tätte · 2.30 h",
+   "description": "",
    "categories": [
     "lava",
     "pidu"
@@ -7612,12 +6979,12 @@
      "url": "https://www.saare.events/node/1805775"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
     }
    ],
    "id": "ca7a45cd5a59",
@@ -7633,7 +7000,7 @@
    "location": "Kuressaare Teater",
    "price": "27.00 - 30.00 €",
    "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/DSC_2531.jpg?h=3353193d&itok=zswGtqfw",
-   "description": "ehk Muinasjutt kuldsest kalakesest – lisaetendused 2027! Jaan Tätte · 2.30 h",
+   "description": "",
    "categories": [
     "lava",
     "pidu"
@@ -7644,12 +7011,12 @@
      "url": "https://www.saare.events/node/1805776"
     },
     {
-     "name": "Kuressaare Teater (järgmised kuud)",
-     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
-    },
-    {
      "name": "piletimaailm.com",
      "url": "https://www.piletimaailm.com/performances/151639-ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest-lisaetendused-2027?lang=et_EE"
+    },
+    {
+     "name": "Kuressaare Teater (järgmised kuud)",
+     "url": "https://kuressaareteater.ee/repertuaar/ristumine-peateega-ehk-muinasjutt-kuldsest-kalakesest/"
     }
    ],
    "id": "2222744b955c",
@@ -7824,26 +7191,26 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1539964",
+   "url": "https://www.saare.events/node/1536450",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "90.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
+   "price": "92.00 - 117.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
    "description": "",
    "categories": [
-    "pidu",
-    "lava"
+    "lava",
+    "pidu"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539964"
+     "url": "https://www.saare.events/node/1536450"
     }
    ],
-   "id": "a677be26a0f5",
+   "id": "5b32a3378c80",
    "theatre": true,
    "kuressaare": true
   },
@@ -7944,26 +7311,26 @@
    "kuressaare": true
   },
   {
-   "title": "Saaremaa ooperipäevad 2027.Bizet. Carmen",
+   "title": "Saaremaa ooperipäevad. Bizet. Carmen",
    "start": "2027-07-23T20:00",
-   "url": "https://www.saare.events/node/1536449",
+   "url": "https://www.saare.events/node/1540002",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "-  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505802.jpg?itok=mijKbJsD",
+   "price": "95.00 - 250.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Carmen_1500x785px.jpg?itok=WG2l6x5x",
    "description": "",
    "categories": [
-    "lava",
-    "pidu"
+    "pidu",
+    "lava"
    ],
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536449"
+     "url": "https://www.saare.events/node/1540002"
     }
    ],
-   "id": "89bf18188f31",
+   "id": "a492632e3486",
    "theatre": true,
    "kuressaare": true
   },
