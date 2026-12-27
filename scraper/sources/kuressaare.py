@@ -27,7 +27,10 @@ SITEMAP = "https://kuressaare.eelk.ee/sitemap.xml"
 FILE = Path(__file__).resolve().parents[2] / "kuressaare.txt"     # käsitsi antud postitused
 DAYS = "ETKNRLP"
 LINE_RE = re.compile(r"^([ETKNRLP])\s+(\d{1,2})\.\s?(\d{2})\.?(?=\s|$)\s*(.*)$")
-TIME_RE = re.compile(r"^kell\s+(\d{1,2})[.:](\d{2})\s*", re.I)
+TIME_RE = re.compile(r"^kell\s*(\d ?\d?)\s*[.:]\s*(\d ?\d)\s*", re.I)
+DATE_START = re.compile(r"^[ETKNRLP]\s+\d{1,2}\.\s?\d{2}")
+# rida on pooleli: kuupäeva järel pole veel nime või lõpus on üksik arv / "kell"
+UNFINISHED = re.compile(r"^[ETKNRLP] \d{1,2}\. ?\d{2}\.?(?: ?kell)?(?: ?[\d .:]+)?$|(?: kell| \d{1,2})$", re.I)
 
 
 def _date(letter: str, day: int, month: int) -> date | None:
@@ -42,16 +45,34 @@ def _date(letter: str, day: int, month: int) -> date | None:
     return min(options, key=lambda d: abs((d - today()).days)) if options else None
 
 
+def _lines(soup: BeautifulSoup) -> list[str]:
+    """Tekstiread. Reavahetus HTML-i lähtekoodis on tavaline tühik — rea lõpetab ainult plokk."""
+    for node in soup.find_all(string=True):
+        if "\n" in node or "\r" in node:
+            node.replace_with(re.sub(r"[\r\n]+", " ", node))
+    for tag in soup.find_all(["br", "p", "div", "li", "tr", "h1", "h2", "h3", "h4"]):
+        tag.insert_before("\n")
+        tag.insert_after("\n")
+    text = soup.get_text().replace("\xa0", " ").replace("\u200b", "")
+    raw = [x for x in (re.sub(r"\s+", " ", ln).strip() for ln in text.split("\n")) if x]
+    # poolikuks jäänud sündmuse rida liidetakse järgmisega
+    out: list[str] = []
+    for line in raw:
+        prev = out[-1] if out else ""
+        if (DATE_START.match(prev) and not DATE_START.match(line)
+                and (UNFINISHED.search(prev) or line[0] in ".,:" or line[0].islower())):
+            out[-1] = re.sub(r" (?=[.,:])", "", f"{prev} {line}")
+        else:
+            out.append(line)
+    return out
+
+
 def parse(page: str, url: str) -> list[Event]:
     soup = BeautifulSoup(page, "lxml")
     for tag in soup.select("script, style, nav, header, footer, form"):
         tag.decompose()
-    for tag in soup.find_all(["br", "p", "div", "li", "tr", "h1", "h2", "h3", "h4"]):
-        tag.insert_before("\n")
-        tag.insert_after("\n")
     out: list[Event] = []
-    for line in soup.get_text().replace("\xa0", " ").split("\n"):
-        line = re.sub(r"\s+", " ", line).strip()
+    for line in _lines(soup):
         m = LINE_RE.match(line)
         if not m:
             continue
@@ -60,11 +81,11 @@ def parse(page: str, url: str) -> list[Event]:
         tm = TIME_RE.match(rest)
         if tm:
             rest = rest[tm.end():]
-        title = rest.strip(" .,;–-")
+        title = re.sub(r"\s+(?=[.,:](?:\s|$))", "", rest).strip(" .,;–-")
         if not day or not title:
             continue
         # pühapäevane teenistus ilma kellaajata algab tavapäraselt 11.00
-        clock = (int(tm[1]), tm[2]) if tm else (11, "00") if m[1] == "P" and "teenistus" in title else None
+        clock = (int(tm[1].replace(" ", "")), tm[2].replace(" ", "")) if tm else (11, "00") if m[1] == "P" and "teenistus" in title else None
         low = title.lower()
         place = "Abruka kabel" if "abruka" in low else "Kauba 5, Kuressaare" if "kauba" in low else CHURCH
         out.append(Event(
