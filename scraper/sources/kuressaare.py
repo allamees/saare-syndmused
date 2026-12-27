@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import re
 from datetime import date
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
@@ -22,6 +23,8 @@ HOME = "https://kuressaare.eelk.ee/"
 LIST_URL = "https://kuressaare.eelk.ee/sundmused"
 CHURCH = "Kuressaare Laurentiuse kirik"
 MAX_POSTS = 12
+SITEMAP = "https://kuressaare.eelk.ee/sitemap.xml"
+FILE = Path(__file__).resolve().parents[2] / "kuressaare.txt"     # käsitsi antud postitused
 DAYS = "ETKNRLP"
 LINE_RE = re.compile(r"^([ETKNRLP])\s+(\d{1,2})\.\s?(\d{2})\.?(?=\s|$)\s*(.*)$")
 TIME_RE = re.compile(r"^kell\s+(\d{1,2})[.:](\d{2})\s*", re.I)
@@ -72,21 +75,54 @@ def parse(page: str, url: str) -> list[Event]:
     return out
 
 
+def _is_post(url: str) -> bool:
+    parts = urlsplit(url)
+    return parts.netloc == "kuressaare.eelk.ee" and bool(re.fullmatch(r"/sundmused/[^/]+/?", parts.path))
+
+
+def _manual() -> list[str]:
+    if not FILE.exists():
+        return []
+    lines = FILE.read_text(encoding="utf-8-sig").splitlines()
+    return [s.strip() for s in lines if s.strip().startswith("https://")]
+
+
+def _sitemap(url: str = SITEMAP, depth: int = 0) -> list[tuple[str, str]]:
+    """(muutmise aeg, aadress) — saidikaart võib viidata alamkaartidele."""
+    soup = BeautifulSoup(get(url).text, "xml")
+    out: list[tuple[str, str]] = []
+    for node in soup.find_all("sitemap"):
+        if depth == 0 and node.loc:
+            out.extend(_sitemap(node.loc.text.strip(), 1))
+    for node in soup.find_all("url"):
+        if node.loc and _is_post(node.loc.text.strip()):
+            out.append((node.lastmod.text if node.lastmod else "", node.loc.text.strip()))
+    return out
+
+
 def fetch() -> list[Event]:
-    links: list[str] = []
+    found: list[str] = []
     for page in (LIST_URL, HOME):
-        for a in BeautifulSoup(get(page).text, "lxml").select("a[href]"):
-            url = urljoin(page, a["href"]).split("#")[0]
-            parts = urlsplit(url)
-            if parts.netloc == "kuressaare.eelk.ee" and re.fullmatch(r"/sundmused/[^/]+/?", parts.path):
-                if url not in links:
-                    links.append(url)
+        try:
+            for a in BeautifulSoup(get(page).text, "lxml").select("a[href]"):
+                url = urljoin(page, a["href"]).split("#")[0]
+                if _is_post(url):
+                    found.append(url)
+        except Exception as e:
+            print(f"    ! {page}: {e}")
+    try:
+        found += [url for _, url in sorted(_sitemap(), reverse=True)]
+    except Exception as e:
+        print(f"    ! {SITEMAP}: {e}")
+    links = list(dict.fromkeys(_manual() + list(dict.fromkeys(found))[:MAX_POSTS]))
     if not links:
-        raise RuntimeError("sündmuste lehelt ei leitud postituste linke — lehe ülesehitus on muutunud?")
+        raise RuntimeError("postituste linke ei leitud — lisa aadress faili kuressaare.txt")
     out: list[Event] = []
-    for url in links[:MAX_POSTS]:
+    for url in links:
         try:
             out.extend(parse(get(url).text, url))
         except Exception as e:                  # üks vigane postitus ei peata teisi
             print(f"    ! {url}: {e}")
+    if not out:
+        raise RuntimeError(f"{len(links)} postitusest ei leitud ühtegi kuupäevaga rida")
     return out
