@@ -13,7 +13,6 @@ from ..common import ET_MONTHS, Event, clean_text, get, infer_year, today
 from .piletilevi import SAARE_PLACES
 
 NAME = "Kuressaare Teater"
-NAME_NEXT = "Kuressaare Teater (järgmised kuud)"
 LIST_URL = "https://kuressaareteater.ee/mangukava/"
 AJAX_URL = "https://kuressaareteater.ee/wp-admin/admin-ajax.php"
 MONTHS_AHEAD = 6
@@ -105,7 +104,7 @@ def _html_in(answer: str) -> str:
     return "\n".join(strings(data))
 
 
-def fetch() -> list[Event]:
+def _fetch_current() -> list[Event]:
     """Jooksev kuu."""
     page = get(LIST_URL).text
     # Nupp "järgmine kuu" näitab aastat: data-month="2027-01" → praegune leht on eelmine kuu
@@ -121,7 +120,7 @@ def fetch() -> list[Event]:
     return out
 
 
-def fetch_next() -> list[Event]:
+def _fetch_next() -> list[Event]:
     """Järgmised kuud."""
     out: list[Event] = []
     y, m = today().year, today().month
@@ -136,11 +135,13 @@ def fetch_next() -> list[Event]:
         )
         page = _html_in(r.text)
         events = [e for e in parse(page, y) if e.start.startswith(f"{y}-{m:02d}")]
-        for e in events:
-            e.source = NAME_NEXT
         out += events
         if not events and "calendar-empty" not in page and "item-calendar__date" not in page:
             unknown = " ".join(r.text.split())[:120]
     if not out and unknown:
         raise RuntimeError(f"järgmiste kuude vastus oli tundmatu: {unknown!r}")
     return out
+
+
+def fetch() -> list[Event]:
+    return _fetch_current() + _fetch_next()
