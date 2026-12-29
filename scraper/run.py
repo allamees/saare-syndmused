@@ -81,6 +81,11 @@ def _word_in(w: str, words: set[str]) -> bool:
     return any(x == w or (len(stem) >= 4 and x.startswith(stem)) for x in words)
 
 
+def _quoted(title: str) -> set[str]:
+    """Pealkirjas jutumärkides olevad osad."""
+    return {_norm_full(m) for m in re.findall(r'["„“«]([^"„“”«»]+)["“”»]', title)}
+
+
 def _same_event(a: Event, b: Event) -> bool:
     if a.start[:10] != b.start[:10]:
         return False
@@ -98,6 +103,11 @@ def _same_event(a: Event, b: Event) -> bool:
         ps, pl = (pa, pb) if len(pa) <= len(pb) else (pb, pa)
         if not all(_word_in(w, pl) for w in ps):
             return False
+    # Sama aeg ja koht ning ühe pealkiri on teises jutumärkides:
+    # "Hymn" = 'Tartu Uus Teater "Hymn"'
+    if pa and pb and len(a.start) > 10 and len(b.start) > 10:
+        if _norm_full(a.title) in _quoted(b.title) or _norm_full(b.title) in _quoted(a.title):
+            return True
     # lühema pealkirja kõik sisulised sõnad leiduvad pikemas
     ta, tb = _tokens(a.title, _TITLE_STOP), _tokens(b.title, _TITLE_STOP)
     short, long_ = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
