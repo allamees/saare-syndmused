@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:36+02:00",
+ "generated": "2026-12-31T13:58+02:00",
  "categories": [
   {
    "key": "film",
@@ -59,25 +59,25 @@
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "name": "saaremaaspordikool.ee",
    "url": "https://saaremaaspordikool.ee/kalender/",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "Kuressaare Teater",
    "url": "https://kuressaareteater.ee/mangukava/",
    "ok": true,
-   "count": 41
+   "count": 40
   },
   {
    "name": "piletimaailm.com",
    "url": "https://www.piletimaailm.com/performances/search?venue%5Bname%5D=Kuressaare&commit=Otsi",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "name": "Saaremaa Teataja",
@@ -101,7 +101,7 @@
    "name": "ticketer.ee",
    "url": "https://www.ticketer.ee/",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Saare Mäng",
@@ -119,7 +119,7 @@
    "name": "Korduvad teenistused",
    "url": "",
    "ok": true,
-   "count": 28
+   "count": 31
   },
   {
    "name": "Valjala kogudus",
@@ -225,106 +225,6 @@
     }
    ],
    "id": "8f64ae52917e",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Vana-aasta matk Allikaniidi allikatele ja Hiiemäele",
-   "start": "2026-12-30T12:00",
-   "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/",
-   "end": null,
-   "all_day": false,
-   "location": "Algus Laimjala mõisa parklast",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/vana-aasta-matk-allikaniidi-allikatele-ja-hiiemaele/"
-    }
-   ],
-   "id": "1686db1df152",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Liikudes Tervemaks – Aastaloos",
-   "start": "2026-12-30T18:00",
-   "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Spordikeskus",
-   "price": "Tasuta",
-   "image": "",
-   "description": "",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/liikudes-tervemaks-aastaloos-2/"
-    },
-    {
-     "name": "saaremaaspordikool.ee",
-     "url": "https://saaremaaspordikool.ee/event/lt-2026-aastaloos/"
-    }
-   ],
-   "id": "eb4535d7dad8",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Paljajalu pargis",
-   "start": "2026-12-30T19:00",
-   "url": "https://www.piletimaailm.com/performances/153093",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Teater",
-   "price": "25 €",
-   "image": "",
-   "description": "Neil Simon · 2.30 h · Välja müüdud",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Teater",
-     "url": "https://www.piletimaailm.com/performances/153093"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/153093-paljajalu-pargis?lang=et_EE"
-    }
-   ],
-   "id": "0c8da8e9ee44",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saare KEK live - Eesti aasta muusik 2024 - Vaiko Eplik",
-   "start": "2026-12-30T19:00",
-   "url": "https://www.ticketer.ee/saare-kek-vaiko-eplik/",
-   "end": "2026-12-30T22:00",
-   "all_day": false,
-   "location": "Saare KEK, Kuressaare",
-   "price": "",
-   "image": "https://cdn-supporting-service.ticketer.eu/api/file/resize/s_1920x1080,fit_cover,f_webp,q_95/2026-05-19/kekvaikoepliksotsmeedia1220261920x1080ticketer-OGOx8TqaU3.jpg",
-   "description": "Kõrge riikliku tunnustuse pälvinud Vaiko Epliku aus ja vahetu lavaline kohalolek on midagi enamat kui lihtsalt kontsert – meid ootab ees ehe, sügav, teravmeelne, ja nutika sõnakasutusega muusikaline rännak.",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "ticketer.ee",
-     "url": "https://www.ticketer.ee/saare-kek-vaiko-eplik/"
-    }
-   ],
-   "id": "4b5a14ae033a",
    "theatre": false,
    "kuressaare": true
   },
@@ -2909,6 +2809,29 @@
    "kuressaare": false
   },
   {
+   "title": "Jumalateenistus",
+   "start": "2027-02-28T11:00",
+   "url": "https://kuressaare.eelk.ee/",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare Laurentiuse kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://kuressaare.eelk.ee/"
+    }
+   ],
+   "id": "bf09967b1855",
+   "theatre": false,
+   "kuressaare": true
+  },
+  {
    "title": "Pühapäevakool pastoraadis",
    "start": "2027-02-28T12:00",
    "url": "https://www.kihelkonnakogudus.ee/",
@@ -2928,6 +2851,52 @@
     }
    ],
    "id": "0e33440d10ea",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-28T13:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Kärla Maarja-Magdaleena kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "3ee3bbedff9b",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus",
+   "start": "2027-02-28T15:00",
+   "url": "https://eelk.ee/inc.kogudused_jt.php",
+   "end": null,
+   "all_day": false,
+   "location": "Mustjala kirik",
+   "price": "",
+   "image": "",
+   "description": "",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Korduvad teenistused",
+     "url": "https://eelk.ee/inc.kogudused_jt.php"
+    }
+   ],
+   "id": "2d349b315d11",
    "theatre": false,
    "kuressaare": false
   },
@@ -3475,6 +3444,33 @@
    "kuressaare": true
   },
   {
+   "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
+   "start": "2027-03-31T19:00",
+   "url": "https://www.saare.events/node/1525252",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Kultuurimaja, Saaremaa",
+   "price": "28.00 - 30.00 €",
+   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1525252"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
+    }
+   ],
+   "id": "9c63fc279068",
+   "theatre": true,
+   "kuressaare": false
+  },
+  {
    "title": "Kukerpillide tänutuur ''Veel viimne kord''",
    "start": "2027-03-31T19:00",
    "url": "https://www.saare.events/node/1697950",
@@ -3500,33 +3496,6 @@
    "id": "75545033a087",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Teatriõhtu Valede võrgus",
-   "start": "2027-03-31T19:00",
-   "url": "https://www.saare.events/node/1766156",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare kultuurimaja",
-   "price": "28.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/38c2b5896554155240c73ede3a648138bb6ae3.jpg?itok=nnQA7-fg",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1766156"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
-    }
-   ],
-   "id": "8fb79be25a95",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Kaval ants ja vana pagan",
@@ -4562,38 +4531,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1539964",
+   "url": "https://www.saare.events/node/1536450",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "90.00 - 150.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
-   "description": "",
-   "categories": [
-    "pidu",
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1539964"
-    }
-   ],
-   "id": "a677be26a0f5",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa ooperipäevad 2027.Verdi. Maskiball",
-   "start": "2027-07-21T20:00",
-   "url": "https://www.saare.events/node/1536452",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare lossi ooperimaja",
-   "price": "252.00 -  €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505800.jpg?itok=kdUjUnRM",
+   "price": "92.00 - 117.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
    "description": "",
    "categories": [
     "lava",
@@ -4602,10 +4547,34 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536452"
+     "url": "https://www.saare.events/node/1536450"
     }
    ],
-   "id": "0104e5eff099",
+   "id": "5b32a3378c80",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saaremaa ooperipäevad.Verdi. Maskiball",
+   "start": "2027-07-21T20:00",
+   "url": "https://www.saare.events/node/1539998",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare lossi ooperimaja",
+   "price": "100.00 - 250.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Maskiball_1500x785px.jpg?itok=qK33tx1q",
+   "description": "",
+   "categories": [
+    "pidu",
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1539998"
+    }
+   ],
+   "id": "751309124296",
    "theatre": true,
    "kuressaare": true
   },
