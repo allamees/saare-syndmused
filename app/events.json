@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:58+02:00",
+ "generated": "2027-01-01T14:13+02:00",
  "categories": [
   {
    "key": "film",
@@ -59,7 +59,7 @@
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "saaremaaspordikool.ee",
@@ -83,7 +83,7 @@
    "name": "Saaremaa Teataja",
    "url": "https://www.saaremaavald.ee/vallaleht",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "name": "Kuressaare Muusikakool",
@@ -149,7 +149,7 @@
    "name": "Püha Jakobi kogudus",
    "url": "https://puha.eelk.ee/",
    "ok": true,
-   "count": 18
+   "count": 15
   },
   {
    "name": "Kuressaare Laurentiuse kogudus",
@@ -227,217 +227,6 @@
    "id": "8f64ae52917e",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Ühisujumine Kuressaare Titerannas",
-   "start": "2026-12-31T12:00",
-   "url": "https://www.facebook.com/events/2396684564415328/",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Titerand",
-   "price": "Tasuta",
-   "image": "",
-   "description": "Ürituse info",
-   "categories": [
-    "sport"
-   ],
-   "sources": [
-    {
-     "name": "Lisatud käsitsi",
-     "url": "https://www.facebook.com/events/2396684564415328/"
-    },
-    {
-     "name": "saaresport.ee",
-     "url": "https://www.saaresport.ee/event/uhisujumine-kuressaare-titerannas/"
-    }
-   ],
-   "id": "8ba339ce28c9",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Missa",
-   "start": "2026-12-31T15:00",
-   "url": "https://kaarma.eelk.ee/",
-   "end": null,
-   "all_day": false,
-   "location": "Kaarma talvekirik (pastoraat)",
-   "price": "",
-   "image": "",
-   "description": "Vana-aasta",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kaarma kogudus",
-     "url": "https://kaarma.eelk.ee/"
-    }
-   ],
-   "id": "5d3a999fd53d",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Vana-aasta jumalateenistus armulauaga kirikus",
-   "start": "2026-12-31T15:00",
-   "url": "https://puha.eelk.ee/kogudus/uudised/80-eelk-püha-jakobi-koguduse-teated-detsember-jõulukuu-4.html",
-   "end": null,
-   "all_day": false,
-   "location": "Püha Jakobi kirik",
-   "price": "",
-   "image": "",
-   "description": "Meie aeg on Issanda kätes. Teenib: Anti Toplaan",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Püha Jakobi kogudus",
-     "url": "https://puha.eelk.ee/kogudus/uudised/80-eelk-püha-jakobi-koguduse-teated-detsember-jõulukuu-4.html"
-    }
-   ],
-   "id": "329e0b53e49d",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Missa",
-   "start": "2026-12-31T17:00",
-   "url": "https://valjala.eelk.ee/",
-   "end": null,
-   "all_day": false,
-   "location": "Valjala talvekirik (pastoraat)",
-   "price": "",
-   "image": "",
-   "description": "Vana-aasta",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Valjala kogudus",
-     "url": "https://valjala.eelk.ee/"
-    }
-   ],
-   "id": "c98102d036a7",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Vana-aasta õhtu jumalateenistus armulauaga",
-   "start": "2026-12-31T17:00",
-   "url": "https://www.kihelkonnakogudus.ee/",
-   "end": null,
-   "all_day": false,
-   "location": "Kihelkonna kogudus",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kihelkonna kogudus",
-     "url": "https://www.kihelkonnakogudus.ee/"
-    }
-   ],
-   "id": "07ade0c7a3ac",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Vana-aasta õhtu jumalateenistus armulauaga",
-   "start": "2026-12-31T18:00",
-   "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare Laurentiuse kirik",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kuressaare Laurentiuse kogudus",
-     "url": "https://kuressaare.eelk.ee/sundmused/jouluaja-sundmused-ja-infoleht"
-    }
-   ],
-   "id": "c14c1df5dbd3",
-   "theatre": false,
-   "kuressaare": true
-  },
-  {
-   "title": "Missa . Jutlustab emeriitdiakon Igor Gräzin",
-   "start": "2026-12-31T19:00",
-   "url": "https://muhu.eelk.ee/",
-   "end": null,
-   "all_day": false,
-   "location": "Muhu Katariina kirik",
-   "price": "",
-   "image": "",
-   "description": "Vana-aasta",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Muhu kogudus",
-     "url": "https://muhu.eelk.ee/"
-    }
-   ],
-   "id": "f73656fc4800",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Aastavahetuse pidu rahvamajas",
-   "start": "2026-12-31T21:00",
-   "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf",
-   "end": null,
-   "all_day": false,
-   "location": "Aste",
-   "price": "",
-   "image": "",
-   "description": "Tantsuks mängib ansambel MaMa, legendaarne VJ Urmas Rämmal ja õhtut juhib alati äge Rasmus Tüüts. Kohtade broneerimine ja info 529 0869, piletiinfo Fienta.com",
-   "categories": [
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "2e2435b4d97f",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Aastavahetus Kuressaare keskväljakul bändiga Boogie Company",
-   "start": "2026-12-31T23:00",
-   "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf",
-   "end": "2026-12-31T01:00",
-   "all_day": false,
-   "location": "Kultuurikeskus",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "Saaremaa Teataja",
-     "url": "https://www.saaremaavald.ee/sites/default/files/documents/2026-12/Saaremaa%20Teataja%202026_12.pdf"
-    }
-   ],
-   "id": "c7af72e6ee66",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Uusaasta palvus kirikus, palveküünalde süütamine",
@@ -1191,6 +980,52 @@
    "kuressaare": false
   },
   {
+   "title": "Jumalateenistus armulauaga talvekirikus",
+   "start": "2027-01-10T15:00",
+   "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html",
+   "end": null,
+   "all_day": false,
+   "location": "Püha talvekirik",
+   "price": "",
+   "image": "",
+   "description": "Kristuse ristimise püha. Ristimise and. Teenib: Anti Toplaan. Koguduse jõulujärgne kohvilaud",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Püha Jakobi kogudus",
+     "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html"
+    }
+   ],
+   "id": "81b8dc960e6e",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Laste pühapäevakooli algus koguduse majas",
+   "start": "2027-01-10T15:00",
+   "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html",
+   "end": null,
+   "all_day": false,
+   "location": "Püha Jakobi kirik",
+   "price": "",
+   "image": "",
+   "description": "Õpetaja Kersti Truverk",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Püha Jakobi kogudus",
+     "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html"
+    }
+   ],
+   "id": "0a62d897741d",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Ballett „Luikede järv“",
    "start": "2027-01-10T16:00",
    "url": "https://saaremaaspordikool.ee/event/ballett-luikede-jarv/",
@@ -1572,6 +1407,29 @@
    "kuressaare": false
   },
   {
+   "title": "Jumalateenistus armulauaga talvekirikus",
+   "start": "2027-01-17T15:00",
+   "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html",
+   "end": null,
+   "all_day": false,
+   "location": "Püha talvekirik",
+   "price": "",
+   "image": "",
+   "description": "2. pühapäev pärast ilmumispüha. Jeesus ilmutab oma jumalikku väge. Teenib: Anti Toplaan",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Püha Jakobi kogudus",
+     "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html"
+    }
+   ],
+   "id": "d24da0cba507",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Missa talvekirikus",
    "start": "2027-01-17T15:00",
    "url": "https://kaarma.eelk.ee/",
@@ -1879,6 +1737,29 @@
    "kuressaare": false
   },
   {
+   "title": "Jumalateenistus armulauaga talvekirikus",
+   "start": "2027-01-24T15:00",
+   "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html",
+   "end": null,
+   "all_day": false,
+   "location": "Püha talvekirik",
+   "price": "",
+   "image": "",
+   "description": "3. pühapäev enne paastuaega. Teenimatu arm. Teenib: Anti Toplaan",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Püha Jakobi kogudus",
+     "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html"
+    }
+   ],
+   "id": "279eb7572b2c",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
    "title": "Paljajalu pargis",
    "start": "2027-01-24T16:00",
    "url": "https://kuressaareteater.ee/repertuaar/paljajalu-pargis/",
@@ -2091,6 +1972,29 @@
     }
    ],
    "id": "e1056047c0af",
+   "theatre": false,
+   "kuressaare": false
+  },
+  {
+   "title": "Jumalateenistus armulauaga talvekirikus",
+   "start": "2027-01-31T15:00",
+   "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html",
+   "end": null,
+   "all_day": false,
+   "location": "Püha talvekirik",
+   "price": "",
+   "image": "",
+   "description": "2. pühapäev enne paastuaega. Issand on lähedal. Teenib: Anti Toplaan",
+   "categories": [
+    "kirik"
+   ],
+   "sources": [
+    {
+     "name": "Püha Jakobi kogudus",
+     "url": "https://puha.eelk.ee/kogudus/uudised/81-eelk-püha-jakobi-koguduse-teated-jaanuar-näärikuu-2027.html"
+    }
+   ],
+   "id": "9d9cc118aae6",
    "theatre": false,
    "kuressaare": false
   },
@@ -3444,33 +3348,6 @@
    "kuressaare": true
   },
   {
-   "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
-   "start": "2027-03-31T19:00",
-   "url": "https://www.saare.events/node/1525252",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare Kultuurimaja, Saaremaa",
-   "price": "28.00 - 30.00 €",
-   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1525252"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
-    }
-   ],
-   "id": "9c63fc279068",
-   "theatre": true,
-   "kuressaare": false
-  },
-  {
    "title": "Kukerpillide tänutuur ''Veel viimne kord''",
    "start": "2027-03-31T19:00",
    "url": "https://www.saare.events/node/1697950",
@@ -3496,6 +3373,33 @@
    "id": "75545033a087",
    "theatre": false,
    "kuressaare": true
+  },
+  {
+   "title": "Teatriõhtu Valede võrgus",
+   "start": "2027-03-31T19:00",
+   "url": "https://www.saare.events/node/1766156",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare kultuurimaja",
+   "price": "28.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/38c2b5896554155240c73ede3a648138bb6ae3.jpg?itok=nnQA7-fg",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1766156"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
+    }
+   ],
+   "id": "8fb79be25a95",
+   "theatre": true,
+   "kuressaare": false
   },
   {
    "title": "Kaval ants ja vana pagan",
@@ -4051,7 +3955,7 @@
    "end": "2027-06-30",
    "all_day": true,
    "location": "Saaremaa Puukool",
-   "price": "13.90 -  €",
+   "price": "15.90 -  €",
    "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
    "description": "",
    "categories": [
@@ -4531,38 +4435,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Beethoven. Fidelio",
+   "title": "Saaremaa ooperipäevad. Beethoven. Fidelio",
    "start": "2027-07-20T20:00",
-   "url": "https://www.saare.events/node/1536450",
+   "url": "https://www.saare.events/node/1539964",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "92.00 - 117.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505799.jpg?itok=LDa-t99_",
-   "description": "",
-   "categories": [
-    "lava",
-    "pidu"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1536450"
-    }
-   ],
-   "id": "5b32a3378c80",
-   "theatre": true,
-   "kuressaare": true
-  },
-  {
-   "title": "Saaremaa ooperipäevad.Verdi. Maskiball",
-   "start": "2027-07-21T20:00",
-   "url": "https://www.saare.events/node/1539998",
-   "end": null,
-   "all_day": false,
-   "location": "Kuressaare lossi ooperimaja",
-   "price": "100.00 - 250.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Maskiball_1500x785px.jpg?itok=qK33tx1q",
+   "price": "90.00 - 150.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_Fidelio_1500x785px.jpg?itok=YaqIubkD",
    "description": "",
    "categories": [
     "pidu",
@@ -4571,10 +4451,34 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1539998"
+     "url": "https://www.saare.events/node/1539964"
     }
    ],
-   "id": "751309124296",
+   "id": "a677be26a0f5",
+   "theatre": true,
+   "kuressaare": true
+  },
+  {
+   "title": "Saaremaa ooperipäevad 2027.Verdi. Maskiball",
+   "start": "2027-07-21T20:00",
+   "url": "https://www.saare.events/node/1536452",
+   "end": null,
+   "all_day": false,
+   "location": "Kuressaare lossi ooperimaja",
+   "price": "252.00 -  €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-12/505800.jpg?itok=kdUjUnRM",
+   "description": "",
+   "categories": [
+    "lava",
+    "pidu"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1536452"
+    }
+   ],
+   "id": "0104e5eff099",
    "theatre": true,
    "kuressaare": true
   },
@@ -4794,14 +4698,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1536451",
+   "url": "https://www.saare.events/node/1540008",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "12.00 - 87.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
+   "price": "25.00 - 85.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
    "description": "",
    "categories": [
     "lava",
@@ -4810,10 +4714,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1536451"
+     "url": "https://www.saare.events/node/1540008"
     }
    ],
-   "id": "c07efea3cab2",
+   "id": "5a1b65c7db0a",
    "theatre": true,
    "kuressaare": true
   },
