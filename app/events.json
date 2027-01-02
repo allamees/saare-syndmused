@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:13+02:00",
+ "generated": "2027-01-02T13:10+02:00",
  "categories": [
   {
    "key": "film",
@@ -58,8 +58,10 @@
   {
    "name": "saaresport.ee",
    "url": "https://www.saaresport.ee/voistlused/kalender/",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "count": 11,
+   "error": "HTTPSConnectionPool(host='www.saaresport.ee', port=443): Max retries exceeded with url: /?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true (Cause",
+   "since": "2027-01-01T14:13+02:00"
   },
   {
    "name": "saaremaaspordikool.ee",
@@ -70,8 +72,10 @@
   {
    "name": "Kuressaare Teater",
    "url": "https://kuressaareteater.ee/mangukava/",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 40,
+   "error": "HTTPSConnectionPool(host='kuressaareteater.ee', port=443): Max retries exceeded with url: /mangukava/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kuressaareteater.ee', port=443) at 0x7f673c1",
+   "since": "2027-01-01T14:13+02:00"
   },
   {
    "name": "piletimaailm.com",
@@ -101,7 +105,7 @@
    "name": "ticketer.ee",
    "url": "https://www.ticketer.ee/",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "Saare Mäng",
@@ -227,52 +231,6 @@
    "id": "8f64ae52917e",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Uusaasta palvus kirikus, palveküünalde süütamine",
-   "start": "2027-01-01T00:20",
-   "url": "https://www.kihelkonnakogudus.ee/",
-   "end": null,
-   "all_day": false,
-   "location": "Kihelkonna kirik",
-   "price": "",
-   "image": "",
-   "description": "",
-   "categories": [
-    "kirik"
-   ],
-   "sources": [
-    {
-     "name": "Kihelkonna kogudus",
-     "url": "https://www.kihelkonnakogudus.ee/"
-    }
-   ],
-   "id": "e6a78c5c2ac3",
-   "theatre": false,
-   "kuressaare": false
-  },
-  {
-   "title": "Ipizza live - Hovery Covery",
-   "start": "2027-01-01T21:00",
-   "url": "https://www.ticketer.ee/ipizza-live-hovery-covery/",
-   "end": "2027-01-02T04:00",
-   "all_day": false,
-   "location": "iPizza • Illiku laid, Orissaare",
-   "price": "",
-   "image": "https://cdn-supporting-service.ticketer.eu/api/file/resize/s_1920x1080,fit_cover,f_webp,q_95/2026-12-21/pv010127ipizzahoverycoveryevent-Hmd60Ou8FY.jpg",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "ticketer.ee",
-     "url": "https://www.ticketer.ee/ipizza-live-hovery-covery/"
-    }
-   ],
-   "id": "a669b4c36b35",
-   "theatre": false,
-   "kuressaare": false
   },
   {
    "title": "Siseorienteerumine Salme Põhikoolis",
@@ -3348,6 +3306,33 @@
    "kuressaare": true
   },
   {
+   "title": "Komöödia kahes vaatuses ''Valede võrgus ehk Vino Veritas''",
+   "start": "2027-03-31T19:00",
+   "url": "https://www.saare.events/node/1525252",
+   "end": null,
+   "all_day": false,
+   "location": "Orissaare Kultuurimaja, Saaremaa",
+   "price": "28.00 - 30.00 €",
+   "image": "https://www.saare.events/sites/saare/files/upload/theme/Mariale3_0_0.jpg",
+   "description": "",
+   "categories": [
+    "lava"
+   ],
+   "sources": [
+    {
+     "name": "saare.events",
+     "url": "https://www.saare.events/node/1525252"
+    },
+    {
+     "name": "piletimaailm.com",
+     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
+    }
+   ],
+   "id": "9c63fc279068",
+   "theatre": true,
+   "kuressaare": false
+  },
+  {
    "title": "Kukerpillide tänutuur ''Veel viimne kord''",
    "start": "2027-03-31T19:00",
    "url": "https://www.saare.events/node/1697950",
@@ -3373,33 +3358,6 @@
    "id": "75545033a087",
    "theatre": false,
    "kuressaare": true
-  },
-  {
-   "title": "Teatriõhtu Valede võrgus",
-   "start": "2027-03-31T19:00",
-   "url": "https://www.saare.events/node/1766156",
-   "end": null,
-   "all_day": false,
-   "location": "Orissaare kultuurimaja",
-   "price": "28.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-11/38c2b5896554155240c73ede3a648138bb6ae3.jpg?itok=nnQA7-fg",
-   "description": "",
-   "categories": [
-    "lava"
-   ],
-   "sources": [
-    {
-     "name": "saare.events",
-     "url": "https://www.saare.events/node/1766156"
-    },
-    {
-     "name": "piletimaailm.com",
-     "url": "https://www.piletimaailm.com/performances/152914-valede-vorgus?lang=et_EE"
-    }
-   ],
-   "id": "8fb79be25a95",
-   "theatre": true,
-   "kuressaare": false
   },
   {
    "title": "Kaval ants ja vana pagan",
@@ -4698,14 +4656,14 @@
    "kuressaare": false
   },
   {
-   "title": "Saaremaa ooperipäevad. Lasteooper ööbik",
+   "title": "Saaremaa ooperipäevad 2027. Lasteooper ööbik",
    "start": "2027-07-25T14:00",
-   "url": "https://www.saare.events/node/1540008",
+   "url": "https://www.saare.events/node/1536451",
    "end": null,
    "all_day": false,
    "location": "Kuressaare lossi ooperimaja",
-   "price": "25.00 - 85.00 €",
-   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/SOP27_O%CC%88o%CC%88bik_1500x785px.jpg?itok=7bZiNlBT",
+   "price": "12.00 - 87.00 €",
+   "image": "https://www.saare.events/sites/saare/files/styles/announcement/public/2026-07/505804.jpg?itok=kZ5NFNd5",
    "description": "",
    "categories": [
     "lava",
@@ -4714,10 +4672,10 @@
    "sources": [
     {
      "name": "saare.events",
-     "url": "https://www.saare.events/node/1540008"
+     "url": "https://www.saare.events/node/1536451"
     }
    ],
-   "id": "5a1b65c7db0a",
+   "id": "c07efea3cab2",
    "theatre": true,
    "kuressaare": true
   },
